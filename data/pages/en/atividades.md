@@ -19,4 +19,4 @@ Eight activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u w
 
 [**Open the folder Children aged 8** →](../atividades/8-anos/index.html)
 
-Words come from this platform's Dictionary, Encyclopedia and Fauna and from the Bororo Language Corpus. Spellings are still to be checked by Boe teachers, and the drawings of objects and of the child are provisional.
+Words come from this platform's Dictionary, Encyclopedia and Fauna and from the Bororo Language Corpus. Spellings are still to be checked by Boe teachers, and the drawings of objects are provisional.
