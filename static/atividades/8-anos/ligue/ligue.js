@@ -1,8 +1,7 @@
 /* Ligue imagem e palavra — Atividades Bororo (Boe Eno Moto).
- * Usa o vocabulário de ../vogais-consoantes/dados.js (TEMAS: objetos Bororo e animais da Fauna).
+ * Usa os desenhos de ../imagens/ (imagens-dados.js), cada um com o nome Bororo conferido no dicionário.
  * Em cada rodada aparecem 4 imagens e 4 palavras Bororo embaralhadas; a criança toca numa imagem
  * e na palavra (em qualquer ordem). Durante o jogo só aparece Bororo; a tradução aparece no fim.
- * Palavras iguais com sentidos diferentes (buke: rede de pescar / tamanduá) não entram na mesma rodada.
  */
 (function () {
   const POR_RODADA = 4, RODADAS = 4;
@@ -10,10 +9,8 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const embaralha = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
-  // vocabulário e desenhos da atividade Vogais e consoantes (static/atividades/vogais-consoantes/, sem alteração);
-  // os caminhos de dados.js valem a partir daquela pasta, por isso são ajustados aqui
-  const ITENS = Object.values(TEMAS).flatMap(t => t.itens).map(it => ({ ...it,
-    img: it.img.startsWith("img/") ? "../../vogais-consoantes/" + it.img : it.img.replace(/^\.\.\/\.\.\/images\//, "../../../images/") }));
+  // Os 16 desenhos em aquarela da pasta ../imagens/ (nome Bororo do dicionário): 4 rodadas de 4.
+  const ITENS = window.DESENHOS.map(it => ({ ...it, img: "../" + it.img }));
   let rodadas = [], r = 0, escolhido = null, ligados = 0, erros = 0;
 
   function novoJogo() {
