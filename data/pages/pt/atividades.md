@@ -19,4 +19,4 @@ Oito atividades com o **alfabeto Bororo** (a b c d e g i j k m n o p r t u w):
 
 [**Abrir a pasta Crianças de 8 anos** →](../atividades/8-anos/index.html)
 
-As palavras vêm do Dicionário, da Enciclopédia e da Fauna desta plataforma e do Corpus da Língua Bororo. As grafias ainda serão conferidas por professoras e professores Boe, e os desenhos dos objetos e da criança são provisórios.
+As palavras vêm do Dicionário, da Enciclopédia e da Fauna desta plataforma e do Corpus da Língua Bororo. As grafias ainda serão conferidas por professoras e professores Boe, e os desenhos dos objetos são provisórios.
