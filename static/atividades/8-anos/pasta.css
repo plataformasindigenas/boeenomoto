@@ -1,0 +1,35 @@
+/* Pasta "Crianças de 8 anos" — usa as cores de vogais-consoantes/atividades.css (Boe Eno Moto). */
+.olho { margin: 0; color: var(--urucum); font-size: 13px; font-weight: 800; letter-spacing: .12em; }
+header.topo .olho { margin-top: 10px; }
+.atividades { display: grid; gap: 18px; margin: 8px 0 26px; }
+.ativ { display: grid; grid-template-columns: 300px 1fr; gap: 24px; align-items: center; background: var(--papel);
+  border-radius: var(--raio); padding: 18px; text-decoration: none; color: inherit; border: 3px solid transparent;
+  box-shadow: 0 2px 0 rgba(0,0,0,.08); transition: transform .15s, border-color .15s; }
+.ativ:hover, .ativ:focus-visible { transform: translateY(-2px); border-color: var(--pena); }
+.ativ h2 { margin: 4px 0 6px; color: var(--texto); font-size: 26px; }
+.ativ p { margin: 0 0 8px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tags span { background: #EFE9DA; border-radius: 99px; padding: 3px 11px; font-size: 14px; color: var(--cinza); }
+.arte { height: 190px; border-radius: 14px; background: var(--fundo); display: flex; align-items: center; justify-content: center;
+  gap: 12px; overflow: hidden; padding: 12px; }
+.arte img { border-radius: 10px; object-fit: cover; }
+.arte-letra span { font: 800 92px/1 Georgia, serif; color: var(--texto); }
+.arte-letra small { color: var(--urucum); font-size: 68px; }
+.arte-letra img { width: 120px; height: 120px; border: 3px solid var(--urucum); }
+.arte-vc { display: grid; grid-template-columns: repeat(4, 44px); gap: 8px; }
+.arte-vc b { height: 52px; border-radius: 9px; display: grid; place-items: center; font-size: 28px; color: #fff; }
+.arte-vc .v { background: var(--urucum); } .arte-vc .c { background: var(--texto); }
+.arte-vc .o { border: 3px dashed #B7B3A3; }
+.arte-ligue, .arte-memoria { display: grid; grid-template-columns: 96px 110px; gap: 10px 26px; }
+.arte-ligue img, .arte-memoria img { width: 96px; height: 72px; }
+.arte-ligue b, .arte-memoria b { font-size: 21px; text-align: center; background: #fff; border: 2px solid #DDD7C6; border-radius: 8px; padding: 8px 4px; }
+.arte-texto { flex-direction: column; align-items: flex-start; font: 600 17px/1.5 Georgia, serif; }
+.arte-texto p { background: #fff; border-radius: 10px; padding: 12px 14px; margin: 0; }
+.arte-texto small { font: 800 12px system-ui, sans-serif; color: var(--urucum); }
+.arte .crianca { height: 176px; }
+.arte-grade { display: grid; grid-template-columns: repeat(4, 34px); gap: 2px; background: var(--texto); padding: 2px; height: auto; }
+.arte-grade i { width: 34px; height: 34px; background: #fff; display: grid; place-items: center; font: 700 18px sans-serif; text-transform: uppercase; font-style: normal; }
+.arte-grade i.x { background: var(--texto); }
+.arte-caca { flex-direction: column; gap: 4px; font: 700 21px/1 ui-monospace, monospace; color: var(--texto); }
+.arte-caca span:first-child { outline: 3px solid var(--urucum); border-radius: 12px; padding: 3px 6px; }
+@media (max-width: 720px) { .ativ { grid-template-columns: 1fr; } .arte { height: 170px; } }

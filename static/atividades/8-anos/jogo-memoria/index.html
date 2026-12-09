@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Jogo da memória com animais e palavras em Bororo.">
+<title>Jogo da memória · Atividades Bororo · Boe Eno Moto</title>
+<link rel="icon" href="../alfabeto/img/emblema.svg" type="image/svg+xml">
+<link rel="stylesheet" href="game.css?v=1">
+<script src="memoria-dados.js?v=1" defer></script><script src="game.js?v=1" defer></script>
+</head>
+<body style="margin:0">
+<main><div class="memory-game">
+<a class="game-return" href="../">← Crianças de 8 anos</a><header><h1>Jogo da memória</h1><p>Encontre os pares: a foto do animal e a palavra em Bororo.</p></header>
+<div class="faixa" aria-hidden="true"></div>
+<div class="game-shell"><section class="play-area"><div class="message" id="message" role="status" aria-live="polite"></div><div class="board" id="board" aria-label="Cartas do jogo da memória"></div></section>
+<aside class="panel"><div class="panel-title">Modo de jogo</div><div class="controls">
+<select id="mode" aria-label="Modo de jogo"><option value="1">1 jogador</option><option value="2" selected>2 jogadores</option></select>
+<input id="p1name" value="Jogador 1" aria-label="Nome do jogador 1"><input id="p2name" value="Jogador 2" aria-label="Nome do jogador 2">
+<select id="level" aria-label="Nível de dificuldade"><option value="6">Fácil · 6 pares</option><option value="10">Médio · 10 pares</option><option value="16" selected>Completo · 16 pares</option></select>
+<button id="newGame">▶ Iniciar / Novo jogo</button></div>
+<div class="panel-title">Placar</div><div class="score"><span class="pill" id="p1">Jogador 1: 0</span><span class="pill" id="p2">Jogador 2: 0</span></div>
+<div class="stats"><span class="pill">Pares<br><b id="pairs">0 / 16</b></span><span class="pill">Jogadas<br><b id="moves">0</b></span><span class="pill" style="grid-column:1/-1">Tempo<br><b id="time">00:00</b></span></div></aside></div>
+<footer>Palavras do Dicionário e fotos da Fauna da Plataforma Boe Eno Moto (autores e licenças aparecem no fim do jogo) · grafias em revisão com professores Boe.</footer>
+</div></main>
+</body>
+</html>
