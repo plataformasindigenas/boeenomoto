@@ -7,7 +7,7 @@ Games and exercises to learn, practise and share the **Bororo language**, organi
 
 ## Children aged 8
 
-Eight activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u w):
+Nine activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u w):
 
 - **Bororo alphabet**: a video with music and an illustrated word for each letter.
 - **Vowels and consonants**: the word is shown with its vowels only or its consonants only.
@@ -15,6 +15,7 @@ Eight activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u w
 - **Read, understand and translate**: two short texts from the Bororo Language Corpus.
 - **Parts of the body**: write the Bororo names of ten parts of the body.
 - **Memory game**: animal photos and Bororo words, for 1 or 2 players.
+- **Colours in Bororo**: look at the colour or pattern and choose the word; a sheet to print and colour in.
 - **Crossword** and **word search**: nature and animals, the human body and colours.
 
 [**Open the folder Children aged 8** →](../atividades/8-anos/index.html)

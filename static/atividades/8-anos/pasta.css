@@ -32,4 +32,6 @@ header.topo .olho { margin-top: 10px; }
 .arte-grade i.x { background: var(--texto); }
 .arte-caca { flex-direction: column; gap: 4px; font: 700 21px/1 ui-monospace, monospace; color: var(--texto); }
 .arte-caca span:first-child { outline: 3px solid var(--urucum); border-radius: 12px; padding: 3px 6px; }
+.arte-cores { display: grid; grid-template-columns: repeat(4, 52px); gap: 8px; height: auto; padding: 22px; }
+.arte-cores i { width: 52px; height: 52px; border-radius: 10px; border: 2px solid #DDD7C6; }
 @media (max-width: 720px) { .ativ { grid-template-columns: 1fr; } .arte { height: 170px; } }
