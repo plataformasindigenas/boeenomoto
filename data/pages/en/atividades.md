@@ -5,7 +5,7 @@ nav: 2
 ---
 Games and exercises to learn, practise and share the **Bororo language**, organized in folders by age. They work on computers and phones. The activities are in Portuguese.
 
-## Children aged 8
+## Children aged 7 to 8
 
 Nine activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u w):
 
@@ -18,7 +18,7 @@ Nine activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u w)
 - **Colours in Bororo**: look at the colour or pattern and choose the word; a sheet to print and colour in.
 - **Crossword** and **word search**: nature and animals, the human body and colours.
 
-[**Open the folder Children aged 8** →](../atividades/8-anos/index.html)
+[**Open the folder Children aged 7 to 8** →](../atividades/7-8-anos/index.html)
 
 ## Children aged 9 and 10
 

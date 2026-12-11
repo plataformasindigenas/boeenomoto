@@ -1,4 +1,4 @@
-// Desenhos em aquarela com o nome Bororo (data/dictionary.tsv). Caminhos a partir da pasta 8-anos/.
+// Desenhos em aquarela com o nome Bororo (data/dictionary.tsv). Caminhos a partir da pasta 7-8-anos/.
 // Gerado por scripts/atividades/gerar_8_anos.py: edite o script, não este arquivo.
 window.DESENHOS = [
  {

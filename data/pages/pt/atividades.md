@@ -5,7 +5,7 @@ nav: 2
 ---
 Jogos e propostas para aprender, praticar e compartilhar a **língua Bororo**, organizados em pastas por idade. Funcionam no computador e no celular.
 
-## Crianças de 8 anos
+## Crianças de 7 a 8 anos
 
 Nove atividades com o **alfabeto Bororo** (a b c d e g i j k m n o p r t u w):
 
@@ -18,7 +18,7 @@ Nove atividades com o **alfabeto Bororo** (a b c d e g i j k m n o p r t u w):
 - **Cores em Bororo**: veja a cor ou o padrão e escolha a palavra; ficha para imprimir e pintar.
 - **Palavras cruzadas** e **caça-palavras**: natureza e animais, corpo humano e cores.
 
-[**Abrir a pasta Crianças de 8 anos** →](../atividades/8-anos/index.html)
+[**Abrir a pasta Crianças de 7 a 8 anos** →](../atividades/7-8-anos/index.html)
 
 ## Crianças de 9 e 10 anos
 
