@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alfabeto Bororo · Alfabeto cantado · Boe Eno Moto</title>
+<meta name="description" content="Vídeo-atividade do alfabeto Bororo: as 17 letras aparecem uma a uma, com música e uma palavra ilustrada para cada letra.">
+<link rel="icon" href="img/emblema.svg" type="image/svg+xml">
+<link rel="stylesheet" href="alfabeto.css?v=1">
+<script src="alfabeto-dados.js?v=1"></script>
+<script defer src="alfabeto.js?v=1"></script>
+</head>
+<body>
+<main>
+  <a class="return" href="../">← Crianças de 7 a 8 anos</a>
+  <p class="eyebrow">ALFABETO · BOE EWADARU</p>
+  <h1>Alfabeto Bororo</h1>
+  <p class="lead">As 17 letras do alfabeto Bororo aparecem uma a uma, com música e uma palavra ilustrada para cada letra. Aperte <b>▶</b> e cante junto.</p>
+
+  <section class="player" aria-label="Vídeo do alfabeto Bororo">
+    <div class="stage" id="stage" aria-live="polite">
+      <div class="band" aria-hidden="true"></div>
+
+      <div class="scene intro" id="intro">
+        <img class="ema" src="img/emblema.svg" alt="">
+        <h2 class="title">Alfabeto <span>Bororo</span></h2>
+        <div class="title-letters" id="titleLetters" aria-hidden="true"></div>
+      </div>
+
+      <div class="scene letter-scene" id="letterScene">
+        <div class="big-letter" id="bigLetter"><span class="upper" id="upper">A</span><span class="lower" id="lower">a</span></div>
+        <figure class="word-card" id="wordCard">
+          <img id="wordImage" src="" alt="">
+          <figcaption><span class="word" id="word" lang="bor"></span><span class="gloss" id="gloss"></span><span class="dots" id="dots" aria-hidden="true"></span></figcaption>
+        </figure>
+      </div>
+
+      <div class="scene outro" id="outro">
+        <div class="all-letters" id="allLetters"></div>
+        <img class="ema small" src="img/emblema.svg" alt="">
+      </div>
+
+      <ol class="track" id="track" aria-hidden="true"></ol>
+      <div class="band bottom" aria-hidden="true"></div>
+      <button class="big-play" id="bigPlay" type="button" aria-label="Tocar">▶</button>
+    </div>
+
+    <div class="controls" role="group" aria-label="Controles do vídeo">
+      <button id="play" type="button" aria-label="Tocar" title="Tocar / pausar">▶</button>
+      <button id="prev" type="button" aria-label="Letra anterior" title="Letra anterior">⏮</button>
+      <button id="next" type="button" aria-label="Próxima letra" title="Próxima letra">⏭</button>
+      <input id="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Posição no vídeo">
+      <span class="time" id="time">0:00</span>
+      <button id="loop" type="button" aria-pressed="false" title="Repetir sem parar" aria-label="Repetir">↻</button>
+      <select id="speed" aria-label="Velocidade" title="Velocidade">
+        <option value="1">1×</option>
+        <option value="0.8">0,8×</option>
+        <option value="0.65">0,65×</option>
+      </select>
+      <button id="glossToggle" type="button" hidden aria-pressed="false" title="Mostrar a palavra em português" aria-label="Mostrar português">PT</button>
+      <button id="full" type="button" aria-label="Tela cheia" title="Tela cheia">⛶</button>
+    </div>
+  </section>
+
+  <section class="teacher">
+    <p id="baixar" hidden><a class="download" href="alfabeto-bororo.mp4" download>Baixar o vídeo (MP4)</a> — versão com a melodia instrumental, para usar sem internet ou compartilhar.</p>
+    <p class="note" id="status"></p>
+    <p class="note">Alfabeto do Dicionário Boe Eno Moto: a b c d e g i j k m n o p r t u w. Em Bororo, <b>d</b> e <b>g</b> não começam palavras:
+    nessas letras a palavra mostra a letra no meio (<i lang="bor">kudobo</i>, <i lang="bor">jugo</i>). Palavras do Dicionário;
+    fotos dos animais da Fauna desta plataforma (autores e licenças aparecem no fim do vídeo); desenhos dos objetos provisórios.
+    A melodia é instrumental e original. Grafias sujeitas à revisão com professoras e professores Boe.</p>
+  </section>
+</main>
+<script>
+  // mostra o link do MP4 só se o arquivo existir na pasta
+  fetch('alfabeto-bororo.mp4', { method: 'HEAD' }).then(r => { if (r.ok) document.getElementById('baixar').hidden = false; }).catch(() => {});
+</script>
+</body>
+</html>

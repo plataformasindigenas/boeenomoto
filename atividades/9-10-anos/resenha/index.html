@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resenha: eu recomendo · Crianças de 9 e 10 anos · Boe Eno Moto</title>
+<meta name="description" content="Escrever a resenha de um livro, filme, vídeo ou história contada: do que fala, a parte preferida e por que recomendar. Na tela ou impresso.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../comum/folha.css?v=1">
+<style>
+  .ficha-obra { display: grid; grid-template-columns: 200px 1fr; gap: 20px; align-items: start; }
+  .ficha-obra .caixa-desenho { min-height: 250px; }
+  .recomendo { border: 3px solid var(--urucum); border-radius: 14px; padding: 10px 14px; }
+  .recomendo .rotulo { font-size: 16px; }
+  .ideias { margin: 18px 0 0; padding: 14px 18px; background: var(--papel); border-radius: var(--raio); font-size: 16px; }
+  .ideias h2 { margin: 0 0 6px; font-size: 18px; color: var(--urucum); }
+  .ideias ul { margin: 0; padding-left: 20px; }
+  @media screen and (max-width: 720px) { .ficha-obra { grid-template-columns: 1fr; } }
+  @media print { .ficha-obra { grid-template-columns: 48mm 1fr; } .ficha-obra .caixa-desenho { min-height: 52mm; } }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../index.html">← Crianças de 9 e 10 anos</a>
+  <p class="olho">LER, ASSISTIR E CONTAR</p>
+  <h1>Resenha: “eu recomendo porque…”</h1>
+  <p>Conte para os colegas o que você leu, assistiu ou ouviu, e diga se vale a pena.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="barra">
+    <div class="marcas" role="radiogroup" aria-label="O que vou resenhar">
+      <label><input type="radio" name="obra" data-campo="obra" value="livro"> livro</label>
+      <label><input type="radio" name="obra" data-campo="obra" value="filme"> filme</label>
+      <label><input type="radio" name="obra" data-campo="obra" value="video"> vídeo</label>
+      <label><input type="radio" name="obra" data-campo="obra" value="historia"> história contada</label>
+    </div>
+    <div class="acoes-folha">
+      <button type="button" class="btn principal" data-acao="imprimir">Imprimir o que escrevi</button>
+      <button type="button" class="btn" data-acao="imprimir-branco">Imprimir folha em branco</button>
+      <button type="button" class="btn" data-acao="limpar">Apagar</button>
+    </div>
+  </div>
+
+  <article class="folha">
+    <div class="folha-topo"><div><h2>Minha resenha</h2><p class="sub">Boe Eno Moto · Crianças de 9 e 10 anos</p></div>
+      <div class="marcas so-papel" aria-hidden="true" id="tipo-papel">☐ livro &nbsp; ☐ filme &nbsp; ☐ vídeo &nbsp; ☐ história contada</div></div>
+    <div class="identifica">
+      <div><label for="nome">Nome</label><input id="nome" class="linha" data-campo="nome"></div>
+      <div><label for="turma">Turma</label><input id="turma" class="linha" data-campo="turma"></div>
+      <div><label for="data">Data</label><input id="data" class="linha" data-campo="data" data-hoje></div>
+    </div>
+    <div class="faixa"></div>
+    <div data-banco="Coisas,Pessoas,Ações,Para dizer"></div>
+
+    <div class="ficha-obra bloco">
+      <div><span class="rotulo">Capa ou cena</span><div class="caixa-desenho">Desenhe a capa ou a cena de que mais gostou.</div></div>
+      <div>
+        <div class="bloco"><span class="rotulo">Título</span><input class="linha titulo" data-campo="titulo"></div>
+        <div class="bloco duas">
+          <div><span class="rotulo" id="rot-autor">Quem escreveu, fez ou contou</span><input class="linha" data-campo="autor" aria-labelledby="rot-autor"></div>
+          <div><span class="rotulo">Onde li, vi ou ouvi</span><input class="linha" data-campo="onde"></div>
+        </div>
+        <div class="bloco"><span class="rotulo">Minha nota</span><div data-estrelas="nota"></div></div>
+        <div class="bloco"><span class="rotulo">Do que fala (sem contar o final!)</span><div class="campo" style="--l:3" data-campo="resumo"></div></div>
+      </div>
+    </div>
+    <div class="bloco duas">
+      <div><span class="rotulo">Personagem preferido e por quê</span><div class="campo" style="--l:3" data-campo="personagem"></div></div>
+      <div><span class="rotulo">A parte de que mais gostei</span><div class="campo" style="--l:3" data-campo="parte"></div></div>
+    </div>
+    <div class="bloco recomendo">
+      <div class="marcas">
+        <label><input type="radio" name="rec" data-campo="rec" value="sim"> <b>Eu recomendo</b></label>
+        <label><input type="radio" name="rec" data-campo="rec" value="nao"> <b>Eu não recomendo</b></label>
+      </div>
+      <span class="rotulo">… porque</span>
+      <div class="campo" style="--l:4" data-campo="porque" data-dica="Dê pelo menos dois motivos."></div>
+      <div class="duas" style="margin-top:6px">
+        <div><span class="rotulo">Recomendo para quem gosta de…</span><input class="linha" data-campo="para-quem"></div>
+        <div><span class="rotulo">Uma palavra Bororo para esta obra</span><input class="linha" lang="bor" data-campo="palavra" placeholder="ex.: aidugiri (bonito, bom)"></div>
+      </div>
+    </div>
+  </article>
+
+  <section class="ideias nao-imprime">
+    <h2>Ideias do que resenhar</h2>
+    <ul>
+      <li>Um livro da biblioteca da escola ou de casa.</li>
+      <li>Uma história contada por alguém da família ou da aldeia.</li>
+      <li>A história <i lang="bor">Bakuruie maragodure tori ji</i>, na atividade <a href="../../7-8-anos/textos/">Ler, interpretar e traduzir</a> da pasta de 7 a 8 anos.</li>
+      <li>Um vídeo da página <a href="../../../pt/videos.html">Vídeos</a> da Plataforma, escolhido com a professora ou o professor.</li>
+    </ul>
+  </section>
+  <p class="dica-papel"><b>Para o papel:</b> a resenha cabe numa folha A4. Depois de impressas, as resenhas da turma podem virar um mural ou um livrinho de recomendações.</p>
+</main>
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
+<script src="../comum/palavras.js?v=1"></script>
+<script src="../comum/folha.js?v=1"></script>
+<script>
+(function () {
+  var nomes = { livro: "livro", filme: "filme", video: "vídeo", historia: "história contada" };
+  function marcar(branco) {
+    var t = branco ? "" : Folha.ler("obra");
+    document.getElementById("tipo-papel").textContent = Object.keys(nomes).map(function (k) { return (k === t ? "☒ " : "☐ ") + nomes[k]; }).join("   ");
+  }
+  Folha.aoMudar(function (id) { if (id === "obra") marcar(); });
+  document.addEventListener("folha:branco", function (e) { marcar(e.detail); });
+  marcar();
+})();
+</script>
+</body>
+</html>

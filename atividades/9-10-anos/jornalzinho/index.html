@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jornalzinho · Crianças de 9 e 10 anos · Boe Eno Moto</title>
+<meta name="description" content="Montar um jornalzinho da turma ou da família, com notícia, entrevista, tirinha e a palavra Bororo da edição. Na tela ou impresso.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../comum/folha.css?v=1">
+<style>
+  input.jornal-nome { text-align: center; font: 900 34px/1.1 Georgia, serif; letter-spacing: .02em; }
+  .jornal-linha { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 3px double var(--texto); border-bottom: 3px double var(--texto); padding: 6px 0; margin: 8px 0 16px; font-size: 15px; }
+  .jornal-linha .marcas { margin: 0; }
+  .jornal-linha input.linha { width: 140px; display: inline-block; }
+  .secao { font: 900 14px/1 system-ui, sans-serif; letter-spacing: .14em; color: #fff; background: var(--urucum); display: inline-block; padding: 5px 10px; border-radius: 4px; margin: 6px 0 8px; }
+  .manchete { display: grid; grid-template-columns: 1fr 230px; gap: 16px; align-items: start; }
+  .perguntas { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; }
+  .perguntas label { font-size: 13px; font-weight: 800; color: var(--cinza); }
+  .entrevista .p { font-weight: 800; color: var(--urucum); }
+  .par { display: grid; grid-template-columns: 34px 1fr; gap: 2px 6px; align-items: start; margin-bottom: 6px; }
+  .par b { font-size: 18px; line-height: 2em; }
+  @media screen and (max-width: 720px) { .manchete, .perguntas { grid-template-columns: 1fr; } }
+  @media print { input.jornal-nome { font-size: 24pt; } .manchete { grid-template-columns: 1fr 55mm; } }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../index.html">← Crianças de 9 e 10 anos</a>
+  <p class="olho">NOTÍCIAS · ENTREVISTAS · TIRINHAS</p>
+  <h1>Jornalzinho da turma ou da família</h1>
+  <p>Seja repórter: escreva uma notícia, faça uma entrevista, desenhe uma tirinha e escolha a palavra Bororo da edição.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="barra">
+    <div class="marcas" role="radiogroup" aria-label="Que jornal é este">
+      <label><input type="radio" name="tipo" data-campo="tipo" value="turma"> da turma</label>
+      <label><input type="radio" name="tipo" data-campo="tipo" value="familia"> da família</label>
+    </div>
+    <div class="acoes-folha">
+      <button type="button" class="btn principal" data-acao="imprimir">Imprimir o que escrevi</button>
+      <button type="button" class="btn" data-acao="imprimir-branco">Imprimir folha em branco</button>
+      <button type="button" class="btn" data-acao="limpar">Apagar</button>
+    </div>
+  </div>
+
+  <article class="folha">
+    <input class="linha jornal-nome" data-campo="nome-jornal" aria-label="Nome do jornal" placeholder="Nome do jornal">
+    <div class="jornal-linha">
+      <span>Jornal <span id="tipo-txt">da turma</span> · Edição nº <input class="linha" style="width:60px" data-campo="edicao" aria-label="Número da edição"></span>
+      <span>Data: <input class="linha" data-campo="data" data-hoje aria-label="Data"></span>
+      <span>Repórteres: <input class="linha" style="width:220px" data-campo="nome" aria-label="Repórteres"></span>
+    </div>
+    <div data-banco="Quando,Pessoas,Natureza,Ações"></div>
+
+    <section class="bloco">
+      <span class="secao">NOTÍCIA</span>
+      <div class="manchete">
+        <div>
+          <span class="rotulo">Manchete (o título da notícia)</span>
+          <input class="linha titulo" data-campo="manchete">
+          <p class="ajuda" style="margin-top:10px">Antes de escrever, responda:</p>
+          <div class="perguntas">
+            <div><label>O que aconteceu?</label><input class="linha" data-campo="n-que"></div>
+            <div><label>Com quem?</label><input class="linha" data-campo="n-quem"></div>
+            <div><label>Quando?</label><input class="linha" data-campo="n-quando"></div>
+            <div><label>Onde?</label><input class="linha" data-campo="n-onde"></div>
+            <div><label>Como?</label><input class="linha" data-campo="n-como"></div>
+            <div><label>Por quê?</label><input class="linha" data-campo="n-porque"></div>
+          </div>
+        </div>
+        <div><span class="rotulo">Foto ou desenho</span><div data-figura="n-fig"></div></div>
+      </div>
+      <span class="rotulo" style="margin-top:10px">A notícia</span>
+      <div class="campo" style="--l:8" data-campo="noticia" data-dica="Comece pelo mais importante…"></div>
+    </section>
+
+    <section class="bloco quebra">
+      <span class="secao">ENTREVISTA</span>
+      <div class="duas">
+        <div><span class="rotulo">Quem foi entrevistado</span><input class="linha" data-campo="e-quem"></div>
+        <div><span class="rotulo">Quem é (avó, professor, colega…)</span><input class="linha" data-campo="e-papel"></div>
+      </div>
+      <p class="ajuda" style="margin-top:8px">Ideias de pergunta: Como era a aldeia quando você era criança? Qual é a sua palavra Bororo preferida? Do que você brincava?</p>
+      <div class="entrevista">
+        <div class="par"><b class="p">P:</b><input class="linha" data-campo="e-p1"><b>R:</b><div class="campo" style="--l:2" data-campo="e-r1"></div></div>
+        <div class="par"><b class="p">P:</b><input class="linha" data-campo="e-p2"><b>R:</b><div class="campo" style="--l:2" data-campo="e-r2"></div></div>
+        <div class="par"><b class="p">P:</b><input class="linha" data-campo="e-p3"><b>R:</b><div class="campo" style="--l:2" data-campo="e-r3"></div></div>
+        <div class="par"><b class="p">P:</b><input class="linha" data-campo="e-p4"><b>R:</b><div class="campo" style="--l:2" data-campo="e-r4"></div></div>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <span class="secao">TIRINHA</span>
+      <div class="tirinha">
+        <div class="quadro"><div data-figura="t-f1"></div><div class="balao"><div class="campo" data-campo="t-b1" data-dica="Fala"></div></div></div>
+        <div class="quadro"><div data-figura="t-f2"></div><div class="balao"><div class="campo" data-campo="t-b2" data-dica="Fala"></div></div></div>
+        <div class="quadro"><div data-figura="t-f3"></div><div class="balao"><div class="campo" data-campo="t-b3" data-dica="Fala"></div></div></div>
+      </div>
+    </section>
+
+    <section class="bloco duas">
+      <div>
+        <span class="secao">PALAVRA BORORO DA EDIÇÃO</span>
+        <button type="button" class="btn nao-imprime" id="sortear" style="margin-left:6px">🎲 Sortear</button>
+        <div class="duas" style="gap:10px">
+          <div><span class="rotulo">Palavra</span><input class="linha titulo" lang="bor" data-campo="pal"></div>
+          <div><span class="rotulo">Quer dizer</span><input class="linha" data-campo="pal-pt"></div>
+        </div>
+        <span class="rotulo" style="margin-top:6px">Uma frase com ela</span>
+        <div class="campo" style="--l:2" data-campo="pal-frase"></div>
+      </div>
+      <div>
+        <span class="secao">RECADOS E AVISOS</span>
+        <div class="campo" style="--l:5" data-campo="recados" data-dica="Aniversários, festas, jogos, pedidos…"></div>
+      </div>
+    </section>
+
+    <p class="creditos" data-creditos></p>
+  </article>
+
+  <p class="dica-papel"><b>Para o papel:</b> o jornal sai em duas folhas A4 (notícia na primeira; entrevista, tirinha e recados na segunda).
+    Cada grupo pode imprimir em branco, escrever à mão e colar fotos ou desenhos.</p>
+</main>
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita. Palavras do Dicionário Boe Eno Moto; grafias a conferir com professoras e professores Boe.</footer>
+<script src="../comum/palavras.js?v=1"></script>
+<script src="../comum/folha.js?v=1"></script>
+<script>
+(function () {
+  function tipo() { document.getElementById("tipo-txt").textContent = Folha.ler("tipo") === "familia" ? "da família" : "da turma"; }
+  Folha.aoMudar(function (id) { if (id === "tipo") tipo(); });
+  tipo();
+  document.getElementById("sortear").addEventListener("click", function () {
+    var todas = []; Object.keys(BANCO).forEach(function (g) { todas = todas.concat(BANCO[g]); });
+    var p = todas[Math.floor(Math.random() * todas.length)];
+    [["pal", p[0]], ["pal-pt", p[1]]].forEach(function (x) {
+      var c = document.querySelector('[data-campo="' + x[0] + '"]'); c.value = x[1]; c.dispatchEvent(new Event("input"));
+    });
+  });
+})();
+</script>
+</body>
+</html>

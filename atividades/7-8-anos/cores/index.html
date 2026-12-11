@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cores em Bororo · Atividades Bororo · Boe Eno Moto</title>
+<meta name="description" content="Observe a cor ou o padrão e escolha a palavra em Bororo. Com ficha para imprimir e pintar.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<style>
+  [hidden] { display: none !important; }
+  .placar { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-weight: 800; margin-bottom: 10px; }
+  .placar span { color: var(--cinza); }
+  .quadro-cor { width: 100%; aspect-ratio: 4 / 3; border-radius: 16px; border: 3px solid #DDD7C6; }
+  .opcoes-cor { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .opcoes-cor .opcao { justify-content: center; font-size: 22px; font-weight: 800; }
+  #retorno { min-height: 3.2em; margin: 14px 0 0; font-size: 19px; }
+  #retorno b { color: var(--urucum); }
+  .acoes { justify-content: space-between; }
+  .creditos-cores { font-size: 13px; color: var(--cinza); margin-top: 16px; }
+  @media (max-width: 480px) { .opcoes-cor { grid-template-columns: 1fr; } }
+  /* ficha para pintar */
+  .cores-ficha { display: grid; grid-template-columns: 1fr 1fr; gap: 10mm 10mm; margin-top: 8mm; }
+  .cores-ficha .item { display: grid; grid-template-columns: 46mm 1fr; gap: 5mm; align-items: center; break-inside: avoid; }
+  .cores-ficha .pintar { width: 46mm; height: 36mm; border: 2px solid #111; border-radius: 3mm; }
+  .cores-ficha b { font: 800 15pt "Courier New", monospace; letter-spacing: .06em; display: block; }
+  .cores-ficha small { font-size: 10pt; color: #555; }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../">← Crianças de 7 a 8 anos</a>
+  <h1>Cores em Bororo</h1>
+  <p>Observe a cor ou o padrão e escolha a palavra correspondente em Bororo.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="palco" id="quiz">
+    <div>
+      <div class="placar"><span id="progresso"></span><b id="pontos"></b></div>
+      <div id="amostra" class="quadro-cor" role="img" aria-label="Cor ou padrão da pergunta"></div>
+    </div>
+    <div>
+      <p class="pergunta">Qual é o nome desta cor em Bororo?</p>
+      <div id="opcoes" class="opcoes-cor"></div>
+      <p id="retorno" aria-live="polite"></p>
+      <div class="acoes">
+        <button type="button" class="btn" id="reiniciar">Reiniciar</button>
+        <button type="button" class="btn principal" id="proxima" disabled>Próxima →</button>
+      </div>
+    </div>
+  </div>
+  <div class="fim" id="fim" hidden>
+    <div class="estrelas" id="estrelas"></div>
+    <h2>Atividade concluída</h2>
+    <p id="resultado" aria-live="polite"></p>
+    <div class="acoes" style="justify-content:center">
+      <button type="button" class="btn principal" id="denovo">Jogar novamente</button>
+      <button type="button" class="btn" onclick="window.print()">Imprimir ficha para pintar</button>
+    </div>
+  </div>
+  <p style="margin-top:16px"><button type="button" class="btn" onclick="window.print()">🖨 Imprimir ficha para pintar</button></p>
+  <p class="creditos-cores">Palavras conferidas no Dicionário Boe Eno Moto. Atividade adaptada de um jogo de cores com vocabulário de
+    Fabrício Ferraz Gerardi e Hing Man Chiu (CC BY 4.0). Grafias em revisão com professoras e professores Boe.</p>
+</main>
+
+<div class="ficha" aria-hidden="true">
+  <section class="folha">
+    <h1>Cores em Bororo</h1>
+    <div class="faixa"></div>
+    <div class="campos"><span>Nome:</span><span>Escola:</span><span>Data:</span></div>
+    <p class="instr">Leia a palavra em Bororo e pinte o quadrado com a cor certa. Em <b>akadurewu</b> faça listras; em <b>atugorewu</b> faça pintas.</p>
+    <div class="cores-ficha" id="ficha"></div>
+    <p class="creditos">Plataforma Boe Eno Moto · Dicionário Boe Eno Moto · vocabulário de cores de F. F. Gerardi e H. M. Chiu (CC BY 4.0).</p>
+  </section>
+</div>
+
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
+<script>
+(function () {
+  "use strict";
+  /* [palavra Bororo, português, cor ou padrão]. kaworurewu serve para azul e verde. */
+  var CORES = [
+    ["kigadurewu", "branco", "#F6F6F6"],
+    ["corewu", "preto", "#1F1F20"],
+    ["kujagurewu", "vermelho", "#B71C1C"],
+    ["ekurewu", "amarelo", "#F6C445"],
+    ["kaworurewu", "azul", "#2A7AB9"],
+    ["kaworurewu", "verde", "#1B5E20"],
+    ["kagorirewu", "roxo", "#6A3D8F"],
+    ["akadurewu", "listrado", "repeating-linear-gradient(45deg, #EEEEEE 0 13px, #454545 13px 26px)"],
+    ["atugorewu", "pintado, malhado", "radial-gradient(circle at 25% 25%, #30271E 0 12%, transparent 13%) 0 0 / 70px 70px, radial-gradient(circle at 75% 75%, #30271E 0 12%, transparent 13%) 0 0 / 70px 70px, #D5A55B"]
+  ];
+  var $ = function (id) { return document.getElementById(id); };
+  function embaralhar(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  var palavras = CORES.map(function (c) { return c[0]; }).filter(function (p, i, a) { return a.indexOf(p) === i; });
+  var perguntas, n, pontos;
+
+  function iniciar() { perguntas = embaralhar(CORES); n = 0; pontos = 0; $("quiz").hidden = false; $("fim").hidden = true; mostrar(); }
+  function mostrar() {
+    var q = perguntas[n];
+    $("progresso").textContent = "Questão " + (n + 1) + " de " + perguntas.length;
+    $("pontos").textContent = "Pontos: " + pontos;
+    $("amostra").style.background = q[2];
+    $("amostra").setAttribute("aria-label", q[1]);
+    $("retorno").textContent = "";
+    $("proxima").disabled = true;
+    $("proxima").textContent = n === perguntas.length - 1 ? "Ver resultado" : "Próxima →";
+    var outras = embaralhar(palavras.filter(function (p) { return p !== q[0]; })).slice(0, 3);
+    $("opcoes").innerHTML = "";
+    embaralhar([q[0]].concat(outras)).forEach(function (p) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opcao"; b.lang = "bor"; b.textContent = p;
+      b.addEventListener("click", function () {
+        var certo = p === q[0];
+        if (certo) pontos++;
+        Array.prototype.forEach.call($("opcoes").children, function (o) { o.disabled = true; if (o.textContent === q[0]) o.classList.add("certa"); });
+        if (!certo) b.classList.add("errada");
+        $("retorno").innerHTML = (certo ? "Muito bem! " : "A resposta é ") + "<b lang=\"bor\">" + q[0] + "</b>: " + q[1] + ".";
+        $("pontos").textContent = "Pontos: " + pontos;
+        $("proxima").disabled = false; $("proxima").focus();
+      });
+      $("opcoes").appendChild(b);
+    });
+  }
+  $("proxima").addEventListener("click", function () {
+    n++;
+    if (n < perguntas.length) { mostrar(); return; }
+    $("quiz").hidden = true; $("fim").hidden = false;
+    var pct = Math.round(100 * pontos / perguntas.length);
+    $("resultado").textContent = "Você acertou " + pontos + " de " + perguntas.length + " cores (" + pct + "%).";
+    $("estrelas").textContent = pct >= 90 ? "★★★" : pct >= 60 ? "★★☆" : "★☆☆";
+  });
+  $("reiniciar").addEventListener("click", iniciar);
+  $("denovo").addEventListener("click", iniciar);
+
+  /* ficha para pintar: uma vez cada palavra (kaworurewu: azul ou verde) */
+  palavras.forEach(function (p) {
+    var pt = CORES.filter(function (c) { return c[0] === p; }).map(function (c) { return c[1]; }).join(" ou ");
+    var item = document.createElement("div"); item.className = "item";
+    item.innerHTML = '<div class="pintar"></div><div><b lang="bor">' + p + '</b><small>(' + pt + ')</small></div>';
+    $("ficha").appendChild(item);
+  });
+  iniciar();
+})();
+</script>
+</body>
+</html>
