@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debate · Crianças de 9 e 10 anos · Boe Eno Moto</title>
+<meta name="description" content="Debates simples sobre temas do dia a dia: escolher um lado, escrever argumentos, ouvir os colegas e votar. Na tela ou impresso.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../comum/folha.css?v=1">
+<style>
+  .temas-debate { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; margin: 0 0 18px; }
+  .tema { font: inherit; text-align: left; border: 3px solid transparent; background: var(--papel); border-radius: 14px; padding: 12px 14px; cursor: pointer; box-shadow: 0 2px 0 rgba(0,0,0,.08); }
+  .tema:hover, .tema:focus-visible { border-color: var(--pena); }
+  .tema[aria-pressed="true"] { border-color: var(--urucum); }
+  .tema small { display: block; color: var(--cinza); font-size: 13px; }
+  .lados { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .lado { border: 3px solid var(--texto); border-radius: 14px; padding: 10px 14px; }
+  .lado:first-child { border-color: var(--urucum); }
+  .lado h3 { margin: 0 0 4px; }
+  .lado h3 input { font-weight: 900; font-size: 22px; }
+  .arg { display: grid; grid-template-columns: 22px 1fr; gap: 4px; align-items: start; }
+  .arg b { line-height: 2em; color: var(--cinza); }
+  .combinados { columns: 2; margin: 4px 0 0; padding-left: 20px; font-size: 15px; }
+  .frases { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+  .frases span { background: #F7F1E2; border-radius: 999px; padding: 3px 12px; font-size: 15px; }
+  .ferramentas { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 18px 0 0; }
+  .ferramenta { background: var(--papel); border-radius: var(--raio); padding: 14px 18px; }
+  .ferramenta h2 { margin: 0 0 8px; font-size: 18px; color: var(--urucum); }
+  .relogio { font: 900 54px/1 ui-monospace, monospace; margin: 4px 0 10px; }
+  .relogio.fim { color: var(--urucum); }
+  .votos { display: grid; grid-template-columns: 1fr auto auto auto; gap: 8px; align-items: center; font-size: 18px; }
+  .votos output { font: 900 30px/1 ui-monospace, monospace; min-width: 44px; text-align: center; }
+  .votos button { font: inherit; font-weight: 900; width: 40px; height: 40px; border-radius: 50%; border: 0; background: var(--fundo); cursor: pointer; }
+  @media screen and (max-width: 720px) { .lados, .ferramentas { grid-template-columns: 1fr; } .combinados { columns: 1; } }
+  @media print { .lado h3 input { font-size: 14pt; } .combinados { font-size: 10pt; } .frases span { font-size: 9.5pt; padding: 0 3mm; } }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../index.html">← Crianças de 9 e 10 anos</a>
+  <p class="olho">PENSAR, FALAR E OUVIR</p>
+  <h1>Debate: o que é melhor?</h1>
+  <p>Escolha um tema, separe a turma em dois lados, escreva os argumentos e, no fim, votem.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <p class="nao-imprime" style="margin:0 0 8px"><b>1. Escolha o tema</b> (ou escreva outro na folha):</p>
+  <div class="temas-debate nao-imprime" id="temas"></div>
+
+  <div class="barra">
+    <b>2. Escreva os argumentos</b>
+    <div class="acoes-folha">
+      <button type="button" class="btn principal" data-acao="imprimir">Imprimir o que escrevi</button>
+      <button type="button" class="btn" data-acao="imprimir-branco">Imprimir folha em branco</button>
+      <button type="button" class="btn" data-acao="limpar">Apagar</button>
+    </div>
+  </div>
+
+  <article class="folha">
+    <div class="folha-topo"><div><h2>Folha de debate</h2><p class="sub">Boe Eno Moto · Crianças de 9 e 10 anos</p></div></div>
+    <div class="identifica">
+      <div><label for="nome">Nome ou grupo</label><input id="nome" class="linha" data-campo="nome"></div>
+      <div><label for="turma">Turma</label><input id="turma" class="linha" data-campo="turma"></div>
+      <div><label for="data">Data</label><input id="data" class="linha" data-campo="data" data-hoje></div>
+    </div>
+    <div class="faixa"></div>
+
+    <div data-banco="Natureza,Pessoas,Ações,Para dizer"></div>
+    <div class="bloco"><span class="rotulo">Tema do debate</span><input class="linha titulo" data-campo="tema" placeholder="É melhor… ou…?"></div>
+    <div class="lados bloco">
+      <div class="lado">
+        <h3><input class="linha" data-campo="ladoA" aria-label="Lado A" placeholder="Lado A"></h3>
+        <p class="ajuda">Eu acho que é melhor porque…</p>
+        <div class="arg"><b>1</b><div class="campo" style="--l:2" data-campo="a1"></div></div>
+        <div class="arg"><b>2</b><div class="campo" style="--l:2" data-campo="a2"></div></div>
+        <div class="arg"><b>3</b><div class="campo" style="--l:2" data-campo="a3"></div></div>
+        <span class="rotulo">Um exemplo da nossa vida</span><div class="campo" style="--l:2" data-campo="a-ex"></div>
+      </div>
+      <div class="lado">
+        <h3><input class="linha" data-campo="ladoB" aria-label="Lado B" placeholder="Lado B"></h3>
+        <p class="ajuda">Eu acho que é melhor porque…</p>
+        <div class="arg"><b>1</b><div class="campo" style="--l:2" data-campo="b1"></div></div>
+        <div class="arg"><b>2</b><div class="campo" style="--l:2" data-campo="b2"></div></div>
+        <div class="arg"><b>3</b><div class="campo" style="--l:2" data-campo="b3"></div></div>
+        <span class="rotulo">Um exemplo da nossa vida</span><div class="campo" style="--l:2" data-campo="b-ex"></div>
+      </div>
+    </div>
+    <div class="bloco"><span class="rotulo">Um bom argumento do outro lado foi…</span><div class="campo" style="--l:2" data-campo="outro-lado"></div></div>
+    <div class="bloco"><span class="rotulo">Depois do debate, minha opinião é…</span><div class="campo" style="--l:2" data-campo="opiniao"></div></div>
+    <div class="bloco duas">
+      <div><span class="rotulo">Combinados do debate</span>
+        <ol class="combinados"><li>Uma pessoa fala de cada vez.</li><li>Levantar a mão para falar.</li><li>Ouvir até o fim.</li><li>Falar da ideia, não da pessoa.</li><li>Dar um motivo.</li><li>Pode mudar de opinião!</li></ol></div>
+      <div><span class="rotulo">Frases que ajudam</span>
+        <div class="frases"><span>Eu concordo com… porque…</span><span>Eu penso diferente porque…</span><span>Posso completar a ideia?</span><span>Por exemplo…</span><span>Você pode explicar melhor?</span></div></div>
+    </div>
+    <div class="bloco"><span class="rotulo">Resultado da votação</span>
+      <div class="duas"><div><input class="linha" data-campo="votosA" aria-label="Votos do lado A" placeholder="Lado A: ___ votos"></div><div><input class="linha" data-campo="votosB" aria-label="Votos do lado B" placeholder="Lado B: ___ votos"></div></div></div>
+  </article>
+
+  <div class="ferramentas nao-imprime">
+    <section class="ferramenta">
+      <h2>Tempo de fala</h2>
+      <div class="relogio" id="relogio" aria-live="off">1:00</div>
+      <div class="acoes-folha">
+        <button type="button" class="btn" data-seg="30">30 s</button>
+        <button type="button" class="btn" data-seg="60">1 min</button>
+        <button type="button" class="btn" data-seg="120">2 min</button>
+        <button type="button" class="btn principal" id="iniciar">Começar</button>
+      </div>
+    </section>
+    <section class="ferramenta">
+      <h2>Votação</h2>
+      <div class="votos">
+        <span id="nomeA">Lado A</span><button type="button" data-voto="A" data-d="-1" aria-label="Tirar um voto do lado A">−</button><output id="vA">0</output><button type="button" data-voto="A" data-d="1" aria-label="Dar um voto ao lado A">+</button>
+        <span id="nomeB">Lado B</span><button type="button" data-voto="B" data-d="-1" aria-label="Tirar um voto do lado B">−</button><output id="vB">0</output><button type="button" data-voto="B" data-d="1" aria-label="Dar um voto ao lado B">+</button>
+      </div>
+    </section>
+  </div>
+  <p class="dica-papel"><b>Para o papel:</b> imprima uma folha em branco para cada grupo. Cada lado escreve seus três argumentos antes de começar a falar.</p>
+</main>
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
+<script src="../comum/palavras.js?v=1"></script>
+<script src="../comum/folha.js?v=1"></script>
+<script>
+(function () {
+  var TEMAS = [
+    ["É melhor praia ou campo?", "Praia", "Campo", ""],
+    ["É melhor brincar no rio ou na mata?", "No rio (pobo)", "Na mata (itura)", "pobo · itura"],
+    ["É melhor o dia ou a noite?", "O dia (meriji)", "A noite (boe co)", "meriji · boe co"],
+    ["Dia de chuva ou dia de sol?", "Chuva (bubutu)", "Sol (meri)", "bubutu · meri"],
+    ["É melhor ir à roça ou pescar?", "Ir à roça (boepa)", "Pescar (wogu)", "boepa · wogu"],
+    ["Ler um livro ou ouvir uma história contada?", "Ler um livro (bapera)", "Ouvir uma história (bakaru)", "bapera · bakaru"],
+    ["É melhor brincar sozinho ou com os amigos?", "Sozinho", "Com os amigos (metuia)", "metuia"],
+    ["Criança deve ter celular?", "Sim", "Não", ""]
+  ];
+  var caixa = document.getElementById("temas");
+  function escrever(id, v) { var c = document.querySelector('[data-campo="' + id + '"]'); c.value = v; c.dispatchEvent(new Event("input")); }
+  function marcar() { var t = Folha.ler("tema") || ""; caixa.querySelectorAll(".tema").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.p === t ? "true" : "false"); }); }
+  TEMAS.forEach(function (t) {
+    var b = Folha.el("button", { type: "button", "class": "tema", "data-p": t[0] }, [Folha.el("b", { texto: t[0] })]);
+    if (t[3]) b.appendChild(Folha.el("small", { lang: "bor", texto: t[3] }));
+    b.addEventListener("click", function () { escrever("tema", t[0]); escrever("ladoA", t[1]); escrever("ladoB", t[2]); marcar(); nomes(); });
+    caixa.appendChild(b);
+  });
+  marcar();
+
+  /* votação */
+  function nomes() {
+    document.getElementById("nomeA").textContent = Folha.ler("ladoA") || "Lado A";
+    document.getElementById("nomeB").textContent = Folha.ler("ladoB") || "Lado B";
+  }
+  var votos = { A: 0, B: 0 };
+  document.querySelectorAll("[data-voto]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var l = b.dataset.voto; votos[l] = Math.max(0, votos[l] + parseInt(b.dataset.d, 10));
+      document.getElementById("v" + l).textContent = votos[l];
+      escrever("votos" + l, (Folha.ler("lado" + l) || "Lado " + l) + ": " + votos[l] + (votos[l] === 1 ? " voto" : " votos"));
+    });
+  });
+  Folha.aoMudar(function (id) { if (id === "ladoA" || id === "ladoB") nomes(); if (id === "tema") marcar(); });
+  document.addEventListener("folha:limpa", function () { votos = { A: 0, B: 0 }; document.getElementById("vA").textContent = 0; document.getElementById("vB").textContent = 0; nomes(); marcar(); });
+  nomes();
+
+  /* relógio */
+  var total = 60, resta = 60, timer = null, rel = document.getElementById("relogio"), ini = document.getElementById("iniciar");
+  function mostrar() { rel.textContent = Math.floor(resta / 60) + ":" + String(resta % 60).padStart(2, "0"); rel.classList.toggle("fim", resta === 0); }
+  function parar() { clearInterval(timer); timer = null; ini.textContent = "Começar"; }
+  document.querySelectorAll("[data-seg]").forEach(function (b) { b.addEventListener("click", function () { parar(); total = resta = parseInt(b.dataset.seg, 10); mostrar(); }); });
+  ini.addEventListener("click", function () {
+    if (timer) { parar(); return; }
+    if (resta === 0) resta = total;
+    ini.textContent = "Parar";
+    timer = setInterval(function () { resta--; mostrar(); if (resta <= 0) { resta = 0; mostrar(); parar(); } }, 1000);
+  });
+  mostrar();
+})();
+</script>
+</body>
+</html>

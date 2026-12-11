@@ -1,0 +1,17 @@
+{
+  "project": "bororo",
+  "terradoc_version": "0.24.0",
+  "source_commit": "a717ff302b2d5fccbbad80bc5845b35bc60361ba",
+  "source_ref": "atividades-9-10-anos",
+  "files": 13891,
+  "bytes": 145239259,
+  "modules": {
+    "dictionary": 4970,
+    "fauna": 97,
+    "ethnobotany": 302,
+    "encyclopedia": 571,
+    "bibliography": 196,
+    "videos": 10
+  },
+  "owned_by_terradoc": true
+}
