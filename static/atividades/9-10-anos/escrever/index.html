@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contos, quadrinhos e diário · Crianças de 9 e 10 anos · Boe Eno Moto</title>
+<meta name="description" content="Escrever um conto, uma história em quadrinhos ou uma página de diário, com palavras em Bororo. Na tela ou impresso.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../comum/folha.css?v=1">
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../index.html">← Crianças de 9 e 10 anos</a>
+  <p class="olho">ESCREVER · <span lang="bor">BAPERA ATUGODO</span></p>
+  <h1>Contos, quadrinhos e diário</h1>
+  <p>Escolha o que vai escrever. Tudo fica guardado neste aparelho e pode ser impresso.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="barra">
+    <div class="abas" role="group" aria-label="O que vou escrever">
+      <button type="button" data-aba="conto" data-titulo="Meu conto · bakaru">Conto</button>
+      <button type="button" data-aba="quadrinhos" data-titulo="Minha história em quadrinhos">Quadrinhos</button>
+      <button type="button" data-aba="diario" data-titulo="Meu diário">Diário</button>
+    </div>
+    <div class="acoes-folha">
+      <button type="button" class="btn principal" data-acao="imprimir">Imprimir o que escrevi</button>
+      <button type="button" class="btn" data-acao="imprimir-branco">Imprimir folha em branco</button>
+      <button type="button" class="btn" data-acao="limpar">Apagar</button>
+    </div>
+  </div>
+
+  <article class="folha">
+    <div class="folha-topo"><div><h2 data-titulo-aba>Meu conto</h2><p class="sub">Boe Eno Moto · Crianças de 9 e 10 anos</p></div></div>
+    <div class="identifica">
+      <div><label for="nome">Nome</label><input id="nome" class="linha" data-campo="nome"></div>
+      <div><label for="turma">Turma</label><input id="turma" class="linha" data-campo="turma"></div>
+      <div><label for="data">Data</label><input id="data" class="linha" data-campo="data" data-hoje></div>
+    </div>
+    <div class="faixa"></div>
+
+    <!-- CONTO -->
+    <section data-painel="conto">
+      <p class="instrucao">Planeje e escreva um conto (<span lang="bor">bakaru</span>). Use <b>pelo menos três palavras em Bororo</b>.</p>
+      <div class="bloco nao-imprime">
+        <button type="button" class="btn" id="sortear">🎲 Sortear uma ideia</button>
+      </div>
+      <div class="bloco"><span class="rotulo">Ideia</span><input class="linha" data-campo="conto-ideia" aria-label="Ideia do conto"></div>
+      <div data-banco></div>
+      <div class="bloco duas">
+        <div><span class="rotulo">Personagem 1</span><div data-figura="conto-fig1"></div><input class="linha" data-campo="conto-p1" aria-label="Nome do personagem 1" placeholder="Nome e como ele é"></div>
+        <div><span class="rotulo">Personagem 2</span><div data-figura="conto-fig2"></div><input class="linha" data-campo="conto-p2" aria-label="Nome do personagem 2" placeholder="Nome e como ele é"></div>
+      </div>
+      <div class="bloco duas">
+        <div><span class="rotulo">Onde acontece</span><input class="linha" data-campo="conto-onde"></div>
+        <div><span class="rotulo">Quando acontece</span><input class="linha" data-campo="conto-quando"></div>
+      </div>
+      <div class="bloco"><span class="rotulo">Título</span><input class="linha titulo" data-campo="conto-titulo"></div>
+      <div class="bloco"><span class="rotulo">1. Começo</span><p class="ajuda">Quem são os personagens? Onde estão?</p><div class="campo" style="--l:4" data-campo="conto-comeco" data-dica="Era uma vez…"></div></div>
+      <div class="bloco"><span class="rotulo">2. Meio: o problema</span><p class="ajuda">O que deu errado? O que os personagens fizeram?</p><div class="campo" style="--l:5" data-campo="conto-meio" data-dica="Um dia…"></div></div>
+      <div class="bloco"><span class="rotulo">3. Fim</span><p class="ajuda">Como o problema se resolveu? Como ficou cada um?</p><div class="campo" style="--l:4" data-campo="conto-fim" data-dica="Por fim…"></div></div>
+    </section>
+
+    <!-- QUADRINHOS -->
+    <section data-painel="quadrinhos" hidden>
+      <p class="instrucao">Conte uma história em <b>quatro quadros</b>. Escolha um desenho ou deixe o quadro em branco para desenhar.
+        Escreva a fala no balão e, embaixo, o que acontece.</p>
+      <div class="bloco"><span class="rotulo">Título</span><input class="linha titulo" data-campo="hq-titulo"></div>
+      <div data-banco="Pessoas,Ações,Para dizer"></div>
+      <div class="quadros">
+        <div class="quadro"><span class="num">1</span><div data-figura="hq-f1"></div><div class="balao"><div class="campo" data-campo="hq-b1" data-dica="Fala no balão"></div></div><div class="campo" style="--l:2" data-campo="hq-l1" data-dica="O que acontece"></div></div>
+        <div class="quadro"><span class="num">2</span><div data-figura="hq-f2"></div><div class="balao"><div class="campo" data-campo="hq-b2" data-dica="Fala no balão"></div></div><div class="campo" style="--l:2" data-campo="hq-l2" data-dica="O que acontece"></div></div>
+        <div class="quadro"><span class="num">3</span><div data-figura="hq-f3"></div><div class="balao"><div class="campo" data-campo="hq-b3" data-dica="Fala no balão"></div></div><div class="campo" style="--l:2" data-campo="hq-l3" data-dica="O que acontece"></div></div>
+        <div class="quadro"><span class="num">4</span><div data-figura="hq-f4"></div><div class="balao"><div class="campo" data-campo="hq-b4" data-dica="Fala no balão"></div></div><div class="campo" style="--l:2" data-campo="hq-l4" data-dica="O que acontece"></div></div>
+      </div>
+    </section>
+
+    <!-- DIÁRIO -->
+    <section data-painel="diario" hidden>
+      <p class="instrucao">Escreva sobre o seu dia. O diário é seu: escreva do seu jeito.</p>
+      <div class="bloco"><span class="rotulo">Hoje eu me senti</span>
+        <div class="marcas">
+          <label><input type="checkbox" data-campo="d-alegre" value="1"> alegre</label>
+          <label><input type="checkbox" data-campo="d-calmo" value="1"> calmo</label>
+          <label><input type="checkbox" data-campo="d-animado" value="1"> animado</label>
+          <label><input type="checkbox" data-campo="d-cansado" value="1"> cansado</label>
+          <label><input type="checkbox" data-campo="d-triste" value="1"> triste</label>
+          <label><input type="checkbox" data-campo="d-saudade" value="1"> com saudade</label>
+        </div>
+      </div>
+      <div data-banco="Quando,Natureza,Pessoas,Ações"></div>
+      <div class="bloco"><span class="rotulo"><span lang="bor">Awu meri ji</span> (hoje), eu…</span><div class="campo" style="--l:6" data-campo="d-hoje" data-dica="Conte o que você fez, com quem, onde…"></div></div>
+      <div class="bloco duas">
+        <div><span class="rotulo">Uma coisa que aprendi</span><div class="campo" style="--l:3" data-campo="d-aprendi"></div></div>
+        <div><span class="rotulo"><span lang="bor">Barogwato</span> (amanhã), quero…</span><div class="campo" style="--l:3" data-campo="d-amanha"></div></div>
+      </div>
+      <div class="bloco duas">
+        <div><span class="rotulo">Uma palavra Bororo que usei ou ouvi hoje</span><input class="linha" lang="bor" data-campo="d-palavra"></div>
+        <div><span class="rotulo">O que ela quer dizer</span><input class="linha" data-campo="d-sentido"></div>
+      </div>
+      <div class="bloco"><span class="rotulo">Desenhe um momento do seu dia</span><div class="caixa-desenho">Desenhe aqui no papel depois de imprimir.</div></div>
+    </section>
+
+    <p class="creditos" data-creditos></p>
+  </article>
+
+  <p class="dica-papel"><b>Para o papel:</b> “Imprimir folha em branco” sai com linhas para escrever à mão e quadros para desenhar.
+    “Imprimir o que escrevi” sai com o texto digitado. Também dá para salvar em PDF na janela de impressão.</p>
+</main>
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita. Palavras do Dicionário Boe Eno Moto; grafias a conferir com professoras e professores Boe.</footer>
+<script src="../comum/palavras.js?v=1"></script>
+<script src="../comum/folha.js?v=1"></script>
+<script>
+(function () {
+  var problemas = ["perdeu o caminho de volta", "a chuva (bubutu) não parava", "encontrou um amigo novo", "precisava atravessar o rio (pobo)",
+    "achou uma coisa misteriosa no chão", "esqueceu uma palavra muito importante", "ouviu um barulho estranho à noite", "queria ajudar a família (wobe)"];
+  function um(a) { return a[Math.floor(Math.random() * a.length)]; }
+  document.getElementById("sortear").addEventListener("click", function () {
+    var f = um(FIGURAS), l = um(LUGARES);
+    var txt = "Um(a) " + f.pt + " (" + f.p + ") " + l[1] + " (" + l[0] + ") que " + um(problemas) + ".";
+    var campo = document.querySelector('[data-campo="conto-ideia"]');
+    campo.value = txt; campo.dispatchEvent(new Event("input"));
+    Folha.salvar("conto-fig1", f.img);
+    Folha.recarregar([document.querySelector('[data-figura="conto-fig1"]')]);
+  });
+})();
+</script>
+</body>
+</html>

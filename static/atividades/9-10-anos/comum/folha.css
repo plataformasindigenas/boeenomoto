@@ -1,0 +1,153 @@
+/* Pasta "Crianças de 9 e 10 anos" — folhas de escrever (tela e papel A4).
+   Usa as cores de ../../vogais-consoantes/atividades.css (CULTURA.md do boeenomoto). */
+.olho { margin: 0; color: var(--urucum); font-size: 13px; font-weight: 800; letter-spacing: .12em; }
+header.topo .olho { margin-top: 10px; }
+[hidden] { display: none !important; }
+
+/* barra de ferramentas */
+.barra { position: sticky; top: 0; z-index: 5; background: var(--fundo); padding: 10px 0; display: flex; flex-wrap: wrap;
+  gap: 10px; align-items: center; justify-content: space-between; border-bottom: 2px solid #E4DDCB; margin-bottom: 18px; }
+.abas, .acoes-folha { display: flex; flex-wrap: wrap; gap: 8px; }
+.abas button { font: inherit; font-weight: 800; border: 0; border-radius: 999px; padding: 9px 18px; cursor: pointer;
+  background: var(--papel); color: var(--texto); box-shadow: 0 2px 0 rgba(0,0,0,.12); }
+.abas button[aria-pressed="true"] { background: var(--urucum); color: #fff; }
+.acoes-folha .btn { padding: 8px 16px; font-size: 16px; }
+.btn.alerta { background: var(--texto); color: #fff; }
+
+/* folha de papel */
+.folha { background: var(--papel); border-radius: var(--raio); padding: 26px 28px 30px; box-shadow: 0 2px 0 rgba(0,0,0,.08); }
+.folha-topo { display: flex; justify-content: space-between; gap: 16px; align-items: flex-end; flex-wrap: wrap; }
+.folha-topo h2 { margin: 0; color: var(--urucum); font-size: 28px; line-height: 1.1; }
+.folha-topo .sub { margin: 2px 0 0; color: var(--cinza); font-size: 15px; }
+.identifica { display: grid; grid-template-columns: 3fr 1.3fr 1.3fr; gap: 14px; margin: 14px 0 6px; }
+.identifica label, .rotulo { display: block; font-size: 13px; font-weight: 800; color: var(--cinza); letter-spacing: .04em; text-transform: uppercase; }
+.folha .faixa { margin: 12px 0 16px; }
+.instrucao { margin: 0 0 14px; }
+.bloco { margin: 0 0 16px; break-inside: avoid; page-break-inside: avoid; }
+.bloco > .rotulo { color: var(--urucum); margin-bottom: 2px; }
+.bloco .ajuda { font-size: 15px; color: var(--cinza); margin: 0 0 2px; }
+.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+
+/* lugares de escrever */
+input.linha { font: inherit; width: 100%; border: 0; border-bottom: 2px solid #CFC8B6; background: transparent; padding: 4px 2px; color: var(--texto); }
+input.linha:focus { outline: none; border-bottom-color: var(--pena); }
+input.titulo { font-size: 24px; font-weight: 800; }
+.campo { --l: 3; min-height: calc(var(--l) * 2em); line-height: 2em; padding: 0 6px; white-space: pre-wrap; word-wrap: break-word;
+  background-image: linear-gradient(transparent calc(2em - 1.5px), #CFC8B6 calc(2em - 1.5px));
+  background-size: 100% 2em; border-radius: 6px; cursor: text; }
+.campo:focus { outline: 3px solid var(--pena); outline-offset: 3px; }
+.campo:empty::before { content: attr(data-dica); color: #A3A08F; pointer-events: none; }
+.caixa-desenho { border: 2.5px dashed #CFC8B6; border-radius: 12px; min-height: 200px; display: grid; place-items: center;
+  color: #A3A08F; font-size: 15px; text-align: center; padding: 10px; }
+
+/* banco de palavras */
+.banco { background: #F7F1E2; border-radius: 14px; padding: 12px 14px; margin: 0 0 18px; }
+.banco-titulo { margin: 0; font-weight: 900; color: var(--texto); }
+.banco-dica { margin: 0 0 6px; font-size: 14px; color: var(--cinza); }
+.banco-grupo { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 6px; }
+.banco-nome { font-size: 12px; font-weight: 800; color: var(--cinza); text-transform: uppercase; letter-spacing: .06em; min-width: 82px; }
+.chip { font: inherit; border: 2px solid #E2D7BC; background: #fff; border-radius: 999px; padding: 3px 11px; cursor: pointer; display: inline-flex; gap: 6px; align-items: baseline; }
+.chip b { color: var(--urucum); }
+.chip small { color: var(--cinza); font-size: 13px; }
+.chip:hover, .chip:focus-visible { border-color: var(--pena); }
+
+/* figuras e quadrinhos */
+[data-figura] { position: relative; border: 2.5px solid var(--texto); border-radius: 10px; background: #fff; aspect-ratio: 4 / 3;
+  display: grid; place-items: center; overflow: hidden; cursor: pointer; }
+[data-figura].vazia { border-style: dashed; border-color: #B7B3A3; }
+[data-figura]:focus-visible { outline: 3px solid var(--pena); outline-offset: 2px; }
+[data-figura] img { width: 100%; height: 100%; object-fit: contain; }
+.fig-nome { position: absolute; left: 6px; bottom: 6px; background: rgba(255,253,248,.92); border-radius: 6px; padding: 0 8px; font-weight: 800; color: var(--urucum); font-size: 15px; }
+.fig-vazia { color: #A3A08F; font-size: 14px; padding: 12px; text-align: center; }
+.quadros { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.quadro { border: 2.5px solid var(--texto); border-radius: 14px; padding: 10px; break-inside: avoid; page-break-inside: avoid; }
+.quadro .num { font-weight: 900; color: var(--urucum); font-size: 14px; }
+.quadro [data-figura] { border-width: 1.5px; margin: 4px 0 8px; }
+.balao { position: relative; border: 2px solid var(--texto); border-radius: 18px; padding: 2px 8px; margin-bottom: 8px; background: #fff; }
+.balao::after { content: ""; position: absolute; left: 26px; top: -11px; width: 16px; height: 16px; background: #fff;
+  border-left: 2px solid var(--texto); border-top: 2px solid var(--texto); transform: rotate(45deg) skew(8deg, 8deg); }
+.balao .campo { background-image: none; --l: 2; }
+.tirinha { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+
+/* estrelas */
+[data-estrelas] { display: flex; gap: 4px; }
+[data-estrelas] button { font-size: 38px; line-height: 1; border: 0; background: none; color: #DDD7C6; cursor: pointer; padding: 0 2px; }
+[data-estrelas] button.acesa { color: var(--pena); }
+
+/* galeria */
+dialog.galeria { border: 0; border-radius: var(--raio); padding: 18px; max-width: min(860px, 94vw); max-height: 88vh; background: var(--papel); }
+dialog.galeria::backdrop { background: rgba(17,24,39,.45); }
+.galeria-titulo { margin: 0 0 10px; font-weight: 900; font-size: 20px; color: var(--urucum); }
+.galeria-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; margin-bottom: 14px; }
+.galeria-item { font: inherit; border: 2px solid #E2D7BC; background: #fff; border-radius: 12px; padding: 6px; cursor: pointer;
+  display: grid; gap: 2px; justify-items: center; }
+.galeria-item:hover, .galeria-item:focus-visible { border-color: var(--pena); }
+.galeria-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
+.galeria-item b { color: var(--urucum); font-size: 15px; }
+.galeria-item small { color: var(--cinza); font-size: 12px; }
+.galeria-branco { min-height: 120px; place-content: center; color: var(--cinza); font-weight: 800; border-style: dashed; }
+
+.creditos { font-size: 12px; color: var(--cinza); margin: 12px 0 0; }
+.dica-papel { background: #F7F1E2; border-left: 5px solid var(--pena); border-radius: 10px; padding: 10px 14px; font-size: 15px; margin: 18px 0 0; }
+
+@media screen and (max-width: 720px) {
+  .identifica, .duas, .tres, .quadros, .tirinha { grid-template-columns: 1fr; }
+  .folha { padding: 18px 14px 22px; }
+}
+
+/* ---------- papel A4 ---------- */
+@page { size: A4; margin: 12mm 13mm; }
+@media print {
+  /* atividades.css esconde o main ao imprimir (lá a ficha é outra); aqui a folha é o main. */
+  body > main { display: block !important; }
+  html, body { background: #fff !important; }
+  body { font-size: 11pt; }
+  .nao-imprime, .barra, header.topo .volta, header.topo > p:not(.olho), header.topo .faixa, footer.rodape, dialog, .dica-papel { display: none !important; }
+  header.topo { padding: 0; max-width: none; }
+  header.topo h1 { display: none; }
+  header.topo .olho { display: none; }
+  main { padding: 0; max-width: none; }
+  .folha { box-shadow: none; padding: 0; border-radius: 0; background: #fff; }
+  .folha-topo h2 { font-size: 20pt; }
+  .campo:empty::before { content: none; }
+  .campo:focus, input.linha:focus { outline: none; }
+  .banco { padding: 2.5mm 3.5mm; margin-bottom: 4mm; break-inside: avoid; }
+  .banco-grupo { display: inline; margin: 0; }
+  .banco-grupo .chip { display: inline-block; margin: .6mm .8mm .6mm 0; }
+  .banco-nome { margin: 0 1mm 0 2mm; }
+  .banco-titulo { display: inline; font-size: 9pt; margin-right: 3mm; }
+  .chip { padding: 0 1.8mm; border-width: 1px; font-size: 9pt; gap: 1mm; }
+  .chip small { font-size: 8pt; margin-left: .8mm; }
+  .banco-nome { font-size: 7pt; min-width: 0; display: inline; }
+  .folha-topo h2 { margin-bottom: 0; }
+  .folha-topo .sub { font-size: 8.5pt; }
+  [data-figura].vazia { border-style: solid; border-color: var(--texto); }
+  .caixa-desenho { color: transparent; }
+  .tirinha, .quadros, .duas, .tres { gap: 4mm; }
+  .bloco { margin-bottom: 4mm; }
+  .creditos { font-size: 7pt; }
+  .quebra { break-before: page; page-break-before: always; }
+  .campo { line-height: 1.75em; min-height: calc(var(--l) * 1.75em); background-size: 100% 1.75em;
+    background-image: linear-gradient(transparent calc(1.75em - 1px), #B9B29F calc(1.75em - 1px)); }
+  .balao .campo { background-image: none; }
+  .identifica { margin: 3mm 0 1mm; }
+  .folha .faixa { margin: 3mm 0 4mm; }
+  .instrucao { margin-bottom: 3mm; }
+  .caixa-desenho { min-height: 50mm; }
+  .duas [data-figura] { aspect-ratio: auto; height: 46mm; }
+  .quadro [data-figura] { aspect-ratio: auto; height: 40mm; }
+  .tirinha [data-figura] { aspect-ratio: auto; height: 38mm; }
+  .bloco .ajuda { font-size: 9.5pt; }
+  input.titulo { font-size: 15pt; padding: 1mm 0; }
+  input.linha { padding: 1mm 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+/* marcar (caixinhas) */
+.marcas { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 4px 0; }
+.marcas label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; font-size: 17px; }
+.marcas input { width: 22px; height: 22px; accent-color: var(--urucum); }
+@media print { .marcas input { width: 4.5mm; height: 4.5mm; } .marcas label { font-size: 11pt; } }
+.so-papel { display: none; }
+@media print { .so-papel { display: block; } }

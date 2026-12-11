@@ -19,4 +19,17 @@ Eight activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u w
 
 [**Open the folder Children aged 8** →](../atividades/8-anos/index.html)
 
+## Children aged 9 and 10
+
+Five **writing, reading and speaking** activities, with a bank of Bororo words on every sheet.
+They work on screen (the text is kept on the device) and can be **printed on A4**, blank for handwriting or with what was typed:
+
+- **Stories, comics and diary**: a story with a beginning, middle and end, a four-panel comic and a diary page.
+- **Class or family newspaper**: news, interview, comic strip, notices and the Bororo word of the issue.
+- **Book or film review**: a star rating and “I recommend it because…”.
+- **Debate**: everyday topics (beach or countryside? river or forest?), arguments for both sides, a speaking timer and a vote.
+- **Letters, poems and acrostics**: a letter with an envelope, a poem of the senses and acrostics.
+
+[**Open the folder Children aged 9 and 10** →](../atividades/9-10-anos/index.html)
+
 Words come from this platform's Dictionary, Encyclopedia and Fauna and from the Bororo Language Corpus. Spellings are still to be checked by Boe teachers, and the drawings of objects are provisional.

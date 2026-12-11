@@ -19,4 +19,17 @@ Oito atividades com o **alfabeto Bororo** (a b c d e g i j k m n o p r t u w):
 
 [**Abrir a pasta Crianças de 8 anos** →](../atividades/8-anos/index.html)
 
+## Crianças de 9 e 10 anos
+
+Cinco atividades de **escrita, leitura e conversa**, com um banco de palavras em Bororo em todas as folhas.
+Funcionam na tela (o texto fica guardado no aparelho) e podem ser **impressas em A4**, em branco para escrever à mão ou com o que foi digitado:
+
+- **Contos, quadrinhos e diário**: conto com começo, meio e fim, história em quatro quadros e página de diário.
+- **Jornalzinho da turma ou da família**: notícia, entrevista, tirinha, recados e a palavra Bororo da edição.
+- **Resenha de livro ou filme**: nota em estrelas e “eu recomendo porque…”.
+- **Debate**: temas do dia a dia (praia ou campo? rio ou mata?), argumentos dos dois lados, relógio de fala e votação.
+- **Cartas, poemas e acrósticos**: carta com envelope, poema dos sentidos e acrósticos.
+
+[**Abrir a pasta Crianças de 9 e 10 anos** →](../atividades/9-10-anos/index.html)
+
 As palavras vêm do Dicionário, da Enciclopédia e da Fauna desta plataforma e do Corpus da Língua Bororo. As grafias ainda serão conferidas por professoras e professores Boe, e os desenhos dos objetos são provisórios.
