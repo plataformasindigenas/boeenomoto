@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plantas · Atividades Bororo · Boe Eno Moto</title>
+<meta name="description" content="Olhe a foto e descubra o nome da planta em Bororo, jogue a memória das plantas e imprima a folha para ligar a foto ao nome.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<style>
+  /* Adaptado da atividade "Plantas do livro" da Plataforma Terena. Plantas: ../../plantas-dados.js */
+  [hidden] { display: none !important; }
+  .cuidado { display: flex; gap: 10px; align-items: center; background: #FBEDEA; border: 2px solid var(--urucum); border-radius: 14px; padding: 10px 14px; margin: 0 0 16px; font-size: 17px; }
+  .cuidado b { color: var(--urucum); }
+  .partes { display: flex; gap: 10px; flex-wrap: wrap; margin: 0 0 16px; }
+  .partes button { font: inherit; font-weight: 800; border: 0; border-radius: 999px; padding: 10px 20px; cursor: pointer; background: var(--papel); box-shadow: 0 2px 0 rgba(0,0,0,.12); color: var(--texto); }
+  .partes button[aria-pressed="true"] { background: var(--urucum); color: #fff; }
+  .placar { display: flex; justify-content: space-between; font-weight: 800; color: var(--cinza); margin-bottom: 8px; }
+  .placar b { color: var(--pena); }
+  .foto { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; display: block; }
+  .credito { font-size: 11px; color: var(--cinza); margin: 4px 0 0; }
+  .opcoes-planta { display: grid; gap: 12px; }
+  .opcoes-planta .opcao { flex-direction: column; align-items: center; gap: 0; font-size: 24px; font-weight: 800; }
+  .opcoes-planta .opcao small { font-size: 17px; color: var(--pena); font-weight: 700; }
+  .opcoes-planta .opcao:disabled { color: var(--texto); }
+  #retorno { min-height: 2.4em; font-size: 20px; margin: 12px 0 0; }
+  #retorno a { color: var(--pena); font-size: 16px; font-weight: 800; }
+  .memoria { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .carta { font: inherit; aspect-ratio: 1; border: 3px solid #DDD7C6; border-radius: 14px; background: var(--pena); cursor: pointer; padding: 0; overflow: hidden; position: relative; }
+  .carta::after { content: "?"; color: #fff; font-size: 40px; font-weight: 900; position: absolute; inset: 0; display: grid; place-items: center; }
+  .carta.aberta, .carta.feita { background: #fff; }
+  .carta.aberta::after, .carta.feita::after { content: none; }
+  .carta > * { visibility: hidden; }
+  .carta.aberta > *, .carta.feita > * { visibility: visible; }
+  .carta img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .carta .nome { display: grid; place-items: center; height: 100%; padding: 6px; text-align: center; font-weight: 900; font-size: 19px; color: var(--texto); line-height: 1.15; }
+  .carta .nome small { display: block; color: var(--pena); font-size: 15px; }
+  .carta.feita { border-color: var(--verde); }
+  .mem-topo { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-weight: 800; color: var(--cinza); flex-wrap: wrap; gap: 8px; }
+  @media (max-width: 600px) { .memoria { grid-template-columns: repeat(3, 1fr); } .carta .nome { font-size: 15px; } }
+  /* ficha para imprimir */
+  .ligar { display: grid; grid-template-columns: 44mm 1fr 1fr; gap: 3.5mm 8mm; align-items: center; margin-top: 4mm; }
+  .ligar img { width: 44mm; height: 29mm; object-fit: cover; border-radius: 3mm; }
+  .ligar .ponto { font-size: 22pt; color: #333; display: flex; justify-content: space-between; }
+  .ligar .nome-ficha { font: 800 15pt "Courier New", monospace; }
+  .ligar .nome-ficha small { display: block; font: 11pt sans-serif; color: #555; }
+  .desenho { border: 2px dashed #999; border-radius: 4mm; height: 40mm; margin-top: 3mm; display: flex; align-items: flex-end; padding: 3mm; font-size: 11pt; }
+  .creditos-ficha { font-size: 7pt; color: #555; margin-top: 4mm; }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../">← Crianças de 7 a 8 anos</a>
+  <h1>Plantas em Bororo</h1>
+  <p>Olhe a foto e descubra o nome da planta em Bororo. As plantas e os nomes são da página Etnobotânica da Plataforma.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <p class="cuidado"><span aria-hidden="true">🌿</span><span><b>Cuidado:</b> planta também é remédio. Não coma e não prepare plantas sem um adulto.</span></p>
+
+  <div class="partes" role="group" aria-label="Escolha o jogo">
+    <button type="button" data-parte="qual" aria-pressed="true">Qual é a planta?</button>
+    <button type="button" data-parte="memoria" aria-pressed="false">Jogo da memória</button>
+    <button type="button" class="btn" onclick="window.print()">🖨 Imprimir folha</button>
+  </div>
+
+  <section id="parte-qual">
+    <div class="palco" id="quiz">
+      <div>
+        <div class="placar"><span id="progresso"></span><b id="pontos"></b></div>
+        <img id="foto" class="foto" alt="Foto de uma planta">
+        <p class="credito" id="credito"></p>
+      </div>
+      <div>
+        <p class="pergunta">Qual é esta planta?</p>
+        <div class="opcoes-planta" id="opcoes"></div>
+        <p id="retorno" aria-live="polite"></p>
+        <div class="acoes">
+          <button type="button" class="btn" id="reiniciar">Recomeçar</button>
+          <button type="button" class="btn principal" id="proxima" disabled>Próxima →</button>
+        </div>
+      </div>
+    </div>
+    <div class="fim" id="fim" hidden>
+      <div class="estrelas" id="estrelas"></div>
+      <h2>Muito bem!</h2>
+      <p id="resultado" aria-live="polite"></p>
+      <div class="acoes" style="justify-content:center"><button type="button" class="btn principal" id="denovo">Jogar de novo</button></div>
+    </div>
+  </section>
+
+  <section id="parte-memoria" hidden>
+    <div class="mem-topo"><span>Encontre a foto e o nome de cada planta.</span><span id="mem-placar"></span>
+      <button type="button" class="btn" id="mem-novo">Novo jogo</button></div>
+    <div class="memoria" id="memoria"></div>
+  </section>
+
+  <p class="creditos-cores" style="font-size:13px;color:var(--cinza);margin-top:18px">Nomes conferidos na
+    <a href="../../../pt/ethnobotany.html">Etnobotânica</a> e no <a href="../../../pt/dictionary/index.html">Dicionário</a> da Plataforma Boe Eno Moto;
+    fotos do iNaturalist, com o autor e a licença de cada uma. Atividade adaptada da Plataforma Terena. Grafias a conferir com professoras e professores Boe.</p>
+</main>
+
+<div class="ficha" aria-hidden="true">
+  <section class="folha">
+    <h1>Plantas em Bororo</h1>
+    <div class="faixa"></div>
+    <div class="campos"><span>Nome:</span><span>Escola:</span><span>Data:</span></div>
+    <p class="instr">Ligue cada foto ao nome da planta.</p>
+    <div class="ligar" id="ficha-ligar"></div>
+    <p class="instr" style="margin-top:5mm">Desenhe uma planta que tem perto da sua casa e escreva o nome dela.</p>
+    <div class="desenho">Nome da planta: ______________________________</div>
+    <p class="creditos-ficha" id="ficha-creditos"></p>
+  </section>
+</div>
+
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
+<script src="../../plantas-dados.js?v=1"></script>
+<script>
+(function () {
+  "use strict";
+  /* Plantas conferidas na Etnobotânica e no Dicionário (../../plantas-dados.js). */
+  var PLANTAS = window.PLANTAS.map(function (p) { return { pt: p.pt, bor: p.p, foto: p.img, credito: p.c }; });
+  var $ = function (id) { return document.getElementById(id); };
+  function embaralhar(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function mk(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+
+  /* partes */
+  document.querySelectorAll("[data-parte]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.querySelectorAll("[data-parte]").forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+      $("parte-qual").hidden = b.dataset.parte !== "qual";
+      $("parte-memoria").hidden = b.dataset.parte !== "memoria";
+    });
+  });
+
+  /* Qual é a planta? — 8 fotos, 3 nomes */
+  var ordem, n, pontos;
+  function iniciar() { ordem = embaralhar(PLANTAS).slice(0, 8); n = 0; pontos = 0; $("quiz").hidden = false; $("fim").hidden = true; mostrar(); }
+  function mostrar() {
+    var q = ordem[n];
+    $("progresso").textContent = "Foto " + (n + 1) + " de " + ordem.length;
+    $("pontos").textContent = "Pontos: " + pontos;
+    $("foto").src = q.foto; $("credito").textContent = "Foto: " + q.credito;
+    $("retorno").textContent = ""; $("proxima").disabled = true;
+    $("proxima").textContent = n === ordem.length - 1 ? "Ver resultado" : "Próxima →";
+    var ops = $("opcoes"); ops.innerHTML = "";
+    embaralhar([q].concat(embaralhar(PLANTAS.filter(function (p) { return p !== q; })).slice(0, 2))).forEach(function (p) {
+      var b = mk("button", "opcao"); b.type = "button";
+      var g = mk("span", "", p.bor); g.lang = "bor"; b.appendChild(g); b.appendChild(mk("small", "", p.pt));
+      b.addEventListener("click", function () {
+        var certo = p === q; if (certo) pontos++;
+        Array.prototype.forEach.call(ops.children, function (o) { o.disabled = true; });
+        Array.prototype.forEach.call(ops.children, function (o) { if (o.firstChild.textContent === q.bor) o.classList.add("certa"); });
+        if (!certo) b.classList.add("errada");
+        $("retorno").innerHTML = "";
+        $("retorno").appendChild(document.createTextNode((certo ? "Muito bem! É " : "É ") + q.pt + ", em Bororo "));
+        var t = mk("b", "", q.bor); t.lang = "bor"; $("retorno").appendChild(t);
+        $("retorno").appendChild(document.createTextNode("."));
+        $("pontos").textContent = "Pontos: " + pontos;
+        $("proxima").disabled = false; $("proxima").focus();
+      });
+      ops.appendChild(b);
+    });
+  }
+  $("proxima").addEventListener("click", function () {
+    n++; if (n < ordem.length) { mostrar(); return; }
+    $("quiz").hidden = true; $("fim").hidden = false;
+    $("resultado").textContent = "Você acertou " + pontos + " de " + ordem.length + " plantas.";
+    $("estrelas").textContent = pontos >= 7 ? "★★★" : pontos >= 5 ? "★★☆" : "★☆☆";
+  });
+  $("reiniciar").addEventListener("click", iniciar);
+  $("denovo").addEventListener("click", iniciar);
+
+  /* Jogo da memória — 6 pares foto + nome */
+  var abertas = [], feitos = 0, jogadas = 0, travado = false;
+  function memoria() {
+    var grade = $("memoria"); grade.innerHTML = ""; abertas = []; feitos = 0; jogadas = 0; travado = false;
+    var escolhidas = embaralhar(PLANTAS).slice(0, 6), cartas = [];
+    escolhidas.forEach(function (p) { cartas.push({ p: p, tipo: "foto" }, { p: p, tipo: "nome" }); });
+    embaralhar(cartas).forEach(function (c) {
+      var b = mk("button", "carta"); b.type = "button"; b.setAttribute("aria-label", "Carta virada");
+      if (c.tipo === "foto") { var im = mk("img"); im.src = c.p.foto; im.alt = "Foto: " + c.p.pt; b.appendChild(im); }
+      else { var nm = mk("span", "nome", c.p.bor); nm.lang = "bor"; var sm = mk("small", "", c.p.pt); sm.lang = "pt-BR"; nm.appendChild(sm); b.appendChild(nm); }
+      b.addEventListener("click", function () {
+        if (travado || b.classList.contains("aberta") || b.classList.contains("feita")) return;
+        b.classList.add("aberta"); b.setAttribute("aria-label", c.tipo === "foto" ? "Foto: " + c.p.pt : c.p.bor + ", " + c.p.pt);
+        abertas.push({ b: b, c: c });
+        if (abertas.length < 2) return;
+        jogadas++;
+        var a = abertas[0], d = abertas[1]; abertas = [];
+        if (a.c.p === d.c.p) {
+          a.b.classList.add("feita"); d.b.classList.add("feita"); feitos++;
+          placar();
+        } else {
+          travado = true;
+          setTimeout(function () { [a.b, d.b].forEach(function (x) { x.classList.remove("aberta"); x.setAttribute("aria-label", "Carta virada"); }); travado = false; placar(); }, 1100);
+        }
+      });
+      grade.appendChild(b);
+    });
+    placar();
+  }
+  function placar() { $("mem-placar").textContent = feitos === 6 ? "Você encontrou os 6 pares em " + jogadas + " jogadas! ★" : "Pares: " + feitos + " de 6 · jogadas: " + jogadas; }
+  $("mem-novo").addEventListener("click", memoria);
+
+  /* folha para imprimir: 5 fotos e 5 nomes misturados */
+  var cinco = embaralhar(PLANTAS).slice(0, 5), nomes = embaralhar(cinco);
+  cinco.forEach(function (p, i) {
+    var im = mk("img"); im.src = p.foto; im.alt = "";
+    $("ficha-ligar").appendChild(im);
+    var pt = mk("span", "ponto"); pt.appendChild(mk("span", "", "•")); pt.appendChild(mk("span", "", "•")); $("ficha-ligar").appendChild(pt);
+    var nm = mk("span", "nome-ficha", nomes[i].bor); nm.lang = "bor"; nm.appendChild(mk("small", "", nomes[i].pt));
+    $("ficha-ligar").appendChild(nm);
+  });
+  $("ficha-creditos").textContent = "Plataforma Boe Eno Moto · Fotos: " + cinco.map(function (p) { return p.bor + " (" + p.pt + ") " + p.credito; }).join(" · ") + ".";
+
+  iniciar(); memoria();
+})();
+</script>
+</body>
+</html>

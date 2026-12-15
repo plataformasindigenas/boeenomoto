@@ -55,7 +55,6 @@
     }
     c.setAttribute("spellcheck", "false");
     var v = ler(id);
-    if (v == null && c.hasAttribute("data-hoje")) v = new Date().toLocaleDateString("pt-BR");
     if (v != null) { if (multi) c.innerText = v; else c.value = v; }
     c.addEventListener("input", function () {
       var t = multi ? c.innerText.replace(/\n$/, "") : c.value;
@@ -283,7 +282,8 @@
   window.Folha = {
     ler: ler, salvar: salvar, el: el, escrever: escreverNoCampo,
     aoMudar: function (f) { ouvintes.push(f); },
-    prepararCampo: prepararCampo, recarregar: recarregar
+    prepararCampo: prepararCampo, recarregar: recarregar,
+    esquecerCursor: function () { ultimoCampo = null; ultimaFaixa = null; }
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar); else iniciar();
 })();

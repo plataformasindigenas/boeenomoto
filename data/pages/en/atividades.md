@@ -7,7 +7,7 @@ Games and exercises to learn, practise and share the **Bororo language**, organi
 
 ## Children aged 7 to 8
 
-Nine activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u w):
+Ten activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u w):
 
 - **Bororo alphabet**: a video with music and an illustrated word for each letter.
 - **Vowels and consonants**: the word is shown with its vowels only or its consonants only.
@@ -15,6 +15,7 @@ Nine activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u w)
 - **Read, understand and translate**: two short texts from the Bororo Language Corpus.
 - **Parts of the body**: write the Bororo names of ten parts of the body.
 - **Memory game**: animal photos and Bororo words, for 1 or 2 players.
+- **Plants in Bororo**: look at the photo and find the plant's Bororo name; a memory game and a sheet to match photo and name.
 - **Colours in Bororo**: look at the colour or pattern and choose the word; a sheet to print and colour in.
 - **Crossword** and **word search**: nature and animals, the human body and colours.
 
@@ -22,7 +23,7 @@ Nine activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u w)
 
 ## Children aged 9 and 10
 
-Five **writing, reading and speaking** activities, with a bank of Bororo words on every sheet.
+Seven **writing, reading and speaking** activities, with a bank of Bororo words on every sheet.
 They work on screen (the text is kept on the device) and can be **printed on A4**, blank for handwriting or with what was typed:
 
 - **Stories, comics and diary**: a story with a beginning, middle and end, a four-panel comic and a diary page.
@@ -30,6 +31,8 @@ They work on screen (the text is kept on the device) and can be **printed on A4*
 - **Book or film review**: a star rating and “I recommend it because…”.
 - **Debate**: everyday topics (beach or countryside? river or forest?), arguments for both sides, a speaking timer and a vote.
 - **Letters, poems and acrostics**: a letter with an envelope, a poem of the senses and acrostics.
+- **Plant cards**: the Bororo name and text from the Ethnobotany page, a talk with an older relative and a card to fill in.
+- **Plant words and sentences**: complete, recognise from the photo, build sentences from the Dictionary and write.
 
 [**Open the folder Children aged 9 and 10** →](../atividades/9-10-anos/index.html)
 

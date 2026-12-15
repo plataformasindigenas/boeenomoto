@@ -23,6 +23,10 @@ window.BANCO = {
     ["bapera", "papel, livro, caderno"], ["bakaru", "conto, história"], ["bataru", "palavra, fala, língua"],
     ["karo", "peixe"], ["kuiada", "milho"], ["bako", "banana"], ["tugo", "flecha"]
   ],
+  "Plantas": [
+    ["i", "árvore"], ["raru", "folha"], ["a", "semente"], ["bato", "mangaba"], ["bie", "jenipapo"], ["nonogo", "urucum"],
+    ["eka", "mutamba"], ["tugogo", "buritirana"], ["pora", "aguapé"], ["jatugo i", "cajazeiro"], ["boko", "marmelada-preta"]
+  ],
   "Para dizer": [
     ["aidugiri", "bonito, bom"], ["ema!", "sim, é verdade!"]
   ]
