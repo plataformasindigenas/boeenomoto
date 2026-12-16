@@ -21,7 +21,7 @@ Cobugiwuge**, que convidam dois membros do clã dos **Aroroe** para personificar
 [[aroe-etawujedu]].
 
 Os atores não levam enfeite ou pintura especial. Empunhando uma longa vara com um pauzinho
-amarrado na ponta à guisa de gancho, saem da choupana central e, correndo pela aldeia, procuram pôr
+amarrado na ponta à guisa de gancho, saem da casa central e, correndo pela aldeia, procuram pôr
 em desordem e alvoroço tudo o que encontram, por meio das varas. Por fim, acercam-se da sepultura
 provisória e, depois de rodeá-la algumas vezes, deixam as varas sobre ela e retiram-se.
 

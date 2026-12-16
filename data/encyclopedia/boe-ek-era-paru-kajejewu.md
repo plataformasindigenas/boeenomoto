@@ -13,10 +13,10 @@ see_also:
 - boe-e-kana-kajejewu
 ---
 
-**Boe ek-era paru kajejewu** ('adorno que está ao redor dos pulsos dos bororo') — designação genérica
+**Boe ek-era paru kajejewu** ('adorno que está ao redor dos pulsos dos Bororo') — designação genérica
 de pulseiras feitas com a mesma técnica dos braceletes e usadas da mesma maneira, mas nos pulsos;
 variam só no comprimento e na largura, menores. Os principais tipos são **adugo o**, **aewara**,
 **akigu**, **bakaraia**, **itogwareu**, **kiegewo** e **pagaji ikureu**; ver
-[[boe-e-kana-kajejewu|boe e-kana kajejewu]], braceletes dos bororo.
+[[boe-e-kana-kajejewu|boe e-kana kajejewu]], braceletes dos Bororo.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 334.

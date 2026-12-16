@@ -21,7 +21,7 @@ cerâmica e os numerosíssimos enfeites. Entendem-se também por bens os objetos
 os cantos privativos ou primaciais de cada clã, de modo que um indivíduo pode dizer que possui mais
 ou menos bens conforme o seu clã tenha mais ou menos enfeites e cantos.
 
-Com a morte de um índio, tudo o que foi de uso pessoal, inclusive a choupana, a pequena roça e alguma
+Com a morte de um indígena, tudo o que foi de uso pessoal, inclusive a casa, a pequena roça e alguma
 árvore que tenha plantado, é destruído pelo fogo ou enterrado com os ossos na cesta funerária (ver
 [[itaga]]). Lévi-Strauss (1936, XXVIII: 277) supõe que certo adorno se transmita da mãe ou da avó
 para a filha ou a neta, formando "de véritables fortunes héréditaires"; os fatos negam essa

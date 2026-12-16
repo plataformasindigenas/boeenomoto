@@ -17,7 +17,7 @@ see_also:
 - boe-ek-edae
 ---
 
-**Boe e-meru** ('viagem dos bororo') — viagem, passeio, caçada.
+**Boe e-meru** ('viagem dos Bororo') — viagem, passeio, caçada.
 
 ## Tipos de caçada
 

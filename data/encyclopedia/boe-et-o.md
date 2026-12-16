@@ -15,7 +15,7 @@ see_also:
 - erubo
 ---
 
-**Boe et-o** — dentes dos Bororo (**boe**, índios bororo; **et**, deles; **o**, dente). Verbetes breves iniciados por **boe et-…** / **boe eto…**:
+**Boe et-o** — dentes dos Bororo (**boe**, indígenas bororo; **et**, deles; **o**, dente). Verbetes breves iniciados por **boe et-…** / **boe eto…**:
 
 - **boe etarigi** ('alimento de difícil mastigação') — bagaço;
 - **boe et-o budu** ('estado que faz bater os dentes entre si') — soluço;

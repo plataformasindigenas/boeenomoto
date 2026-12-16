@@ -34,7 +34,7 @@ Cebegiwuge** para interpretá-la. Ver [[aroe-etawujedu]].
 
 ## A representação
 
-Saindo da choupana central, onde receberam as pinturas, os dois atores empunham um ramo à guisa de
+Saindo da casa central, onde receberam as pinturas, os dois atores empunham um ramo à guisa de
 cavadeira e vão dançando ao redor da sepultura provisória, onde, depois de algumas voltas, cavam um
 pouco a terra, um à cabeceira e outro aos pés do morto, à imitação dos tatus-canastra que
 representam, e retiram-se em seguida.

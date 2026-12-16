@@ -12,7 +12,7 @@ references:
 see_also: []
 ---
 
-**Boe ek-era bararaia** ('objeto que ampara a mão dos bororo') — corrimão; qualquer apoio, por
+**Boe ek-era bararaia** ('objeto que ampara a mão dos Bororo') — corrimão; qualquer apoio, por
 exemplo um cipó estendido entre as margens de um córrego para a travessia de uma pinguela,
 sobretudo quando há mulheres carregando crianças.
 

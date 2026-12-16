@@ -27,7 +27,7 @@ o corpo e membros, faixas pretas de carvão nas quais se enfileiram losangos ver
 urucu. No rosto, um risco preto de verniz de pó de carvão atravessa a fronte e, circundando os
 olhos, chega até a altura das narinas.
 
-Os atores saem da choupana central e, empunhando cacetes, correm pela aldeia e golpeiam tudo o que
+Os atores saem da casa central e, empunhando cacetes, correm pela aldeia e golpeiam tudo o que
 encontram fora das habitações: mesmo peças de alto valor para os Bororo, como cerâmicas, podem ser
 inutilizadas nesse passatempo, se não estiverem bem guardadas. Depois da incursão, acercam-se da
 sepultura provisória, onde depositam os cacetes, e retiram-se.

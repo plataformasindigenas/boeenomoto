@@ -21,7 +21,7 @@ see_also:
 interpretá-la. Ver [[aroe-etawujedu]].
 
 Os atores têm o corpo todo revestido de pasta vermelha de **nonogo**, urucu, cingem um **pariko**,
-grande diadema de penas de arara, e empunham arco e flechas. Saindo da choupana central,
+grande diadema de penas de arara, e empunham arco e flechas. Saindo da casa central,
 aproximam-se muito vagarosamente da sepultura provisória e continuam a rodeá-la até que um **Baado
 Jeba Cebegiwu** lhes tire os diademas, os arcos e as flechas. Em seguida, todos se recolhem.
 

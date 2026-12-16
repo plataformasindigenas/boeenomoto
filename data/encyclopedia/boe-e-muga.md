@@ -13,7 +13,7 @@ see_also:
 - boe-ewa
 ---
 
-**Boe e-muga** ('assento dos bororo') — lugar onde um Bororo se senta, assento; aldeia, povoação;
+**Boe e-muga** ('assento dos Bororo') — lugar onde um Bororo se senta, assento; aldeia, povoação;
 cadeira (neologismo).
 
 *Fonte:* Albisetti & Venturelli (1962), p. 373.

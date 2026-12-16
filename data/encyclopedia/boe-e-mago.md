@@ -13,7 +13,7 @@ see_also:
 - bataru
 ---
 
-**Boe e-mago** ('palavra dos bororo') — voz, palavra, vozerio, gritaria.
+**Boe e-mago** ('palavra dos Bororo') — voz, palavra, vozerio, gritaria.
 
 **Boe e-mago arodu** ('sombra da voz') — eco.
 

@@ -15,7 +15,7 @@ see_also:
 
 **Boe ek-edae** ('objeto por excelência carregado pelos homens bororo') — armas, isto é, arco e
 flechas. A forma indica bem os objetos que servem à ocupação principal dos Bororo — caça, pesca e
-defesa pessoal — e que nunca são esquecidos ao sair de casa. Segundo os autores, os bororo
+defesa pessoal — e que nunca são esquecidos ao sair de casa. Segundo os autores, os Bororo
 ocidentais não conhecem nenhum tipo de propulsor, embora Schmidt (1942) afirme haver exemplares no
 Museu de Londres.
 
