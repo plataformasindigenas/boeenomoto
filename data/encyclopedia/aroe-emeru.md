@@ -30,8 +30,8 @@ dias após o sepultamento provisório de um morto. É indispensável a presença
 alma nova, isto é, do representante do falecido.
 
 Os caçadores começam na véspera, à noitinha, com uma refeição em comum no **bai mana gejewu**,
-choupana central. Depois reúnem-se na cabana do falecido e cantam a noite toda; se o cadáver já
-tiver sido exumado, os cantos são feitos na choupana central. Entretanto, o [[aroe-etawara-are]],
+casa central. Depois reúnem-se na cabana do falecido e cantam a noite toda; se o cadáver já
+tiver sido exumado, os cantos são feitos na casa central. Entretanto, o [[aroe-etawara-are]],
 xamã das almas, evoca as almas e avisa-as da caçada, para que estejam prontas com arcos e flechas.
 
 Ao amanhecer, os caçadores reúnem-se num lugar perto da aldeia, que recebe o nome de **ipa**, e

@@ -46,7 +46,7 @@ participantes. Entre estas destacam-se a [[aijedoge-aroe|Aijedoge Aroe]], a
 [[aroe-ekudu-aregodui-marido-kaedu|Aroe Ekudu Aregodui Marido Kaedu]] e a [[mano-aroe|Mano Aroe]],
 que movimentam, em cenas variadas, grande número de atores. Em tempos passados foram acontecimentos
 realmente grandiosos, sobretudo em aldeias numerosas, que chegavam a ter cinco círculos
-concêntricos de choupanas, segundo o testemunho do grande chefe **Uke Iwagu Uo**, falecido em 1916.
+concêntricos de casas, segundo o testemunho do grande chefe **Uke Iwagu Uo**, falecido em 1916.
 
 ## O estudo das representações
 
@@ -120,7 +120,7 @@ A numeração é a de Albisetti e Venturelli (1962, pp. 123–162).
 - [[aroe-ereru|Aroe Ereru]], a Dança das Almas;
 - [[aroe-etawujedu-2|Aroe Etawujedu₂]], o longo ciclo de festas para as almas;
 - [[aroe-guboro|Aroe Guboro]], as Almas Burladas;
-- [[aturua-aroe|Aturua Aroe]], a personagem lendária Aturua;
+- [[aturua-aroe|Aturua Aroe]], a personagem das narrativas tradicionais Aturua;
 - **Bae Aroe**, os Urubus-Rei;
 - [[bakororodoge-aroe|Bakororodoge Aroe₁]], os Antepassados Bakororo e Itubore (clã dos Aroroe);
 - [[bakororodoge-aroe-2|Bakororodoge Aroe₂]], os Gêmeos Akaruio Bokodori e Eigawa Are;
@@ -146,7 +146,7 @@ A numeração é a de Albisetti e Venturelli (1962, pp. 123–162).
 - [[kado-raireu-aroe|Kado Raireu Aroe]], a Taquara Comprida (clã dos Bokodori Ecerae);
 - [[ka-iwo-aroe|Ka Iwo Aroe]], as Taquaras Enfeitadas de Folhas de Acumã (clã dos Paiwoe);
 - [[karawoe-aroe|Karawoe Aroe]], as aves Karawoe (clã dos Iwagududoge);
-- **Kogaekogaedoge Aroe**, os Espíritos Kogaekogaedoge, que, segundo uma lenda, ensinaram aos Bororo o nome de várias estrelas e constelações; privativa do clã dos Baado Jebage Cebegiwuge Cobugiwuge;
+- **Kogaekogaedoge Aroe**, os Espíritos Kogaekogaedoge, que, segundo uma narrativa tradicional, ensinaram aos Bororo o nome de várias estrelas e constelações; privativa do clã dos Baado Jebage Cebegiwuge Cobugiwuge;
 - [[kugoe-aroe|Kugoe Aroe]], os Quiriquiris (clã dos Paiwoe);
 - [[kuiadoe-aroe|Kuiadoe Aroe]], as aves do pantanal (clã dos Iwagududoge Cobugiwuge);
 - [[kujedoge-aroe|Kujedoge Aroe]], os Mutuns (clã dos Iwagududoge Cobugiwuge);

@@ -2,7 +2,7 @@
 id: bakororodoge-aroe
 title: Bakororodoge Aroe
 variants: []
-abstract: Representação dos heróis lendários Bakororo e Itubore, pintados em listras pretas
+abstract: Representação dos heróis das narrativas tradicionais Bakororo e Itubore, pintados em listras pretas
   e vermelhas e carregando às costas uma grande 'raqueta' de penas.
 categories:
 - ritual/representações
@@ -22,7 +22,7 @@ see_also:
 ---
 
 **Bakororodoge Aroe** — os Antepassados **Bakororo** e **Itubore**, dois heróis e chefes
-lendários. Pode ser chamada também **Ituboredoge Aroe**. Não se deve confundir com a homônima
+das narrativas tradicionais. Pode ser chamada também **Ituboredoge Aroe**. Não se deve confundir com a homônima
 [[bakororodoge-aroe-2|Bakororodoge Aroe₂]]. Ver [[aroe-etawujedu]].
 
 A personificação é privativa do clã dos **Aroroe**, que a fazem representar por um **Baado Jeba
@@ -46,7 +46,7 @@ imaginação bororo, a este animal.
 ## A representação
 
 Os atores partem do [[aije-muga|aije muga]], pequena área limpa a várias dezenas de metros da
-aldeia. Quando chegam ao pátio, atores de outras representações que estejam na choupana central
+aldeia. Quando chegam ao pátio, atores de outras representações que estejam na casa central
 vão-lhes ao encontro, mas logo voltam correndo, como que aterrorizados, evitando que os
 Bakororodoge Aroe os toquem com os seus grandes enfeites, o que seria de mau agouro. Terminada esta
 pantomima, começa a representação propriamente dita: uma dança dos dois ao redor da sepultura

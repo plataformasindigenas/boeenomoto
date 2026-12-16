@@ -32,8 +32,8 @@ morte dele.
 ## Preliminares
 
 Como se explica em [[mori]], retribuição, toda onça abatida por um Bororo destina-se a um parente
-de algum morto, em recompensa da perda que sofreu. Segundo a ética da tribo, que exige retribuição
-para todo presente, o índio que recebeu a onça e a pele, da qual fica proprietário, tem a obrigação
+de algum morto, em recompensa da perda que sofreu. Segundo a ética do povo, que exige retribuição
+para todo presente, o indígena que recebeu a onça e a pele, da qual fica proprietário, tem a obrigação
 de preparar, com a ajuda de parentes, um arco, várias flechas, um **powari mori**, instrumento
 musical de sopro, e possivelmente ricos adornos de penas com os distintivos do próprio clã. Se na
 luta com a fera o caçador é ferido, o couro passa a ser dele; se morre, a pele da onça é queimada.
@@ -44,23 +44,23 @@ O favorecido dedica-se com afinco aos preparativos. Terminados os trabalhos, na 
 escolhido avisa os parentes que o ajudaram e recomenda ao matador que se apronte, tome um bom banho
 e tenha à mão o necessário para furar os dentes da onça. Avisa também a mãe e os parentes do morto
 para que preparem alimentos e bebidas para o dia seguinte, e convida toda a aldeia. À noite, ao
-redor do couro, que está na choupana do clã da mãe ou de um parente próximo do morto, executam-se
+redor do couro, que está na casa do clã da mãe ou de um parente próximo do morto, executam-se
 alguns cantos.
 
 ## A festa
 
 ### Primeira parte
 
-Por volta das 15 horas, os parentes do índio que recebeu o couro reúnem-se na choupana ou no
+Por volta das 15 horas, os parentes do indígena que recebeu o couro reúnem-se na casa ou no
 terreiro do clã da mãe do morto e, ao redor do couro, do arco, das flechas, do **powari mori** e
 dos enfeites, executam o canto **Bakororo Ika Butore**, acompanhado de maracás. Vão depois à
-choupana do matador e, tomando-o pela mão, põem-no sobre os ombros, com o corpo caído para trás,
+casa do matador e, tomando-o pela mão, põem-no sobre os ombros, com o corpo caído para trás,
 e levam-no ao pátio, onde alguns homens cantam perto do couro, agora pendurado numa vara fincada
 no chão. Algumas mulheres acompanham o cortejo abanando o herói com ventarolas. Ao chegar ao pátio,
 ele é saudado com o grito "wó!".
 
 O matador senta-se numa esteira e, com um **poro epa**, furador de ponta de quartzo, fura os dentes
-do felino, que servirão para um colar. Uma parenta dele leva o couro à choupana do próprio clã,
+do felino, que servirão para um colar. Uma parenta dele leva o couro à casa do próprio clã,
 para que lhe ornem as bordas com penas de arara. Os cabelos do protagonista são aparados, se
 estiverem longos por causa do luto, e todo o corpo, inclusive a cabeça e os cabelos, é coberto de
 pasta vermelha de urucum, ao canto **Atugododu**, 'Pintado'. Segue-se uma das passagens mais
@@ -71,7 +71,7 @@ pela primeira vez na morte do finado pelo qual foi abatida a onça (ver [[itaga]
 
 ### Segunda parte: a entrega do mori ao matador
 
-O ponto culminante é a entrega dos objetos preparados. O índio presenteado com o couro aproxima-se
+O ponto culminante é a entrega dos objetos preparados. O indígena presenteado com o couro aproxima-se
 do homenageado, que está de pé no meio do pátio, pintado de urucum, e dá uma volta correndo ao
 redor dele com os enfeites e as armas, gritando: "Káe, káe, káe; káe, káe, káe; emareu, emareu,
 emareu: a-woeiga reno, a-tugo reno…" — exclamações que imitam o grito das almas, seguidas de "ele
@@ -86,7 +86,7 @@ colar de dentes do felino e cinge-lhe a cabeça com a coroa feita com as garras 
 entregar o **powari mori**, ensina-lhe o modo como quer que seja tocado. O colar de dentes e a coroa
 de garras são apenas provisórios. O caçador assim ornado recebe, da mãe ou de uma parenta próxima
 do morto, uma bebida de água adoçada ou de **iworo**, vinho da palmeira acuri. Depois entrega arco
-e flechas ao pai ou a um parente e é levado por eles pela mão à choupana do seu clã.
+e flechas ao pai ou a um parente e é levado por eles pela mão à casa do seu clã.
 
 ### Banquete final
 
@@ -132,10 +132,10 @@ nas festas seguintes.
 ### Cerimônias acidentais
 
 O clima de seriedade é muitas vezes alterado por um ou mais Bororo que, com fantasias apropriadas,
-imitam algum animal curioso que vem assistir à cerimônia. Depois do contato com os brancos,
-preferem mascarar-se de civilizados, com longas barbas, ventres dilatados e calvas à mostra;
+imitam algum animal curioso que vem assistir à cerimônia. Depois do contato com os não indígenas,
+preferem mascarar-se de não indígenas, com longas barbas, ventres dilatados e calvas à mostra;
 cobertos de andrajos, aproximam-se e fingem olhar tudo como viajantes ou exploradores indiscretos,
-para a hilaridade geral. A pantomima chama-se simplesmente **barae**, civilizados (ver
+para a hilaridade geral. A pantomima chama-se simplesmente **barae**, não indígenas (ver
 [[baraedu]]).
 
 ### Pinturas no verso da pele

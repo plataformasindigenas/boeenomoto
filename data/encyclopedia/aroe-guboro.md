@@ -2,7 +2,7 @@
 id: aroe-guboro
 title: Aroe Guboro
 variants: []
-abstract: 'Almas Burladas: passatempos na choupana central quando a chuva impede uma caçada
+abstract: 'Almas Burladas: passatempos na casa central quando a chuva impede uma caçada
   oficial, com caçadas simuladas da ema e das antas.'
 categories:
 - ritual/representações
@@ -18,7 +18,7 @@ see_also:
 ---
 
 **Aroe Guboro** ('almas putrefatas', isto é, 'almas burladas') — conjunto de representações
-realizadas no **bai mana gejewu**, choupana central. Ver [[aroe-etawujedu]].
+realizadas no **bai mana gejewu**, casa central. Ver [[aroe-etawujedu]].
 
 Quando o tempo impede alguma caçada oficial, os Bororo, que na ocasião são considerados almas,
 sentem-se como que enganados ou burlados pela chuva que lhes atrapalha os planos, e passam o dia em
