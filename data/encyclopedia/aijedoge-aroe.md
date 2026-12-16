@@ -44,7 +44,7 @@ do [[itaga]], funeral, e termina no terceiro dia. Consiste essencialmente na agi
 **aijedoge**, os [[aije|zunidores de madeira]], presos cada um por um cordel a varas distintas. É
 realizada em várias fases e preocupa muito os Bororo: qualquer contratempo na boa marcha da mesma,
 ou falta de habilidade dos atores em agitar os zunidores, é sinal de mau agouro e entristece a
-tribo. Os atores preparam-se no [[aije-muga|aije muga]] e entram na praça da aldeia pelo
+povo. Os atores preparam-se no [[aije-muga|aije muga]] e entram na praça da aldeia pelo
 [[aije-rea|aije rea]]; na noite que precede o terceiro dia do tríduo final executa-se o canto
 [[aije-paru|Aije Paru]]. Por estar tão ligada ao tríduo final, Albisetti e Venturelli descrevem-na
 em pormenor no verbete [[itaga]].

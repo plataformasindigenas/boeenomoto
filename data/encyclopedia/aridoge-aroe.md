@@ -3,7 +3,7 @@ id: aridoge-aroe
 title: Aridoge Aroe
 variants: []
 abstract: 'O Espírito Ari e Companheiros (ou Meridoge Aroe): atores vestidos com peles e colares
-  de dentes de onça gritam na choupana central.'
+  de dentes de onça gritam na casa central.'
 categories:
 - ritual/representações
 - cosmologia/espírito
@@ -40,7 +40,7 @@ atores são todos homens.
 
 ## A representação
 
-A cerimônia desenrola-se no **bai mana gejewu**, choupana central. Cada ator, emitindo um alto
+A cerimônia desenrola-se no **bai mana gejewu**, casa central. Cada ator, emitindo um alto
 grito, levanta a cabeça, abaixando-a logo lentamente e diminuindo a intensidade do grito, que
 termina com um prolongado **u...**. O brado do espírito Ari é mais fraco que o dos outros. Repetem
 estas exclamações várias vezes e encerram a função com uma breve dança no **bororo**, pátio

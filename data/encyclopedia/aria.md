@@ -75,7 +75,7 @@ peças fabricadas nesse período não alcançam a devida têmpera.
 - **ruwobo jerigigi bo**, grande tigela com a boca elipsoidal, com o aspecto de uma carapaça de
   cágado.
 
-O lugar no **bai mana gejewu**, choupana central, onde é colocada a panela durante as refeições
+O lugar no **bai mana gejewu**, casa central, onde é colocada a panela durante as refeições
 oficiais chama-se **aria muga**.
 
 *Fonte:* Albisetti & Venturelli (1962), pp. 92–96.

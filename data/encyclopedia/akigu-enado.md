@@ -19,7 +19,7 @@ see_also:
 
 ## Tear e técnica da tecelagem
 
-Os Bororo tecem sentados numa esteira, na própria choupana ou no **bai mana gejewu**, choupana
+Os Bororo tecem sentados numa esteira, na própria casa ou no **bai mana gejewu**, casa
 central, ou também ao ar livre. A tecelagem é trabalho exclusivamente masculino.
 
 O tear consiste em duas varas ou taquaras, que desempenham o papel de **akigu ika**, urdideira,

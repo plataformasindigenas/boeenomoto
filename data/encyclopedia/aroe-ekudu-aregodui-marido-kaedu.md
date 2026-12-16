@@ -36,7 +36,7 @@ realizada fora do ciclo fúnebre, ordinariamente no começo da estação da seca
 
 Cerca de um mês antes do dia escolhido, os Bororo já falam entre si do acontecimento. Fingem fazer
 preparativos para uma caçada, pois as mulheres e as crianças não devem nem sequer suspeitar da
-festa. Por isso começam a trazer da floresta para a choupana central grande número de taquarinhas
+festa. Por isso começam a trazer da floresta para a casa central grande número de taquarinhas
 para fabricar flechas, o que lhes dá a oportunidade de reunir também parte do material necessário
 para a dança, sem que olhos indiscretos percebam.
 
@@ -59,10 +59,10 @@ de modo a entrar na aldeia ao crepúsculo. Os do oriente chegam antes, pois, sen
 favor a correnteza dos rios, que no reino dos mortos correm do oriente para o ocidente; os do
 outro grupo, tendo a corrente contrária, chegam depois.
 
-À tarde do mesmo dia, os homens que ficaram na aldeia enviam um mensageiro à choupana dos **Baado
+À tarde do mesmo dia, os homens que ficaram na aldeia enviam um mensageiro à casa dos **Baado
 Jebage Cobugiwuge**. Este, pondo a mão sobre a cabeça de um chefe, pede-lhe que dê providências
 para começar uma grande caçada. O chefe concorda e dá ordens, recebidas com grande alegria e altos
-gritos pelos homens da choupana central, que logo convidam o [[aroe-etawara-are]], xamã das almas,
+gritos pelos homens da casa central, que logo convidam o [[aroe-etawara-are]], xamã das almas,
 a iniciar o canto de caça. É nesta altura que o grupo do oriente dá os primeiros sinais de sua
 chegada. As mulheres, espantadas, desatam em altos gritos para avisar a todos da chegada das almas.
 Os homens, fingindo que não as ouvem, aumentam a intensidade do canto. De repente todos se calam,
@@ -78,26 +78,26 @@ dos que vêm do ocidente. Os homens vão também ao seu encontro e oferecem-lhes
 **pana**, pois eles não o tinham. Com cerimônias análogas, chegam ao pátio, reúnem-se aos do
 primeiro grupo e dão com eles algumas voltas pela praça com passos de dança. Todos os atores
 deitam-se e são recobertos de folhas de palmeira, enquanto os homens que ficaram na aldeia
-executam um canto. Depois levantam-se, dão uma volta pela aldeia e recolhem-se à choupana central.
+executam um canto. Depois levantam-se, dão uma volta pela aldeia e recolhem-se à casa central.
 
 ## A noite
 
 Um moço entrega ao xamã das almas um **bapo kurireu**, grande maracá, para que convide as almas a
 beber **noa kuru**, água barrenta. Para isso ele canta sozinho no pátio. A aldeia toda deve estar
 em rigorosíssimo silêncio, e as mulheres e crianças fechadas em casa. Terminado o canto, os atores
-saem da choupana central e vão com o xamã ao pátio beber o noa kuru. De volta ao **bai mana
+saem da casa central e vão com o xamã ao pátio beber o noa kuru. De volta ao **bai mana
 gejewu**, despem-se das folhas que os cobriam, penduram-nas nele e retiram-se um a um, revezando-se
-para que o canto não se interrompa durante a noite toda. Na choupana central os atores estão
+para que o canto não se interrompa durante a noite toda. Na casa central os atores estão
 sempre cobertos com as folhas de buriti.
 
-Alguns moços vão às choupanas dos chefes buscar maracás e diademas de penas de arara, que colocam
+Alguns moços vão às casas dos chefes buscar maracás e diademas de penas de arara, que colocam
 no centro do pátio, onde os chefes se reúnem. Ao mesmo tempo, um grupo de rapazes da metade dos
-[[ecerae|Ecerae]] passa de choupana em choupana na metade dos [[tugarege|Tugarege]] para convidar
+[[ecerae|Ecerae]] passa de casa em casa na metade dos [[tugarege|Tugarege]] para convidar
 todos, homens e mulheres, para um grande canto, e um grupo de Tugarege faz o mesmo na metade dos
 Ecerae. Todos, levando esteiras e tições acesos, vão sentar-se no pátio. As mulheres, no trajeto,
 escondem o rosto para não ver o bai mana gejewu, onde estão os que personificam as almas. Os
 chefes entoam um canto executado por cantores sentados; depois as mulheres recolhem-se às suas
-choupanas e os homens ao bai mana gejewu, onde executam outros cantos.
+casas e os homens ao bai mana gejewu, onde executam outros cantos.
 
 ## O segundo dia e a dança dos cilindros
 
@@ -112,7 +112,7 @@ carvão, e revestem-lhes os antebraços com penugem de aves colada com resina.
 
 Outros homens acabam de aprontar dentro do bai mana gejewu os dois **maridodoge**, cilindros de
 pecíolos de folhas de buriti, enquanto outro grupo cerca com folhas de palmeira o pátio em frente
-à choupana central. Terminada a cerca, os dois cilindros são postos em pé, um perto do outro, no
+à casa central. Terminada a cerca, os dois cilindros são postos em pé, um perto do outro, no
 espaço cercado. Os atores saem então do bai mana gejewu em três grupos, o último formado por
 antigos **iadumage**, representantes de falecidos. Cada grupo, em marcha acelerada, rodeia os
 cilindros, emitindo a intervalos o grito das almas, **kae, kae** (ver [[aroe-ekudu]]), e contorna
@@ -143,7 +143,7 @@ das almas e encerra a representação.
 Quase sempre a festa é executada também no ciclo fúnebre, com pequenas variantes: ver
 [[marido-aroe|Marido Aroe]].
 
-## Origem lendária dos cilindros
+## Origem dos cilindros segundo as narrativas tradicionais
 
 Uma tradição narra que os dois cilindros foram descobertos por acaso por dois membros do clã dos
 Iwagududoge, **Butore Agadu** e **Tadugo**. Subiam as margens do [[pogubo-cerewu|Pogubo Cereu]],

@@ -22,7 +22,7 @@ see_also:
 - adugo-biri
 ---
 
-**Aroe eceba** ('animal que, segundo uma lenda, provocou muitas mortes') — gavião-real (*Harpia
+**Aroe eceba** ('animal que, segundo uma narrativa tradicional, provocou muitas mortes') — gavião-real (*Harpia
 harpyja*). Designa também cada ator da representação [[aroe-ecebadoge-aroe|Aroe Ecebadoge Aroe]],
 os Gaviões-Reais, e uma grande coroa dos Bororo (**boe etao kajejewu**).
 
@@ -31,7 +31,7 @@ os Gaviões-Reais, e uma grande coroa dos Bororo (**boe etao kajejewu**).
 A matança de um gavião-real reveste-se quase da mesma importância que a de uma onça e pode
 perfeitamente servir de [[mori]], retribuição, dada a um parente próximo de algum defunto. O
 caçador leva a ave morta à aldeia e a deposita no **bororo**, pátio central, ao pé do **bai mana
-gejewu**, choupana central. Logo a seguir vai à choupana da pessoa à qual quer entregar a ave como
+gejewu**, casa central. Logo a seguir vai à casa da pessoa à qual quer entregar a ave como
 retribuição e, tomando-a pela mão, leva-a junto do animal. Depois, rodeando os dois, diz: **Kae,
 kae, kae; emareu, emareu: aedogwa, amana, etc. mori aroe eceba reu**, isto é, "Eis um gavião-real
 como retribuição pelo teu parente falecido (teu sogro, teu irmão mais velho, etc.)". Terminadas
@@ -39,10 +39,10 @@ estas palavras, entrega-lhe o animal.
 
 O presenteado, depois de recebê-lo, executa um canto que termina com um robusto **wo**, repetido
 pelos membros de toda a aldeia. Feito isto, o novo dono passa o gavião a um parente da própria
-mulher, que o leva à sua choupana. Nesta reúnem-se os membros do clã dos [[apiborege|Apiborege]],
+mulher, que o leva à sua casa. Nesta reúnem-se os membros do clã dos [[apiborege|Apiborege]],
 dos quais o aroe eceba é primacial: os homens retiram-lhe as retrizes e as rêmiges, e as mulheres
 recolhem a penugem e outras plumas. Uma vez depenada, a ave é espalmada com pasta de urucu e
-enterrada atrás da própria choupana pelas mulheres do clã dos Apiborege.
+enterrada atrás da própria casa pelas mulheres do clã dos Apiborege.
 
 ## Repartição das penas
 

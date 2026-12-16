@@ -2,8 +2,8 @@
 id: arigao-bororo
 title: Arigao Bororo
 variants: []
-abstract: 'A Aldeia do Cão, perto da foz do rio Prata: sua fundação lendária, a reunião e dispersão
-  da tribo e o antigo costume de sepultar em covas coletivas.'
+abstract: 'A Aldeia do Cão, perto da foz do rio Prata: sua fundação segundo as narrativas tradicionais, a reunião e dispersão
+  do povo e o antigo costume de sepultar em covas coletivas.'
 categories:
 - etnografia/história
 - território
@@ -23,7 +23,7 @@ see_also:
 **Arigao Bororo** ('aldeia do cão') — antiga aldeia perto da foz do **Tadari Umana**, rio Prata,
 afluente da esquerda do **Pogubo**, rio Vermelho, a montante da atual cidade de Rondonópolis.
 
-## Fundação lendária da aldeia
+## Fundação da aldeia segundo as narrativas tradicionais
 
 Antigamente os Bororo habitavam uma pequena aldeia nas margens do Tadari Umana, rio Tadarimana,
 pouco a montante da sua foz. Certa vez os Bororo **Mano Kurireu**, **Mano Baru**, **Baitogogo** e
@@ -34,17 +34,17 @@ Terminada a limpeza, apareceram, saindo do chão, os cães responsáveis pelas p
 encontro de vários chefes do clã dos Iwagududoge. Estes apoderaram-se deles e os repartiram
 depois entre os Bororo. O agrupamento chamou-se, pois, Aldeia do Cão.
 
-Desde então a foz do Tadari Umana foi a sede de uma das mais célebres e povoadas aldeias da tribo.
+Desde então a foz do Tadari Umana foi a sede de uma das mais célebres e povoadas aldeias do povo.
 A localidade foi escolhida com muito acerto, pois é riquíssima em caça, pelas matas férteis, e em
 pesca, pelas águas dos rios. Steinen, talvez mal informado, ensina que "Arigá Bororó" é o fundador
-da tribo (Steinen 1897: 403).
+do povo (Steinen 1897: 403).
 
-## Consolidação e dispersão da tribo
+## Consolidação e dispersão do povo
 
 Estabelecida a aldeia, o grande chefe [[akaruio-bokodori|Akaruio Bokodori]], do subclã dos
 **Baado Jebage Cobugiwuge Cebegiwuge**, batendo um tambor, reuniu naquele lugar elevado número de
 Bororo, os quais, porém, mais tarde tiveram de se separar, originando novas aldeias, de acordo com
-uma lenda (ver o volume II da *Enciclopédia Bororo*). Com toda a tribo praticamente reunida,
+uma narrativa tradicional (ver o volume II da *Enciclopédia Bororo*). Com toda a povo praticamente reunido,
 Akaruio Bokodori reforçou as normas da constituição da aldeia e do casamento e deu outras normas.
 
 Depois da separação, segundo uma tradição bastante recente, os Bororo receberam as seguintes

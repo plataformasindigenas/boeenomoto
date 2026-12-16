@@ -2,7 +2,7 @@
 id: aije
 title: Aije
 variants: []
-abstract: 'O aije, animal fabuloso das águas, e o zunidor de madeira que o representa: a lenda
+abstract: 'O aije, animal fabuloso das águas, e o zunidor de madeira que o representa: a narrativa tradicional
   de origem, o caráter secreto, o uso no funeral e os tipos de zunidores.'
 categories:
 - cosmologia/mitologia
@@ -38,11 +38,11 @@ see_also:
 7. de um chefe do reino dos mortos;
 8. de cada membro do clã dos **Aroroe**.
 
-## Origem lendária do aije e do zunidor de madeira
+## Origem do aije e do zunidor de madeira segundo as narrativas tradicionais
 
-A origem do aije, animal fabuloso, e do aije, zunidor de madeira, é narrada numa lenda cujo
+A origem do aije, animal fabuloso, e do aije, zunidor de madeira, é narrada numa narrativa tradicional cujo
 resumo é o seguinte. O Bororo **Rubugu**, do subclã dos **Paiwoe Cebegiwuge**, encontrou certa
-vez um interessante animalzinho, que levou para a própria choupana e começou a criar numa
+vez um interessante animalzinho, que levou para a própria casa e começou a criar numa
 pequena vasilha de água. Crescendo ele, o vaso tornava-se insuficiente e devia amiúde ser
 substituído por outros maiores. Cada vez que o renovava, Rubugu dizia: **Aijedo aki inai!**,
 'Faze-te rosto de onça para mim', isto é, 'Transforma-te em coisa extraordinária para mim'.
@@ -58,12 +58,12 @@ Dono do Zunidor.
 
 ## O aije, animal fabuloso
 
-O estudo do texto bororo da lenda autoriza a interpretar o verdadeiro sentido de aije, em todas
+O estudo do texto bororo da narrativa tradicional autoriza a interpretar o verdadeiro sentido de aije, em todas
 as suas acepções: o de um ser misterioso, terrível, poderoso e aterrador, um extraordinário
 **ai**, felídeo, capaz de causar os maiores males aos Bororo.
 
 Colbacchini e Albisetti não chegaram a interpretar perfeitamente a essência do conceito de aije,
-visto não possuírem o texto da lenda e tratar-se de um assunto de per si confuso (Colbacchini e
+visto não possuírem o texto da narrativa tradicional e tratar-se de um assunto de per si confuso (Colbacchini e
 Albisetti 1942: 255). Steinen tem ideias assaz vagas e superficiais sobre o aije, zunidor de
 madeira (Steinen 1897: 383–387).
 
@@ -132,7 +132,7 @@ sempre usados por atores da metade dos Ecerae.
 Lévi-Strauss relata também ter visto estabelecer-se uma relação entre o elemento feminino do clã
 e os seus emblemas, apoiando-se na expressão "Ait'e Aréme", que interpreta como "as mulheres do
 aije" e supõe indicar as mulheres do subclã dos Aroroe Cebegiwuge. Antes de tudo, o zunidor não
-é emblema de nenhum clã, mas apenas um objeto privativo do clã dos Aroroe. Como se viu na lenda
+é emblema de nenhum clã, mas apenas um objeto privativo do clã dos Aroroe. Como se viu na narrativa tradicional
 de origem, cada membro do clã dos Aroroe, e portanto também do subclã dos Aroroe Cebegiwuge, pode
 ser chamado Aije Are. "Ait'e Aréme" é provavelmente corruptela de **Aije Arege**, que pode indicar
 todos os membros do clã dos Aroroe, inclusive as mulheres. Este fato, porém, não autoriza a
@@ -155,7 +155,7 @@ curta, que une as extremidades no sentido da largura.
   desenhos retangulares divididos em quatro partes, dez em cada face, ao longo das bordas, e uma
   faixa semicircular preta em ambas as faces. É usado pelos membros do subclã dos **Baado Jebage
   Cebegiwuge Cobugiwuge**.
-- **aije bakororo** ('zunidor grande' ou 'listrado', do herói lendário **Bakororo**, que tinha o
+- **aije bakororo** ('zunidor grande' ou 'listrado', do herói das narrativas tradicionais **Bakororo**, que tinha o
   corpo pintado em listras horizontais): dois tipos. Um tem extremidades pretas, faces vermelhas,
   uma faixa semicircular preta numa das faces, nove riscos pretos paralelos numa face e oito na
   outra, e dois discozinhos de madrepérola encrustados, à guisa de olhos, na extremidade mais

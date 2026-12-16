@@ -20,7 +20,7 @@ see_also:
 
 **Ari** — a lua. Designa também um dos símbolos do clã dos
 [[baado-jebage-cebegiwuge|Baado Jebage Cebegiwuge]]; certo [[maereboe]], espírito, e herói
-lendário; um ator da representação **Aridoge Aroe**, os Espíritos Ari e Companheiros; a
+das narrativas tradicionais; um ator da representação **Aridoge Aroe**, os Espíritos Ari e Companheiros; a
 marmelada-espinho; um pequeno figo silvestre; e o tempo compreendido em um mês lunar.
 
 ## Luz lunar e fases da lua

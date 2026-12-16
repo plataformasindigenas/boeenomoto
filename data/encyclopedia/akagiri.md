@@ -32,7 +32,7 @@ pudemos catalogar, treze obedecem a normas especiais que regulamentam o seu esqu
 ## Esquartejamento da anta e repartição de suas carnes
 
 A anta, **ki**, é o animal que apresenta o mais rico cerimonial de esquartejamento. Julgamos
-útil descrevê-lo. Note-se que é minucioso e tradicional. Há indivíduos da tribo que sabem
+útil descrevê-lo. Note-se que é minucioso e tradicional. Há indivíduos do povo que sabem
 praticá-lo bem, outros com imperfeição e muitos, especialmente os mais moços, o desconhecem.
 
 ### Primeira fase
@@ -95,7 +95,7 @@ vez a fará carregar por um dos seus filhos ou por outro parente.
 ## Esquartejamento de outros animais e repartição de suas carnes
 
 O esquartejamento da anta, por ser um animal de grande porte, é iniciado no próprio lugar da
-caçada. Outros animais menores são levados para a aldeia e esquartejados na choupana de quem os
+caçada. Outros animais menores são levados para a aldeia e esquartejados na casa de quem os
 matou. Dignos de nota são os esquartejamentos do **buke**, tamanduá-bandeira, do **jugo**,
 queixada, e do **jui**, caititu: obedecem a regras parcialmente análogas às da anta. Animais
 menores, como o **apu**, paca, e o **bokodori**, tatu-canastra, são esquartejados com mais
@@ -123,10 +123,10 @@ mamíferos pequenos são desprezadas.
 
 Assim esquartejada e repartida, as mulheres dos respectivos donos cozinham-na, com a pele, quase
 sempre em água, para obterem um bom caldo. Os beneficiados com a caça serão generosos com os
-outros membros da tribo, oferecendo-lhes pedaços cozidos. A carne de anta é comida com a pele,
+outros membros do povo, oferecendo-lhes pedaços cozidos. A carne de anta é comida com a pele,
 embora esta seja de excepcional dureza. Às vezes as mulheres preparam uma espécie de mingau com
 milho, palmitos ou cocos de macaíba, desfeitos no caldo da anta, que pode ser levado aos homens
-no **bai mana gejewu**, choupana central. Para esta choupana nunca são levadas carnes, mas apenas
+no **bai mana gejewu**, casa central. Para esta casa nunca são levadas carnes, mas apenas
 mingaus, líquidos, batatas, bolos e frutas.
 
 ## Uso das peles de animais

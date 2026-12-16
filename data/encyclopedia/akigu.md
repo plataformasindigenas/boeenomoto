@@ -2,7 +2,7 @@
 id: akigu
 title: Akigu
 variants: []
-abstract: 'Algodão: sua origem lendária, a primazia do clã Bokodori Ecerae e os tecidos bororo
+abstract: 'Algodão: sua origem nas narrativas tradicionais, a primazia do clã Bokodori Ecerae e os tecidos bororo
   (cintos, colares, coroas, braceletes e pulseiras).'
 categories:
 - cultura-material/artesanato
@@ -25,7 +25,7 @@ etao kajejewu**) dos Bororo.
 
 ## Algodão: generalidades
 
-Os Bororo conhecem o algodão e o seu uso desde tempos lendários. Falam dele em várias lendas, as
+Os Bororo conhecem o algodão e o seu uso desde tempos antigos. Falam dele em várias narrativas tradicionais, as
 quais o fazem originar das cinzas do espírito **Jure**. O **kuiada**, milho, e o **nonogo**,
 urucu, que, juntamente com o akigu, são as principais culturas de suas primitivas lavouras,
 tiveram o mesmo princípio. O algodão e os objetos de algodão são primaciais dos membros do clã
