@@ -656,48 +656,47 @@ window.CADERNO_GLOSSARIO = [
   ]
  },
  {
-  "grupo": "Meu corpo",
-  "nota": "Partes do corpo são ditas com dono: i- = meu, minha.",
+  "grupo": "Corpo",
   "palavras": [
    {
-    "palavra": "itaora",
-    "pt": "minha cabeça"
+    "palavra": "aora",
+    "pt": "cabeça"
    },
    {
-    "palavra": "ieri",
-    "pt": "minha testa"
+    "palavra": "jeri",
+    "pt": "testa"
    },
    {
-    "palavra": "ioku",
-    "pt": "meu olho"
+    "palavra": "joku",
+    "pt": "olho"
    },
    {
-    "palavra": "ikeno",
-    "pt": "meu nariz"
+    "palavra": "eno",
+    "pt": "nariz"
    },
    {
-    "palavra": "ikanaora",
-    "pt": "meu ombro"
+    "palavra": "kanao",
+    "pt": "ombro"
    },
    {
-    "palavra": "ikana",
-    "pt": "meu braço"
+    "palavra": "kana",
+    "pt": "braço"
    },
    {
-    "palavra": "ikera",
-    "pt": "minha mão"
+    "palavra": "iera",
+    "pt": "mão"
    },
    {
-    "palavra": "ikuri",
-    "pt": "minha barriga"
+    "palavra": "kubaru",
+    "pt": "barriga"
    },
    {
-    "palavra": "ipogora",
-    "pt": "minha perna"
+    "palavra": "pogora",
+    "pt": "perna"
    },
    {
-    "palavra": "iwure",
-    "pt": "meu pé"
+    "palavra": "bure",
+    "pt": "pé"
    }
   ]
  }
