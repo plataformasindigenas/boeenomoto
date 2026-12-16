@@ -16,7 +16,7 @@ see_also:
 
 **Boe enou-reboe** ('trato dos Bororo') — trato, civilidade: o conjunto de regras de boa educação
 ditadas pela tradição bororo. Seguem-se algumas que, praticadas, distinguem um indivíduo de bom tom
-e zeloso da tradição da tribo.
+e zeloso da tradição do povo.
 
 ## Normas para todos
 
@@ -31,14 +31,14 @@ e zeloso da tradição da tribo.
 - Evita-se chamar ou indicar alguém pelo nome ou pelo apelido; usam-se **nowu**, este, **nowudo**,
   esta, **jewu**, aquele, **jewudo**, aquela.
 - Os alimentos devem ser bem mastigados, de boca fechada, e não se faz ruído ao engolir ou ao beber.
-- Não se cospe demais quando há outra pessoa na choupana, para não mostrar descaso.
+- Não se cospe demais quando há outra pessoa na casa, para não mostrar descaso.
 - Ao encontrar pessoas do outro sexo da metade contrária, o Bororo não as olha, mas fita os próprios
   pés.
 
 ## Normas para os homens
 
-Os rapazes púberes devem sair da choupana da mãe antes do anoitecer e recolher-se ao [[bai-mana-gejewu|bai
-mana gejewu]], choupana central, para evitar qualquer suspeita. Os homens não olham para mulheres que
+Os rapazes púberes devem sair da casa da mãe antes do anoitecer e recolher-se ao [[bai-mana-gejewu|bai
+mana gejewu]], casa central, para evitar qualquer suspeita. Os homens não olham para mulheres que
 estão comendo ou bebendo.
 
 ## Normas para as mulheres

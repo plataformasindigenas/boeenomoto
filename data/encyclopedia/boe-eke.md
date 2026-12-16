@@ -20,7 +20,7 @@ see_also:
 - boe-epa
 ---
 
-**Boe e-ke** ('alimento dos bororo') — designação genérica dos alimentos tradicionais dos bororo.
+**Boe e-ke** ('alimento dos Bororo') — designação genérica dos alimentos tradicionais dos Bororo.
 
 ## Riqueza da alimentação
 
@@ -79,7 +79,7 @@ imaginam que possa servir de alimento. Têm repugnância pelo sangue, que logo l
 mãos e do corpo. Não apreciam comida muito quente e a esfriam soprando. São ávidos de gordura,
 sobretudo animal. Comem qualquer animal, exceto alguns, como as cobras. Não recusam carnes com
 sinais de decomposição e até gostam delas, sem que isso lhes cause doença; aproveitam animais
-mortos por picada de cobra. Gostam de felinos e de tatu-canastra, embora a tradição e as lendas
+mortos por picada de cobra. Gostam de felinos e de tatu-canastra, embora a tradição e as narrativas tradicionais
 digam que antigamente essas carnes eram rejeitadas. Os ovos de certas aves, de tartarugas e de
 jacarés são comidos cozidos. São gulosos de içás, que recolhem num potezinho e comem crus ou
 torrados num caco de cerâmica, sem tempero.

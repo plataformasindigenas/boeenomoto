@@ -3,9 +3,9 @@ id: boe-ewa
 title: Boe e-wa
 variants:
 - boe ewa
-abstract: 'Aldeia bororo: nomenclatura (tribo, aldeia, metade, clã, subclã, totem), origem lendária,
+abstract: 'Aldeia bororo: nomenclatura (povo, aldeia, metade, clã, subclã, totem), origem nas narrativas tradicionais,
   primeiras gerações depois da Inundação Geral, organização material da aldeia, clãs e subclãs, os seus
-  nomes, totens e chefes, a choupana central e a choupana.'
+  nomes, totens e chefes, a casa central e a casa.'
 categories:
 - organização-social
 - organização-social/clãs
@@ -30,7 +30,7 @@ see_also:
 **Boe e-wa** ('habitação dos Bororo') — aldeia bororo.
 
 <!-- Verbete em transcrição (vol. I, pp. 428–449). O PDF de 16/12/2026 termina no meio da seção 1.4.5
-(Bai, choupana), p. 449; faltam o resto dessa seção, 2. Matrimônio bororo e 3. Parentesco bororo. A
+(Bai, casa), p. 449; faltam o resto dessa seção, 2. Matrimônio bororo e 3. Parentesco bororo. A
 planta esquemática da aldeia (p. 436) e a tábua genealógica (pp. 432–433) não foram transcritas. -->
 
 ## Aldeia bororo
@@ -42,9 +42,9 @@ dos Bororo que convém reunir esses conceitos.
 
 - **Tribo** — conjunto de aldeias de descendência comum, ligadas pela mesma língua, tradições,
   religião, usos e costumes, cada uma regida por chefes autônomos, sem governo central. Incluem-se aqui
-  todos os Bororo orientais, que, segundo uma lenda, descendem de **Pobogo Aredu**, a Guaçuetê Fêmea,
+  todos os Bororo orientais, que, segundo uma narrativa tradicional, descendem de **Pobogo Aredu**, a Guaçuetê Fêmea,
   fecundada pelo Bororo **Meriri Poro**, sobrevivente de uma grande inundação.
-- **Aldeia** — cada agrupamento da tribo, regido por chefes autônomos, formado por no máximo oito clãs
+- **Aldeia** — cada agrupamento do povo, regido por chefes autônomos, formado por no máximo oito clãs
   distribuídos em duas metades exógamas. Numa aldeia completa há oito clãs, mas muitas vezes falta um
   ou mais; quando um clã predomina, a aldeia pode ser chamada pelo nome dele (por exemplo, "aldeia dos
   Kie").
@@ -54,7 +54,7 @@ dos Bororo que convém reunir esses conceitos.
   três subclãs principais; cada subclã tem ainda subdivisões menores, de difícil identificação.
 - **Subclã** — cada uma das três subdivisões principais de um clã, com os mesmos totens, formada por
   pessoas de ambos os sexos de mesma descendência matrilinear, vindas de uma única antepassada. Cada
-  subclã tem por progenitora lendária uma filha de Pobogo Aredu e Meriri Poro.
+  subclã tem por progenitora, segundo as narrativas tradicionais, uma filha de Pobogo Aredu e Meriri Poro.
 - **Totem** — animal ou vegetal escolhido tradicionalmente como distintivo de um clã ou subclã, sem
   significação sagrada. Os anciãos creem que os Bororo, muito antes do **Aroe Jakomea Po**, a Inundação
   Geral, foram gerados por animais, plantas, insetos e até pedras: esses seres são antepassados,
@@ -64,10 +64,10 @@ dos Bororo que convém reunir esses conceitos.
   grupo e lhe dão um nome principal ou secundário: o clã dos **Bokodori Ecerae**, que tem entre os
   totens o **cibae**, araracanga, pode ser chamado **Cibae Ecerae** (ver [[aroe]], ser primacial).
 
-### Origem lendária da aldeia
+### Origem da aldeia segundo as narrativas tradicionais
 
-O modelo das aldeias atuais é antiquíssimo e lembrado em várias lendas. Uma delas, **Aroe Jakomea
-Po**, a Inundação Geral, conta que o índio **Meriri Poro**, do clã dos **Aroroe Cobugiwuge**, da
+O modelo das aldeias atuais é antiquíssimo e lembrado em várias narrativas tradicionais. Uma delas, **Aroe Jakomea
+Po**, a Inundação Geral, conta que o indígena **Meriri Poro**, do clã dos **Aroroe Cobugiwuge**, da
 metade dos Tugarege, flechou os espíritos **Jakomea-doge**. Por vingança, eles causaram uma inundação
 em que todos morreram, menos Meriri Poro, que, com um tição na mão, alcançou o cume de uma montanha
 que as águas não cobriram. Aqueceu uma pedra no fogo e lançou-a às águas, que começaram a evaporar e
@@ -101,24 +101,24 @@ da progenitora do subclã dos **Paiwoe Boe E-iadadawuge** não é lembrado pelos
 
 A aldeia é aproximadamente circular, com cerca de 100 m de diâmetro quando completa, mais ou menos
 conforme a população. A orientação tradicional é norte-sul, dada pelo eixo maior do [[bai-mana-gejewu|bai
-mana gejewu]], a choupana central. O eixo menor dela, prolongado, divide a aldeia em dois semicírculos,
+mana gejewu]], a casa central. O eixo menor dela, prolongado, divide a aldeia em dois semicírculos,
 ao norte e ao sul, separados a oeste por uma larga passagem indispensável, o **aije rea** ou **aroe
 e-rea**, caminho do zunidor ou dos atores: nas festas e representações, por ali entram os homens que
 agitam os zunidores ou os atores de certas representações. O semicírculo norte é ocupado pelas
-choupanas das mulheres e crianças da metade dos **Ecerae** e pelos maridos das casadas; o sul, pelas da
+casas das mulheres e crianças da metade dos **Ecerae** e pelos maridos das casadas; o sul, pelas da
 metade dos **Tugarege**. As duas metades são exógamas.
 
-No lado leste há uma área menor, também semicircular, cujo diâmetro é o comprimento da choupana
+No lado leste há uma área menor, também semicircular, cujo diâmetro é o comprimento da casa
 central: é o **bororo**, onde se faz a maior parte das cerimônias ao ar livre. Por extensão, **bororo**
 pode significar toda a praça e mesmo uma aldeia inteira, como **Arigao Bororo**, Aldeia do Cão. As
 cerimônias fúnebres por um morto para o qual ainda não se abateu uma onça como **mori**, retribuição
-(ver [[mori]]), fazem-se numa área semelhante, na fachada oeste da choupana central, também chamada
+(ver [[mori]]), fazem-se numa área semelhante, na fachada oeste da casa central, também chamada
 **bororo**. Nas cerimônias vedadas a mulheres e crianças, ambas podem ser fechadas por um **bai ia**,
 cerca de folhas de palmeira.
 
 ### Clãs e subclãs
 
-O clã bororo é uma verdadeira família, mas não no sentido dos povos civilizados: a família é
+O clã bororo é uma verdadeira família, mas não no sentido dos povos não indígenas: a família é
 substituída pelo clã e pelo subclã. Daí e da matrilinearidade seguem consequências diversas das
 nossas concepções:
 
@@ -129,19 +129,19 @@ nossas concepções:
   filhos são parentes próximos da mãe e de modo nenhum do pai ou dos parentes dele;
 - a união entre mãe e filho é inconcebível, não por terem o mesmo sangue, mas por serem do mesmo
   subclã; o mesmo vale para tios, tias e outros parentes maternos. A união entre pai e filha não é
-  condenada, por serem de clãs e metades diferentes, mas normalmente não ocorre, embora uma lenda
+  condenada, por serem de clãs e metades diferentes, mas normalmente não ocorre, embora uma narrativa tradicional
   aluda a um caso assim;
 - marido e mulher não são parentes entre si: são elementos indispensáveis para a perpetuidade de um
   subclã. O homem só se sente à vontade no próprio clã, o da mãe, e não no da esposa; os laços
   conjugais são frágeis, e qualquer pretexto pode rompê-los (ver [[barigu]]). Na separação, o homem
-  volta à choupana da mãe, vai para a de outra companheira ou recolhe-se à choupana central;
+  volta à casa da mãe, vai para a de outra companheira ou recolhe-se à casa central;
 - filhos do mesmo pai e de mães de clãs diferentes não são parentes em sentido estrito, mas não podem
   unir-se por serem da mesma metade; filhos da mesma mãe, ainda que de pais diferentes, são
   verdadeiros irmãos, por serem do mesmo subclã.
 
 Os clãs são oito, quatro em cada metade. Cada clã divide-se em três subclãs e pode ocupar três
-choupanas, uma por subclã; na prática, pela falta de gente, ocupa uma só, mantendo as subdivisões. As
-choupanas alinham-se numa circunferência, mas fontes antigas da catequese indicam aldeias tão
+casas, uma por subclã; na prática, pela falta de gente, ocupa uma só, mantendo as subdivisões. As
+casas alinham-se numa circunferência, mas fontes antigas da catequese indicam aldeias tão
 numerosas que formavam várias circunferências concêntricas, até cinco. O nome de cada subclã depende da
 posição em relação ao leste: o mais a leste é **cobugiwu**, 'o de cima'; o mais a oeste, **cebegiwu**, 'o
 de baixo'; o do meio, **boe e-iadadawu**, 'o que está entre os outros dois'. Superioridade e
@@ -209,7 +209,7 @@ e **Iwagudu-doge**, as Gralhas.
 #### Denominações secundárias
 
 Além do nome principal, os membros de cada clã e subclã têm outros, dados por um totem secundário, por
-um herói lendário ou por circunstâncias difíceis de precisar:
+um herói das narrativas tradicionais ou por circunstâncias difíceis de precisar:
 
 - **Ecerae** ('possuidores dos cantos') — membros da metade cujos principais chefes têm o encargo de
   proclamar os cantos (ver **boe e-imejera**, chefe);
@@ -218,7 +218,7 @@ um herói lendário ou por circunstâncias difíceis de precisar:
   alto da aldeia', ou **Boro Ecerae**, os Ecerae possuidores de certo labrete de caracol;
 - **Baado Jebage Cobugiwuge Boe E-iadadawuge** — Chefes Superiores do centro, ou **Enogujeba Ecerae**,
   os que têm a primazia sobre o espírito Enogujeba; também **Mamuiawuge Eceba**, do nome do seu chefe
-  lendário;
+  nas narrativas tradicionais;
 - **Baado Jebage Cobugiwuge Cebegiwuge** — Chefes Superiores do subclã inferior, ou **Akaruio Ecerae**
   e **Muguio Ecerae**, do antepassado **Akaruio Bokodori**, chamado também **Muguio Bokodori**, ou **O
   Ecerae**, os que têm a primazia sobre o socó;
@@ -233,7 +233,7 @@ um herói lendário ou por circunstâncias difíceis de precisar:
   Kujagureuge**, as Antas Vermelhas; **Kie Boe E-iadadawuge** — as Antas do centro; **Kie Cebegiwuge** —
   as Antas Inferiores, ou **Kie Coreuge**, as Antas com enfeites pretos, ou **Kie Kurireuge**, as Antas
   com enfeites grandes;
-- **Baado Jebage Cebegiwuge** — Chefes Inferiores, ou **Boe U-po Kejewuge**, os Índios da Base da
+- **Baado Jebage Cebegiwuge** — Chefes Inferiores, ou **Boe U-po Kejewuge**, os Indígenas da Base da
   Aldeia; **… Cobugiwuge** — Chefes Inferiores do subclã superior, ou **Baado Jebage Cebegiwuge
   Coreuge**, os de enfeites pretos; **… Boe E-iadadawuge** — Chefes Inferiores do centro; **…
   Cebegiwuge** — Chefes Ínfimos, ou **Baado Jebage Cebegiwuge Kujagureuge**, os de distintivos
@@ -247,7 +247,7 @@ um herói lendário ou por circunstâncias difíceis de precisar:
 - **Apiborege** — os Possuidores do Acuri; **Apiborege Cobugiwuge** — os Superiores, ou **Apiborege
   Kugurireuge**, ou **Apiborege Kujagureuge**; **Apiborege Boe E-iadadawuge** — os do centro;
   **Apiborege Cebegiwuge** — os Inferiores, ou **Apiborege Coreuge**, ou **Apiborege Kurireuge**, ou
-  **Kado Mogarege**, os Habitantes do Taquaral: segundo uma lenda, viveram algum tempo nos taquarais do
+  **Kado Mogarege**, os Habitantes do Taquaral: segundo uma narrativa tradicional, viveram algum tempo nos taquarais do
   rio Taquari, perto da atual Coxim;
 - **Aroroe** — as Larvas, ou **Aije Are**, clã possuidor dos zunidores, ou **Aije-doge**; **Aroroe
   Cobugiwuge** — as Larvas Superiores, ou **Aroroe Coreuge**, ou **Aroroe Kurireuge**; **Aroroe Boe
@@ -258,7 +258,7 @@ um herói lendário ou por circunstâncias difíceis de precisar:
   **Iwagudu-doge Cebegiwuge** — as Inferiores, ou **Iwagudu-doge Coreuge**, ou **Iwagudu-doge
   Kurireuge**.
 
-Os clãs e subclãs podem ter ainda outros nomes, tirados dos heróis ou chefes lendários de cada um, ou
+Os clãs e subclãs podem ter ainda outros nomes, tirados dos heróis ou chefes das narrativas tradicionais de cada um, ou
 de animais e plantas primaciais.
 
 Lévi-Strauss, no capítulo "Structure du village", supõe que a aldeia de Kejari estivesse dividida,
@@ -272,8 +272,8 @@ classificação dos Bororo em "fracos" e "fortes" (Colbacchini [1925]: 7–10; C
 #### Chefes da aldeia e dos clãs e subclãs
 
 Toda aldeia tem um ou mais chefes principais, autônomos e independentes de qualquer governo central (ver
-**boe e-imejera**, chefe). Cada clã e subclã tem também chefes próprios, respeitados em toda a tribo.
-Com o seu grupo, ocupam um lugar fixo na choupana do clã, marcado pela tradição e designado pelo nome
+**boe e-imejera**, chefe). Cada clã e subclã tem também chefes próprios, respeitados em todo o povo.
+Com o seu grupo, ocupam um lugar fixo na casa do clã, marcado pela tradição e designado pelo nome
 de antigos chefes; assim, o chefe atual é conhecido também pelo nome do patrono do seu lugar. O número
 indica o grau de dignidade em todo o clã (**Jerigi Otojiwu**, chefe do seu subclã, é também o 1.º de
 todo o clã):
@@ -297,15 +297,15 @@ Dos subclãs **Bokodori Ecerae Boe E-iadadawuge**, **Kie Boe E-iadadawuge**, **P
 E-iadadawuge** e **Apiborege Boe E-iadadawuge** não se conhecem os nomes. Cada chefe pode ter ainda
 outros nomes: Jerigi Otojiwu chama-se também Kuwororo ou Motoda Epa (ver o volume II).
 
-### A choupana central
+### A casa central
 
-**Bai mana gejewu** ('a choupana que está sobre o pátio') — choupana central, normalmente reservada aos
+**Bai mana gejewu** ('a casa que está sobre o pátio') — casa central, normalmente reservada aos
 homens púberes (ver [[bai-mana-gejewu]]).
 
 #### Localização e construção
 
 Fica no centro da aldeia, com o eixo maior na linha norte-sul. A planta é retangular, proporcional à
-população: uma boa choupana central pode ter 24 m de comprimento, 8 m de largura e 6 m de altura até a
+população: uma boa casa central pode ter 24 m de comprimento, 8 m de largura e 6 m de altura até a
 cumeeira. Escolhido e limpo o lugar, os chefes determinam a posição e a orientação. Os homens fincam em
 linha reta, no eixo maior, os esteios bifurcados necessários para sustentar a cumeeira, de onde partem
 caibros até o chão; sobre eles, taquaras ou varetas flexíveis servem de ripas, e tudo é amarrado com
@@ -316,14 +316,14 @@ para as representações no pátio fechado por cerca de folhas, abre-se uma pass
 interior divide-se virtualmente pelo eixo menor: a parte sul é dos homens da metade dos Ecerae, a norte
 dos Tugarege; a zona central, sobretudo nas cerimônias, é reservada aos chefes da aldeia, dos clãs e dos
 subclãs. Esse modelo foi substituído há tempo por outro, com quatro paredes verticais, à semelhança dos
-ranchos dos civilizados.
+ranchos dos não indígenas.
 
 Nomenclatura das partes:
 
 - **bai aeia gajejewu** — cumeeira;
-- **bai ao** ('cabeça da choupana') — o telhado-parede visto de fora;
+- **bai ao** ('cabeça da casa') — o telhado-parede visto de fora;
 - **bai ia** ('cerca de folhas de palmeira') — espécie de tabernáculo cônico de folhas de palmeira,
-  erguido dentro e no centro da choupana central durante uma breve passagem do auge de um funeral (ver
+  erguido dentro e no centro da casa central durante uma breve passagem do auge de um funeral (ver
   [[itaga]]); hoje tem a forma de um prisma de base retangular;
 - **bai ipo apareu** — esteio bifurcado;
 - **bai ipo bigodu** — face interna do telhado-parede;
@@ -332,40 +332,40 @@ Nomenclatura das partes:
 - **baiporo epa** ou **baiporo kejewu** — porta: grande esteira de trançado largo de folhas de babaçu,
   usada conforme a necessidade;
 - **Ecerae e-waiporo** ('porta dos Ecerae') — porta sul;
-- **ikuredu** — variedade de cipó com que se amarram as partes da choupana;
+- **ikuredu** — variedade de cipó com que se amarram as partes da casa;
 - **iwara** — abertura na ponta sul da cerca de folhas levantada a oeste da aldeia, nas representações
   por um morto para o qual ainda não se matou uma onça;
 - **Tugarege e-waiporo** ('porta dos Tugarege') — porta norte.
 
 #### Frequentadores e ocupações
 
-A choupana central é a residência diurna dos homens casados e solteiros e a noturna destes últimos. A
+A casa central é a residência diurna dos homens casados e solteiros e a noturna destes últimos. A
 entrada é vedada às mulheres, salvo em certas cerimônias, e nenhuma mulher que preze o seu bom nome vai
 lá em dias comuns. Algumas, porém, com relutância aparente, deixam-se levar para dentro pelos moços, com
 quem passam algum tempo "more maritali"; quando se entregam pela primeira vez, são ornadas como
 recém-casadas, mas não recebem nenhuma "flecha de amor", como diz Steinen (1897: 389). Os filhos dessas
 uniões são considerados do homem que mais relações teve com a mãe, e também nelas se respeitam as leis
 exógamas e clânicas; elas não impedem a mulher de depois casar-se normalmente, contra o que afirma
-Steinen (1897: 389). A mulher que deseja essas uniões aproxima-se da choupana central e é agarrada pelos
+Steinen (1897: 389). A mulher que deseja essas uniões aproxima-se da casa central e é agarrada pelos
 moços; a resistência é só aparente, porque para os afazeres diários cada clã tem trilhas próprias,
 **ire-doge**, que levam ao córrego ou ao rio, e ninguém percorre a trilha de outro clã ou passa diante
-da choupana de outro clã sem ser criticado.
+da casa de outro clã sem ser criticado.
 
-Quando não vão à caça ou à pesca, os homens passam a maior parte do dia na choupana central, fazendo
+Quando não vão à caça ou à pesca, os homens passam a maior parte do dia na casa central, fazendo
 arcos, flechas, ornamentos e redes de pescar, conversando e dormindo na esteira que cada um leva sempre
-consigo. Os casados vão à choupana da mulher quase só à noite; os solteiros dormem na choupana central.
+consigo. Os casados vão à casa da mulher quase só à noite; os solteiros dormem na casa central.
 Ela serve também para ágapes, festas e danças: é o verdadeiro centro social da vida bororo.
 
-### A choupana
+### A casa
 
-**Bai** — a choupana bororo só difere da central pelo tamanho. Por dentro não tem divisão alguma. Os
+**Bai** — a casa bororo só difere da central pelo tamanho. Por dentro não tem divisão alguma. Os
 objetos de uso comum ficam no chão ou pendurados nos caibros e ripas, como os enfeites, os arcos, as
 flechas e as redes de pescar. No chão reinam a desordem e a falta de asseio: entre panelas e reservas de
 alimentos andam cães, papagaios e crianças. O único móvel é o **kamo**, jirau de varas, a cerca de 1,5 m
 sobre o fogo sempre aceso, onde se guardam a carne e os restos de comida ou se moqueiam carnes e peixes
 e se assam sementes de coco. O fogo arde continuamente, ao menos em brasas, e há tantas lareiras quantas
-são as mulheres do marido. Em geral cada clã, com os seus subclãs, ocupa uma choupana, mas, se for
-numeroso, pode ocupar mais de uma, até uma por subclã, sempre no mesmo arco; choupanas repetidas de clãs
+são as mulheres do marido. Em geral cada clã, com os seus subclãs, ocupa uma casa, mas, se for
+numeroso, pode ocupar mais de uma, até uma por subclã, sempre no mesmo arco; casas repetidas de clãs
 ou subclãs homônimos ficam num arco de raio maior, atrás das primeiras. Marido e mulher dormem no chão,
 em esteiras ou peles; as crianças dormem com a mãe…
 

@@ -16,7 +16,7 @@ see_also:
 
 **Boe epa** — há duas palavras:
 
-1. ('índio para todas as coisas') — Bororo esperto, que tem boas qualidades;
+1. ('indígena para todas as coisas') — Bororo esperto, que tem boas qualidades;
 2. ('plantação para os Bororo') — roça.
 
 ## A roça
@@ -32,7 +32,7 @@ variedades, o **akigu**, algodão, e o **nonogo**, urucum. Cultivam também cucu
 para o fabrico de instrumentos musicais e adornos, como o **bari**, o **pana** e o **bapo**, ou de
 recipientes. De certos carás e tubérculos, sobretudo o **tadari**, e de alguns tabacos, como o
 **pogodori**, têm cuidados elementares: limpam as plantas e encaminham-nas para que trepem com
-facilidade. Até o contato com os civilizados não conheciam a mandioca, o arroz, a banana e a
+facilidade. Até o contato com os não indígenas não conheciam a mandioca, o arroz, a banana e a
 cana-de-açúcar, que agora apreciam muito. O pouco caso pela agricultura explica-se pela generosidade
 do ambiente, que lhes fornece os mais variados produtos. Ver também [[boe-eke]], alimento dos
 Bororo.

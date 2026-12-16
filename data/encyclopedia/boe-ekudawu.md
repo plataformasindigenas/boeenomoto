@@ -19,7 +19,7 @@ see_also:
 - aipobureu-biri
 ---
 
-**Boe e-kudawu** ('esteira dos bororo') — designação genérica de qualquer artefato usado como
+**Boe e-kudawu** ('esteira dos Bororo') — designação genérica de qualquer artefato usado como
 esteira.
 
 ## Preliminares
@@ -44,7 +44,7 @@ dobrados no comprimento, são trançados entre si em espinha de peixe, no sentid
 nas ourelas, onde, numa faixa de cerca de 5 cm, o desenho muda de direção. São muito flexíveis e têm a
 consistência de tapetes grossos. São primaciais de vários clãs, mas de uso comum:
 
-- **beto** ('estante dos bororo', isto é, onde normalmente ficam) — esteira sem particularidades.
+- **beto** ('estante dos Bororo', isto é, onde normalmente ficam) — esteira sem particularidades.
   Primacial do clã dos Iwagudu-doge. Ver [[beto]];
 - **beto atugoreu** ('esteira com desenhos') — como a anterior, com quadriláteros de cerca de 25 cm de
   lado feitos com uma tira de entrecasca enegrecida na lama e incorporada ao trançado. Comum a vários
