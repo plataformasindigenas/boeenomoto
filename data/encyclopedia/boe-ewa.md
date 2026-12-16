@@ -1,385 +1,374 @@
 ---
 id: boe-ewa
-title: Boe ewa
-variants: []
-abstract: Aldeia bororo. Entrada estrutural central sobre organizacão material, social,
-  ritual e cosmológica da aldeia (boe ewa), com nomenclatura, origem lendaria, genealogia,
-  organizacão espacial, clãs e sub-clas, bai mana gejewu, matrimonio e parentesco.
-  (Em construcao.)
+title: Boe e-wa
+variants:
+- boe ewa
+abstract: 'Aldeia bororo: nomenclatura (tribo, aldeia, metade, clã, subclã, totem), origem lendária,
+  primeiras gerações depois da Inundação Geral, organização material da aldeia, clãs e subclãs, os seus
+  nomes, totens e chefes, a choupana central e a choupana.'
 categories:
 - organização-social
-- cosmologia
-- território
+- organização-social/clãs
+- organização-social/metades
+- sociedade/espaço-social
 - cultura-material/habitação
-- sociedade/parentesco
-- ritual
-date: '2026-02-22'
-url: ''
+- cosmologia/mitologia
+date: '2026-12-16'
 images: []
-entry_type: estrutura-central
-infobox: {}
-references: []
+references:
+- Albisetti1962aEnciclopedia
 see_also:
 - boe
-- ba-5-house-village
 - ecerae
 - tugarege
+- bai-mana-gejewu
+- ba-5-house-village
+- mori
+- itaga
 ---
 
-> **AVISO**: Esta entrada esta **em construcao**.  
-> O texto abaixo preserva integralmente os detalhes fornecidos até agora e inclui marcadores **(INSERIR...)** onde faltam trechos da versao longa original.
-
-## Boe ewa
-
-**Boe ewa** (Boe "bororo" + ba "aldeia") = aldeia bororo.
-
-O estudo cuidadoso da organizacão material e social da aldeia bororo e tao intimamente relacionado com todas as manifestações da vida do grupo que convem unificar estes conceitos para que sejam mais facilmente abrangidos e avaliados.
-
----
-
-## 1. Aldeia bororo
-
-### 1.1. Nomenclatura relativa a aldeia
-
-A nomenclatura adotada em nosso trabalho atribui as seguintes significações:
-
-**Tribo.** Conjunto de aldeias, de descendencia comum, relacionadas entre si por identidade de língua, tradições, religião, usos, habitos e costumes, individualmente regidas por chefes autônomos independentes de qualquer governo central. Sob essa designacão incluem-se todos os bororo orientais que, segundo uma lenda, descendem de um **Pobogo aredu** "veado-mateiro fêmea" fecundada pelo bororo **Meriri Poro** sobrevivido a uma grande inundacão geral.
-
-**Aldeia.** Cada um dos agrupamentos da tribo bororo, regido por chefes autonomos, constituido por um maximo de oito clãs heteronimos distribuidos em duas metades exogamas. Numa aldeia bororo completa devem existir oito clas. Entretanto, frequentemente, por temporaria ou permanente falta de elementos, nao constam um ou mais. As vezes determinada aldeia apresenta preponderancia de membros de certo clã e entao pode designar-se com o nome do clã preponderante. Assim, por exemplo, se houver elevado numero de **Kie**, pode-se apelidar aldeia dos **Kie**.
-
-**Metade.** Cada uma das duas partes exogamas da aldeia bororo. Essas metades recebem o nome de **Ecerae** e **Tugarege** e constam de quatro clãs cada uma.
-
-**clã ou sipe.** Cada uma das quatro aglomerações que formam uma metade, possuindo os mesmos totens, constituida pelo agrupamento de tres sub-clãs principais. Diz-se sub-clãs principais porque cada sub-clã apresenta ainda subdivisoes menores que poderiam considerar-se como hipo-sub-clãs de dificil identificacao.
-
-**Sub-cla.** Cada uma das tres subdivisoes principais de um cla, possuindo os mesmos totens, formada por individuos de ambos os sexos da mesma descendencia matrilinear, originada por uma unica antepassada. Cada sub-clã tem como lendaria antepassada, considerada verdadeira progenitora de seu sub-cla, uma filha de **Pobogo aredu** e **Meriri Poro**.
-
-**Totem.** Qualquer animal ou vegetal tradicionalmente escolhido como distintivo ou simbolo de um clã ou sub-cla, despido, porem, de significacão sagrada. Os anciaes acreditam que os bororo antigamente, muito antes do **Aroe jakomea po** "Inundacão geral", tenham sido gerados por animais, plantas, insetos e mesmo pedras. Estes seres sao considerados antepassados e sao chamados **edogwamage**, avos, e entram tambem na categoria dos totens. Outra classe de totens, com apelidacão identica, e formada por objetos, animais ou plantas que algum bororo viu por primeiro e que marcou fossem privativos ou primaciais do proprio clã e sub-cla. A diferenca de vagas afirmações de varios autores, os totens, no conceito bororo, nao sao entes que devem ser respeitados, mas simplesmente animais ou vegetais que caracterizam um dos grupos citados e que lhe dao um nome principal ou secundario. Assim, por exemplo, o clã dos **Bokodori Ecerae**, tendo entre os totens tambem o **cibae** "ararapiranga", pode ser alcunhado de **Cibae Ecerae**, isto e, as ararapirangas da metade dos **Ecerae**. Para outras noções ver **aroe** "ser primacial".
-
----
-
-### 1.2. Origem lendaria da aldeia
-
-Os moldes das atuais aldeias sao antiquissimos e lembrados em varias lendas. Uma delas, **Aroe jakomea po** "Inundacão geral", narra que o indio **Meriri Poro**, do clã dos **Aroroe Cobugiwuge** da metade dos **Tugarege**, flechou e atingiu os espiritos **Jakomeadoge**. Estes, por vinganca, causaram uma inundacão geral na qual todos pereceram, exceto **Meriri Poro**, o qual empunhando um ticao, pode alcancar o cume de uma montanha que as aguas nao lograram cobrir. Recolhida uma pedra, aqueceu-a ao calor do fogo que levava e atirou-a as aguas que prodigiosamente comecaram a evaporar e a diminuir. Em breve a terra reapareceu e ele se dirigiu para o lugar da aldeia onde nada encontrou. Na terra lamacenta descobriu pegadas recentes de um veado mateiro que pouco depois encontrou: era uma fêmea. Da uniao com ela nasceram filhos e filhas os quais, por terem alguns caracteres hereditários da mãe, eram sumariamente eliminados. Prenhezes posteriores produziram bororo perfeitos dos quais descendem os atuais. Repovoando-se a região, dispôs o seu povo em aldeias organizadas como antes da inundação. Para variantes dessa lenda, ver volume II.
-
----
-
-### 1.3. Tabua genealogica da tribo bororo depois do Aroe jakomea po
-
-Como afirmado, uma lendaria inundacão geral destruiu todos os componentes da tribo bororo, exceto um. Por pacientes indagações com anciaes da tribo, chegou-se ao conhecimento das primeiras gerações fruto da uniao de **Meriri Poro** com um **Pobogo aredu** "veado mateiro fêmea", de acordo com tabua anexa.
-
-#### 1.3.1. Observações
-
-Pela observacão dessa tabua verifica-se que todas as unioes entre **Meriri Poro** e **Pobogo aredu**, e entre seus descendentes, obedecem as leis matrimoniais exogamas tradicionais e preferenciais. Ha, porem, quatro unioes toleradas pela etica bororo, embora nao aconselhadas:
-
-- a de **Baigorodo** (3), progenitora do sub-clã dos **Baado jebage Cobugiwuge Cebegiwuge**, com **Kurugugwa** (4), do sub-clã dos **Apiborege Cobugiwuge**;
-- a de **Oca Kudurewudo** (14), progenitora do sub-clã dos **Baado jebage Cebegiwuge Cobugiwuge**, com **Kurugugwa** (4), dos **Apiborege Cobugiwuge**;
-- a de **Powari Tabowudo** (55), do sub-clã dos **Apiborege Cobugiwuge**, com **Burea Kurumaga** (54), do sub-clã dos **Baado jebage Cebegiwuge Cobugiwuge**;
-- a de **Ikuirodo** (21), progenitora do sub-clã dos **Apiborege Cobugiwuge**, com **Kudoroe Ewuda** (22), do sub-clã dos **Baado jebage Cobugiwuge Cebegiwuge**.
-
-**Meriri Poro**, embora progenitor de todos os sub-clãs bororo, nao foi chefe, mas elegeu todos os chefes, inclusive **Jerigi oto jiwu** (35), que foi o primeiro em ordem de tempo e de dignidade.
-
-Na mesma genealogia notam-se sete casos de poliginia que pode ter sido simultanea ou sucessiva:
-
-- **Kurugugugwa** (4) com **Baigorodo** (3) e com **Oca Kudurewudo** (14);
-- **Kaborewu** (6) com **Cibae Erigiga** (5) e com **Pogea Kejewu Makarewudo** (15);
-- **Butore Agadu** (7) com **Aromere Ekenawudo** (9);
-- **Ino Kuri** (42) com **Jakomea Ekurewudo** (41) e com **Jorurodo** (30);
-- **Ki Bakororo** (66) com **Arigao Ridurewudo** (32) e com **Aroiarodo** (65);
-- **Bakoro Kudu** (45) com **Tamigi Kurirewudo** (44), com **Amiarodo** (31) e com **Atamo Pada** (27);
-- **Araru Kurirewu** (57) com **Ki Cerewudo** (13) e com **Ki Kigadurewudo** (10).
-
-Ha tambem o caso de poliandria simultânea ou sucessiva de **Jorurodo** (30) com **Kudoro** (64) e com **Ino Kuri** (42).
-
-Observacao: o nome da progenitora do sub-clã dos **Paiwoe Bor Eiadadawuge** (20) nao é lembrado pelos anciaõs.
-
----
-
-### 1.4. Organizacão material da aldeia
-
-#### 1.4.1. Planta
-
-A planta esquematica de uma aldeia bororo e a que se anexa (ver figura/diagrama a inserir).
-
-#### 1.4.2. Aspecto e orientacao
-
-A aldeia bororo tem forma satisfatoriamente circular com diametro, quando completa, de cerca de 100 metros, podendo variar conforme a populacao.
-
-A orientacão tradicional e norte-sul, determinada pelo eixo maior do **bai mana gejewu**, casa central.
-
-O eixo menor do **bai mana gejewu**, prolongado, divide a aldeia em dois semicirculos (norte e sul), separados a oeste por uma passagem denominada **aije rea** ou **aroe rea**, caminho do zunidor ou caminho dos atores, pois durante festas e representações e percorrido por homens com zunidores de madeira ou por atores.
-
-- Semicirculo norte: mulheres e criancas da metade dos **Ecerae** e pelos maridos das casadas.
-- Semicirculo sul: mulheres e criancas da metade dos **Tugarege** e pelos maridos das casadas.
-
-No semicirculo oriental ha uma area menor, virtualmente semicircular, cujo diametro e determinado pelo comprimento do **bai mana gejewu**. Denomina-se **bororo**. Nela realiza-se a maior parte das cerimonias ao ar livre. A forma **bororo** indica propriamente essa porcão de patio, mas por extensao pode significar toda a praca e mesmo uma aldeia completa (ex.: **Arigao Bororo**, aldeia do cao).
-
-As cerimonias funebres em honra a um defunto para o qual ainda nao foi possivel abater uma onca como **mori** desenrolam-se numa area semelhante ao **bororo**, mas situada na fachada oeste do **bai mana gejewu**, tambem denominada **bororo**. Estas areas podem ser vedadas por um **bai ia**, cerca de folhas de palmeiras, em cerimonias interditadas a mulheres e criancas.
-
----
-
-#### 1.4.3. clãs e sub-clas
-
-O clã bororo e uma verdadeira familia, mas nao corresponde ao conceito das sociedades nao indigenas. A familia e substituida pelo clã e sub-cla. Da matrilinearidade seguem consequencias:
-
-- A mulher e responsavel pela conservacão e propagacão do sub-cla.
-- Ela se une a um homem da metade oposta.
-- Os filhos pertencem ao sub-clã da mae.
-- Filhos nao sao parentes do pai nem dos parentes dele.
-- Uniao mae-filho e inconcebivel por pertencerem ao mesmo sub-cla.
-- Uniao pai-filha nao e condenada por serem de clãs diferentes e metades opostas (embora nao seja usual; uma lenda acena a caso semelhante).
-- Marido e mulher nao sao parentes; sao elementos para perpetuar o sub-cla.
-- Laços conjugais sao relativamente frageis; o homem pode voltar a casa da mae, ir a outra companheira ou recolher-se ao **bai mana gejewu**.
-- Filhos do mesmo pai e maes de clãs diferentes nao sao parentes estritos, embora nao possam unir-se por pertencerem a mesma metade.
-- Filhos da mesma mae, mesmo de pais diferentes, sao verdadeiros irmaos por pertencerem ao mesmo sub-cla.
-
-Os clãs totalizam oito, quatro em cada metade. Cada clã e subdividido em tres sub-clãs e pode ocupar tres choupanas, uma para cada sub-cla; na pratica, por limitacão de elementos, ocupa-se muitas vezes uma so habitacao, mantendo-se subdivisoes virtuais.
-
-Fontes fidedignas do inicio da catequese afirmam aldeias com varias circunferencias concentricas, até o numero de cinco.
-
-Cada sub-clã tem denominacão segundo sua posicão em relacão ao leste:
-- sub-clã mais a leste: **cobugiwu** (o de cima)
-- sub-clã mais a oeste: **cebegiwu** (o de baixo)
-- sub-clã intermediario: **boe eiadadawu** (aquele que esta entre os outros dois)
-
-A superioridade e inferioridade dizem respeito a posicão topografica: o leste e considerado de maior altitude. A aldeia e copia das aldeias do alem-tumulo, onde o leste e mais elevado porque os rios correm de leste para oeste.
-
-Nao ha diferenca de direitos e obrigações entre clas, exceto atribuições inerentes aos chefes principais. Alguns clãs sao considerados mais pobres ou ricos por possuirem mais enfeites privativos, festas, armas ou objetos. Mesmo os que nao possuem podem recebe-los de outro clã como **mori**, adquirindo direito de uso. Os clãs mais ricos sao **Bokodori Ecerae** e **Aroroe**.
-
-Houve casos de passagem definitiva de membro de um clã para outro: **Akirio Kuri**, desentendido com os **Bokodori Ecerae**, transferiu-se para os **Baado jebage Cebegiwuge Cebegiwuge**, levando o proprio nome, que passou a ser usado pelo sub-clã hospedeiro.
-
-O sub-clã dos **Paiwoe Cebegiwuge** extinguiu-se; os bororo explicam como vinganca de um **bope** transformado em cobra que picou mortalmente **Okogerewudo**, ultima representante feminina.
-
----
-
-##### Membros dos clãs e sub-clãs da metade dos Ecerae (a partir de leste)
-
-| clã | Sub-clã |
-|---|---|
-| **Baado jebage Cobugiwuge** | Baado jebage Cobugiwuge |
-|  | Baado jebage Cobugiwuge Boe Eiadadawuge |
-|  | Baado jebage Cobugiwuge Cebegiwuge |
-| **Bokodori Ecerae** | Bokodori Ecerae Cobugiwuge |
-|  | Bokodori Ecerae Boe Eiadadawuge |
-|  | Bokodori Ecerae Cebegiwuge |
-| **Kie** | Kie Cobugiwuge |
-|  | Kie Boe Eiadadawuge |
-|  | Kie Cebegiwuge |
-| **Baado jebage Cebegiwuge** | Baado jebage Cebegiwuge Cobugiwuge |
-|  | Baado jebage Cebegiwuge Boe Eiadadawuge |
-|  | Baado jebage Cebegiwuge Cebegiwuge |
-
----
-
-##### Membros dos clãs e sub-clãs da metade dos Tugarege (a partir de leste)
-
-| clã | Sub-clã |
-|---|---|
-| **Paiwoe** | Paiwoe Cobugiwuge |
-|  | Paiwoe Boe Eiadadawuge |
-|  | Paiwoe Cebegiwuge |
-| **Apiborege** | Apiborege Cobugiwuge |
-|  | Apiborege Boe Eiadadawuge |
-|  | Apiborege Cebegiwuge |
-| **Aroroe** | Aroroe Cobugiwuge |
-|  | Aroroe Boe Eiadadawuge |
-|  | Aroroe Cebegiwuge |
-| **Iwagududoge** | (INSERIR lista correta completa conforme fonte; ha nota de interpolacão no texto) |
-
-Nota: no texto ha observacão de que, por causas ignoradas, o clã dos **Iwagududoge** interpelou-se no clã dos **Aroroe**, que ficou parte a leste (Aroroe Cobugiwuge e Aroroe Boe Eiadadawuge) e parte a oeste (Aroroe Cebegiwuge). O clã conserva integridade apesar da divisao material. Fenomeno analogo ocorreu com o sub-clã (extinto) **Paiwoe Cebegiwuge**, que se localizou perto do **aije rea** no extremo oeste.
-
-Os clãs (exceto Baado jebage, cuja denominacão indica atribuições de edificadores) tomam nome do totem principal:
-- Ecerae: **Bokodori Ecerae** (tatus canastra), **Kie** (antas)
-- Tugarege: **Paiwoe** (bugios), **Apiborege** (donos do acuri), **Aroroe** (larvas), **Iwagududoge** (gralhas)
-
----
-
-#### 1.4.3.2. Principais totens de cada cla
-
-**Metade Ecerae**
-
-clã dos **Baado jebage Cobugiwuge**:
-- **adugo** "jaguar"
-- **buke imorirewu** "barba de bode" (variedade de graminea)
-- **pogobo** "pequena cucurbitacea silvestre"
-
-clã dos **Bokodori Ecerae**:
-- **bokodori** "tatu canastra"
-- **cibae** "ararapiranga"
-- **okoge** "dourados"
-
-clã dos **Kie**:
-- **jure** "sucuri"
-- **ki** "anta"
-- **porobo** "variedade de lobinho"
-
-clã dos **Baado jebage Cebegiwuge**:
-- **ewo** "cascavel"
-- **ice** "jiboia"
-- **pobu** "pacu"
-- **pogodo** "variedade de jiboia"
-
-**Metade Tugarege**
-
-clã dos **Paiwoe**:
-- **juko** "macaco"
-- **pae** "bugio"
-
-clã dos **Apiborege**:
-- **apido** "acuri"
-- **kurugugwa** "gaviao caracarai"
-
-clã dos **Aroroe**:
-- **aroro** "variedade de larva"
-- **karori** "lavandeira"
-- **metugu** "pomba silvestre"
-
-clã dos **Iwagududoge**:
-- **araru** "piraputanga"
-- **iwagudu** "gralha"
-- **karawoe** "certas aves dos pantanais"
-
----
-
-#### 1.4.3.3. Denominações secundarias (notas)
-
-A denominacão principal dos membros de cada clã e a ja apresentada, mas outras existem, por vezes derivadas de totem secundario, heroi lendario, chefe titular ou circunstancia dificil de precisar. Alem disso, clãs e sub-clãs podem apresentar nomes deduzidos do nome de herois ou chefes lendarios titulares.
-
-Exemplo: os **Baado jebage Cobugiwuge Boe Eiadadawuge** podem ser apelidados de **Mamuiawuge Eceba**, isto e, os que tiveram como chefe **Mamuiawuge Eceba**.
-
-Nota importante: a superioridade e inferioridade nao dizem respeito aos clãs (exceto no caso de Baado jebage), mas aos sub-clas, com relacão ao leste, considerado superior no reino dos mortos, onde os rios correm de leste para oeste.
-
-Metade dos **Ecerae**
-Membros da metade exógama cujos principais chefes tem o
-múnus de proclamar cantos. Para porenores --> **boe eimegejra** 'chefe de
-uma aldeia bororo'.
-
-**Baado jebage Cobugiwuge**: cla superior
-dos que sao encarregados de edificar
-a aldeia i.e. dos chefes superiores. Chefes Superiores. Nao conhecemos
-outras denominacões;
-
-
-**Baado jebage Cobugiwuge Cobugiwuge**
-Chefes Superiores, chefes supremos.
-
-**Boe Ao Kejewuge** (_boe ao_ 'sumidade, topo') aquéles que estão na
-sumidade da aldeia. Chef es Supremos.
-
-**Bororo Ecerae** (_boro_ _labrete de carapaça de caracol') 
-Os **Ecerae** possuidores de certo labrete;
-
-**Baado jebage Cobugiwuge Boe Eiadadawuge**, Chefes Superiores do sub-cla do centro.
-
-**Enogujeba Ecerae** Membros da metade dos
-**Ecerae**, do sub-clã que tem a primazia sobre o espírito **Enogujeba**;
-
-**Baado jebage Cobugiwuge Cebegiwuge**
-Chefes Superiores do sub-clã inferior.
-
-**Akaruio Ecerae** (Akarui = **Akaruio Bokodori**)
-Membros da metade dos **Ecerae** do
-sub-cla de **Akaruio Bokodori**
-
-**Muguio Ecerae** (**Muguio** = *Mugui Bokodori**)
-designacao de um célebre antepassado.
-Membros da metade dos **Ecerae** do
-sub~-la de **Muguio Bokodori**, que é
-outra alcunha de **Akaruio Bokodori**.
-
-**O Ecerae** Membros da metade dos **Ecerae**, do sub-clã que tem a primazia
-sobre o socó.
-
-**Bokodori Ecerae** 
-Os Tatus-Canastra da metade exógama situada ao
-norte.
-
-**Aroe** Bororo por excelência,  assim eles se consideram.
-
-(INSERIR o restante das denominações secundarias e lista completa conforme fonte.)
-
----
-
-#### 1.4.3.4. Chefes da aldeia e chefes de clã e sub-clas
-
-Qualquer aldeia tem um ou mais chefes principais autonomos e independentes de qualquer governo central (ver **boe eimejera**).
-
-Cada clã e sub-clã possui chefes proprios, respeitados em toda a tribo, especialmente se ao cargo unem prestigio pessoal.
-
-Os chefes com seu hipo-sub-clã ocupam um lugar determinado e fixo na casa do proprio cla, marcado pela tradicão e designado como lugar dos primeiros ou antigos chefes. O chefe atual, alem do nome individual, e indicado pelo nome do patrono do lugar que ocupa.
-
-Os numeros ordinais entre parentesis indicam grau de dignidade dos chefes de cada sub-clã em relacão ao clã inteiro. Assim, **Jerigi oto jiwu**, sendo chefe de seu sub-cla, e tambem o 1o chefe em dignidade e autoridade de todo o cla.
-
-Metade Ecerae:
-(INSERIR lista completa dos lugares consecutivos e nomes dos antigos chefes.)
-
-Metade Tugarege:
-(INSERIR lista completa.)
-
----
-
-### 1.4.4. Bai mana gejewu
-
-**Bai mana gejewu** = choupana central, normalmente reservada aos homens puberes.
-
-#### 1.4.4.1. Localizacão e nomenclatura
-
-Deve ser orientado pelo eixo maior na linha norte-sul e ocupa o centro da aldeia. Planta baixa retangular, proporcionada a populacao.
-
-Dimensoes exemplares:
-- comprimento ~ 24 m
-- largura ~ 8 m
-- altura até a cumeeira ~ 6 m
-
-Construcao:
-- lugar escolhido e limpo
-- chefes determinam posicão e orientacao
-- homens fincam esteios bifurcados em linha reta (eixo maior) para sustentar a cumeeira
-- caibros vao até o solo
-- ripas de taquaras/varetas flexiveis
-- uniao por embiras ou cipos
-- folhas de babacu dobradas (apos esmagamento do peciolo) e postas a cavalo da cumeeira em camadas, descendo até o solo
-
-E uma habitacão sem paredes propriamente ditas: as duas aguas do telhado substituem paredes.
-
-Entradas fixas: norte e sul.
-Para representações no patio fechado por cerca de folhas, abre-se passagem na face leste ou oeste conforme a situacao.
-
-Divisao interna virtual pelo eixo menor:
-- parte sul: homens da metade **Ecerae**
-- parte norte: homens da metade **Tugarege**
-- zona central: reservada aos chefes da aldeia e dos clas/sub-clas, especialmente em cerimonias
-
-Nota: modelo tradicional foi substituido, ha tempo, por outro com influencias de aculturacao, com quatro paredes verticais a semelhanca de ranchos.
-
-A nomenclatura relativa as varias partes do **bai mana gejewu**:
-(INSERIR lista completa conforme fonte.)
-
-#### 1.4.4.2. Frequentadores e ocupações
-(INSERIR conforme fonte.)
-
----
-
-### 1.4.5. Bai, choupana
-(INSERIR conforme fonte.)
-
----
-
-## 2. Matrimonio bororo
-
-### 2.1. Esquema das unioes matrimoniais
-(INSERIR)
-
-### 2.2. Cerimonias relativas ao matrimonio
-(INSERIR)
-
----
-
-## 3. Parentesco bororo
-
-### 3.1. Grafico do parentesco
-(INSERIR)
-
-### 3.2. Nomenclatura do parentesco
-(INSERIR)
-
----
+**Boe e-wa** ('habitação dos Bororo') — aldeia bororo.
+
+<!-- Verbete em transcrição (vol. I, pp. 428–449). O PDF de 16/12/2026 termina no meio da seção 1.4.5
+(Bai, choupana), p. 449; faltam o resto dessa seção, 2. Matrimônio bororo e 3. Parentesco bororo. A
+planta esquemática da aldeia (p. 436) e a tábua genealógica (pp. 432–433) não foram transcritas. -->
+
+## Aldeia bororo
+
+O estudo da organização material e social da aldeia está tão ligado a todas as manifestações da vida
+dos Bororo que convém reunir esses conceitos.
+
+### Nomenclatura relativa à aldeia
+
+- **Tribo** — conjunto de aldeias de descendência comum, ligadas pela mesma língua, tradições,
+  religião, usos e costumes, cada uma regida por chefes autônomos, sem governo central. Incluem-se aqui
+  todos os Bororo orientais, que, segundo uma lenda, descendem de **Pobogo Aredu**, a Guaçuetê Fêmea,
+  fecundada pelo Bororo **Meriri Poro**, sobrevivente de uma grande inundação.
+- **Aldeia** — cada agrupamento da tribo, regido por chefes autônomos, formado por no máximo oito clãs
+  distribuídos em duas metades exógamas. Numa aldeia completa há oito clãs, mas muitas vezes falta um
+  ou mais; quando um clã predomina, a aldeia pode ser chamada pelo nome dele (por exemplo, "aldeia dos
+  Kie").
+- **Metade** — cada uma das duas partes exógamas da aldeia, chamadas [[ecerae|Ecerae]] e
+  [[tugarege|Tugarege]], com quatro clãs cada uma.
+- **Clã** ou **sipe** — cada um dos quatro agrupamentos de uma metade, com os mesmos totens, formado por
+  três subclãs principais; cada subclã tem ainda subdivisões menores, de difícil identificação.
+- **Subclã** — cada uma das três subdivisões principais de um clã, com os mesmos totens, formada por
+  pessoas de ambos os sexos de mesma descendência matrilinear, vindas de uma única antepassada. Cada
+  subclã tem por progenitora lendária uma filha de Pobogo Aredu e Meriri Poro.
+- **Totem** — animal ou vegetal escolhido tradicionalmente como distintivo de um clã ou subclã, sem
+  significação sagrada. Os anciãos creem que os Bororo, muito antes do **Aroe Jakomea Po**, a Inundação
+  Geral, foram gerados por animais, plantas, insetos e até pedras: esses seres são antepassados,
+  chamados **edogwa-mage**, avós, e entram entre os totens. Outra classe, com o mesmo nome, são os
+  objetos, animais ou plantas que algum Bororo viu primeiro e marcou como privativos ou primaciais do
+  seu clã e subclã. Os totens não são seres a respeitar, mas animais ou plantas que caracterizam um
+  grupo e lhe dão um nome principal ou secundário: o clã dos **Bokodori Ecerae**, que tem entre os
+  totens o **cibae**, araracanga, pode ser chamado **Cibae Ecerae** (ver [[aroe]], ser primacial).
+
+### Origem lendária da aldeia
+
+O modelo das aldeias atuais é antiquíssimo e lembrado em várias lendas. Uma delas, **Aroe Jakomea
+Po**, a Inundação Geral, conta que o índio **Meriri Poro**, do clã dos **Aroroe Cobugiwuge**, da
+metade dos Tugarege, flechou os espíritos **Jakomea-doge**. Por vingança, eles causaram uma inundação
+em que todos morreram, menos Meriri Poro, que, com um tição na mão, alcançou o cume de uma montanha
+que as águas não cobriram. Aqueceu uma pedra no fogo e lançou-a às águas, que começaram a evaporar e
+a baixar. A terra reapareceu e ele foi ao lugar da aldeia, onde nada encontrou; na lama achou pegadas
+recentes de um guaçuetê, que logo encontrou: era uma fêmea. Da união com ela nasceram filhos e filhas
+que, por terem traços da mãe, eram eliminados; das gestações seguintes nasceram Bororo perfeitos, de
+que descendem os atuais. Repovoada a região, ele dispôs o seu povo em aldeias organizadas como antes da
+inundação. Para as variantes, ver o volume II.
+
+### As primeiras gerações depois da Inundação Geral
+
+Os autores reconstituíram, com os anciãos, as primeiras gerações nascidas de Meriri Poro e Pobogo
+Aredu, numa tábua genealógica (pp. 432–433). Todas as uniões entre Meriri Poro e Pobogo Aredu e entre
+os seus descendentes seguem as leis matrimoniais exógamas tradicionais e preferenciais. Há, porém,
+quatro uniões toleradas, embora desaconselhadas: a de **Baigorodo**, progenitora do subclã dos **Baado
+Jebage Cobugiwuge Cebegiwuge**, com **Kurugugwa**, dos **Apiborege Cobugiwuge**; a de **Oca
+Kudureudo**, progenitora do subclã dos **Baado Jebage Cebegiwuge Cobugiwuge**, com o mesmo
+**Kurugugwa**; a de **Powari Tabowudo**, dos **Apiborege Cobugiwuge**, com **Burea Gurumaga**, dos
+**Baado Jebage Cebegiwuge Cobugiwuge**; e a de **Ikuirodo**, progenitora dos **Apiborege Cobugiwuge**,
+com **Kudoroe Ewuda**, dos **Baado Jebage Cobugiwuge Cebegiwuge**.
+
+Meriri Poro, embora progenitor de todos os subclãs, não foi chefe, mas elegeu todos os chefes, entre
+eles **Jerigi Otojiwu**, o primeiro em tempo e em dignidade. A genealogia mostra sete casos de
+poliginia, simultânea ou sucessiva (de Kurugugwa, Kaboreu, Butore Agadu, Ino Kuri, Ki Bakororo, Bakoro
+Kudu e Araru Kurireu), e um de poliandria (de **Jorurodo** com **Kudoro** e com **Ino Kuri**). O nome
+da progenitora do subclã dos **Paiwoe Boe E-iadadawuge** não é lembrado pelos anciãos.
+
+## Organização material da aldeia
+
+### Aspecto e orientação
+
+A aldeia é aproximadamente circular, com cerca de 100 m de diâmetro quando completa, mais ou menos
+conforme a população. A orientação tradicional é norte-sul, dada pelo eixo maior do [[bai-mana-gejewu|bai
+mana gejewu]], a choupana central. O eixo menor dela, prolongado, divide a aldeia em dois semicírculos,
+ao norte e ao sul, separados a oeste por uma larga passagem indispensável, o **aije rea** ou **aroe
+e-rea**, caminho do zunidor ou dos atores: nas festas e representações, por ali entram os homens que
+agitam os zunidores ou os atores de certas representações. O semicírculo norte é ocupado pelas
+choupanas das mulheres e crianças da metade dos **Ecerae** e pelos maridos das casadas; o sul, pelas da
+metade dos **Tugarege**. As duas metades são exógamas.
+
+No lado leste há uma área menor, também semicircular, cujo diâmetro é o comprimento da choupana
+central: é o **bororo**, onde se faz a maior parte das cerimônias ao ar livre. Por extensão, **bororo**
+pode significar toda a praça e mesmo uma aldeia inteira, como **Arigao Bororo**, Aldeia do Cão. As
+cerimônias fúnebres por um morto para o qual ainda não se abateu uma onça como **mori**, retribuição
+(ver [[mori]]), fazem-se numa área semelhante, na fachada oeste da choupana central, também chamada
+**bororo**. Nas cerimônias vedadas a mulheres e crianças, ambas podem ser fechadas por um **bai ia**,
+cerca de folhas de palmeira.
+
+### Clãs e subclãs
+
+O clã bororo é uma verdadeira família, mas não no sentido dos povos civilizados: a família é
+substituída pelo clã e pelo subclã. Daí e da matrilinearidade seguem consequências diversas das
+nossas concepções:
+
+- a mulher é a única responsável pela conservação e propagação do próprio subclã, unindo-se a um homem
+  da metade oposta;
+- os filhos pertencem sempre ao subclã da mãe, mesmo adultos e casados com membros de outro clã;
+- os verdadeiros parentes são os do mesmo subclã e clã e, em sentido amplo, os da mesma metade; os
+  filhos são parentes próximos da mãe e de modo nenhum do pai ou dos parentes dele;
+- a união entre mãe e filho é inconcebível, não por terem o mesmo sangue, mas por serem do mesmo
+  subclã; o mesmo vale para tios, tias e outros parentes maternos. A união entre pai e filha não é
+  condenada, por serem de clãs e metades diferentes, mas normalmente não ocorre, embora uma lenda
+  aluda a um caso assim;
+- marido e mulher não são parentes entre si: são elementos indispensáveis para a perpetuidade de um
+  subclã. O homem só se sente à vontade no próprio clã, o da mãe, e não no da esposa; os laços
+  conjugais são frágeis, e qualquer pretexto pode rompê-los (ver [[barigu]]). Na separação, o homem
+  volta à choupana da mãe, vai para a de outra companheira ou recolhe-se à choupana central;
+- filhos do mesmo pai e de mães de clãs diferentes não são parentes em sentido estrito, mas não podem
+  unir-se por serem da mesma metade; filhos da mesma mãe, ainda que de pais diferentes, são
+  verdadeiros irmãos, por serem do mesmo subclã.
+
+Os clãs são oito, quatro em cada metade. Cada clã divide-se em três subclãs e pode ocupar três
+choupanas, uma por subclã; na prática, pela falta de gente, ocupa uma só, mantendo as subdivisões. As
+choupanas alinham-se numa circunferência, mas fontes antigas da catequese indicam aldeias tão
+numerosas que formavam várias circunferências concêntricas, até cinco. O nome de cada subclã depende da
+posição em relação ao leste: o mais a leste é **cobugiwu**, 'o de cima'; o mais a oeste, **cebegiwu**, 'o
+de baixo'; o do meio, **boe e-iadadawu**, 'o que está entre os outros dois'. Superioridade e
+inferioridade não indicam maior ou menor influência, mas só a posição em relação ao leste, considerado
+mais alto: a aldeia bororo é cópia fiel das aldeias do reino dos mortos, onde o leste é sempre mais
+elevado que o oeste, pois lá os rios correm de leste para oeste.
+
+Não há diferença de direitos e deveres entre os clãs, salvo as atribuições dos principais chefes da
+aldeia. Alguns clãs são considerados mais pobres ou mais ricos por terem menos ou mais enfeites, festas,
+armas ou objetos privativos; na prática, todos têm muitas coisas, porque podem recebê-las de outro clã
+como **mori**, recompensa, e adquirir o direito de usá-las. Por esse critério, os clãs mais ricos são
+os dos **Bokodori Ecerae** e dos **Aroroe**. Houve casos de passagem definitiva de um clã para outro:
+**Akirio Kuri**, tendo-se desentendido com os **Bokodori Ecerae**, do seu clã, passou para os **Baado
+Jebage Cebegiwuge Cebegiwuge**, levando consigo o próprio nome, que passou a ser usado no subclã que o
+acolheu. O subclã dos **Paiwoe Cebegiwuge** extinguiu-se: os Bororo explicam-no pela vingança de um
+**bope**, espírito mau, que, transformado em cobra, picou mortalmente **Okogereudo**, a última mulher
+desse subclã.
+
+#### Os clãs e subclãs
+
+Metade dos **Ecerae**, a partir do leste:
+
+- clã dos **Baado Jebage Cobugiwuge**: subclãs **Baado Jebage Cobugiwuge Cobugiwuge**, **… Boe
+  E-iadadawuge** e **… Cebegiwuge**;
+- clã dos **Bokodori Ecerae**: **Bokodori Ecerae Cobugiwuge**, **… Boe E-iadadawuge** e **…
+  Cebegiwuge**;
+- clã dos **Kie**: **Kie Cobugiwuge**, **Kie Boe E-iadadawuge** e **Kie Cebegiwuge**;
+- clã dos **Baado Jebage Cebegiwuge**: **Baado Jebage Cebegiwuge Cobugiwuge**, **… Boe E-iadadawuge**
+  e **… Cebegiwuge**.
+
+Metade dos **Tugarege**, a partir do leste:
+
+- clã dos **Paiwoe**: **Paiwoe Cobugiwuge** e **Paiwoe Boe E-iadadawuge**;
+- clã dos **Apiborege**: **Apiborege Cobugiwuge**, **… Boe E-iadadawuge** e **… Cebegiwuge**;
+- clã dos **Aroroe**: **Aroroe Cobugiwuge** e **Aroroe Boe E-iadadawuge**;
+- clã dos **Iwagudu-doge**: **Iwagudu-doge Cobugiwuge**, **… Boe E-iadadawuge** e **… Cebegiwuge**;
+- a oeste: **Aroroe Cebegiwuge** e **Paiwoe Cebegiwuge** (extinto).
+
+Na metade dos Ecerae há dois clãs **Baado Jebage**, que parecem ter formado antes uma só família e se
+cindiram por razões desconhecidas; embora com o mesmo nome, são distintos como quaisquer outros. Na
+metade dos Tugarege, o clã dos **Iwagudu-doge** intercalou-se no dos **Aroroe**, que ficou em parte a
+leste (subclãs **Cobugiwuge** e **Boe E-iadadawuge**) e em parte a oeste (**Cebegiwuge**), sem deixar
+de ser um só clã. Algo análogo aconteceu com o subclã, hoje extinto, dos **Paiwoe Cebegiwuge**, que se
+instalou perto do **aije rea**, no extremo oeste da aldeia.
+
+Exceto os **Baado Jebage**, cujo nome indica a sua função, os 'edificadores da aldeia', os clãs tomam
+o nome do totem principal: na metade dos Ecerae, **Bokodori Ecerae**, os Tatus-Canastra, e **Kie**, as
+Antas; na dos Tugarege, **Paiwoe**, os Bugios, **Apiborege**, os Donos do Acuri, **Aroroe**, as Larvas,
+e **Iwagudu-doge**, as Gralhas.
+
+#### Principais totens de cada clã
+
+- **Baado Jebage Cobugiwuge**: **adugo**, jaguar; **buke imorireu**, barba-de-bode (gramínea);
+  **pogobo**, pequena cucurbitácea silvestre;
+- **Bokodori Ecerae**: **bokodori**, tatu-canastra; **cibae**, araracanga; **okoge**, dourado;
+- **Kie**: **jure**, sucuri; **ki**, anta; **porobo**, variedade de lobinho;
+- **Baado Jebage Cebegiwuge**: **ewo**, cascavel; **ice**, jiboia; **pobu**, pacu; **pogodo**, variedade
+  de jiboia;
+- **Paiwoe**: **juko**, macaco; **pai**, bugio;
+- **Apiborege**: **apido**, acuri; **kurugugwa**, gavião-caracaraí;
+- **Aroroe**: **aroro**, variedade de larva; **karori**, lavandeira; **metugu**, pomba silvestre;
+- **Iwagudu-doge**: **araru**, piraputanga; **iwagudu**, gralha; **karawoe**, certas aves dos
+  pantanais.
+
+#### Denominações secundárias
+
+Além do nome principal, os membros de cada clã e subclã têm outros, dados por um totem secundário, por
+um herói lendário ou por circunstâncias difíceis de precisar:
+
+- **Ecerae** ('possuidores dos cantos') — membros da metade cujos principais chefes têm o encargo de
+  proclamar os cantos (ver **boe e-imejera**, chefe);
+- **Baado Jebage Cobugiwuge** — Chefes Superiores;
+- **Baado Jebage Cobugiwuge Cobugiwuge** — Chefes Supremos, ou **Boe Ao Kejewuge**, 'os que estão no
+  alto da aldeia', ou **Boro Ecerae**, os Ecerae possuidores de certo labrete de caracol;
+- **Baado Jebage Cobugiwuge Boe E-iadadawuge** — Chefes Superiores do centro, ou **Enogujeba Ecerae**,
+  os que têm a primazia sobre o espírito Enogujeba; também **Mamuiawuge Eceba**, do nome do seu chefe
+  lendário;
+- **Baado Jebage Cobugiwuge Cebegiwuge** — Chefes Superiores do subclã inferior, ou **Akaruio Ecerae**
+  e **Muguio Ecerae**, do antepassado **Akaruio Bokodori**, chamado também **Muguio Bokodori**, ou **O
+  Ecerae**, os que têm a primazia sobre o socó;
+- **Bokodori Ecerae** — os Tatus-Canastra, ou **Aroe**, os Bororo por excelência, como se consideram,
+  ou **Cibae Ecerae**, as Araracangas, ou **Okoge Ecerae**, os Dourados;
+- **Bokodori Ecerae Cobugiwuge** — os Tatus-Canastra Superiores, ou **Bokodori Ecerae Etu-mana-mage**
+  ('os Tatus-Canastra grandes', com distintivos maiores que os dos **Cebegiwuge**);
+- **Bokodori Ecerae Boe E-iadadawuge** — os Tatus-Canastra do centro;
+- **Bokodori Ecerae Cebegiwuge** — os Tatus-Canastra Inferiores, ou **Bokodori Ecerae Etu-vie-mage**
+  ('os Tatus-Canastra pequenos');
+- **Kie** — as Antas; **Kie Cobugiwuge** — **Doro-doge Ecerae**, as Antas Pequenas, ou **Kie
+  Kujagureuge**, as Antas Vermelhas; **Kie Boe E-iadadawuge** — as Antas do centro; **Kie Cebegiwuge** —
+  as Antas Inferiores, ou **Kie Coreuge**, as Antas com enfeites pretos, ou **Kie Kurireuge**, as Antas
+  com enfeites grandes;
+- **Baado Jebage Cebegiwuge** — Chefes Inferiores, ou **Boe U-po Kejewuge**, os Índios da Base da
+  Aldeia; **… Cobugiwuge** — Chefes Inferiores do subclã superior, ou **Baado Jebage Cebegiwuge
+  Coreuge**, os de enfeites pretos; **… Boe E-iadadawuge** — Chefes Inferiores do centro; **…
+  Cebegiwuge** — Chefes Ínfimos, ou **Baado Jebage Cebegiwuge Kujagureuge**, os de distintivos
+  vermelhos;
+- **Tugarege** ('possuidores das flechas') — membros da metade que tem a primazia sobre a flecha (ver o
+  volume II);
+- **Paiwoe** — os Bugios; **Paiwoe Cobugiwuge** — **Koroge**, os Bugios Superiores, ou **Paiwoe
+  Kugurireuge**, com enfeites pequenos, ou **Paiwoe Kujagureuge**, com enfeites vermelhos; **Paiwoe Boe
+  E-iadadawuge** — os do centro; **Paiwoe Cebegiwuge** — os Bugios Inferiores, ou **Paiwoe Coreuge**,
+  com enfeites pretos, ou **Paiwoe Kurireuge**, com enfeites grandes;
+- **Apiborege** — os Possuidores do Acuri; **Apiborege Cobugiwuge** — os Superiores, ou **Apiborege
+  Kugurireuge**, ou **Apiborege Kujagureuge**; **Apiborege Boe E-iadadawuge** — os do centro;
+  **Apiborege Cebegiwuge** — os Inferiores, ou **Apiborege Coreuge**, ou **Apiborege Kurireuge**, ou
+  **Kado Mogarege**, os Habitantes do Taquaral: segundo uma lenda, viveram algum tempo nos taquarais do
+  rio Taquari, perto da atual Coxim;
+- **Aroroe** — as Larvas, ou **Aije Are**, clã possuidor dos zunidores, ou **Aije-doge**; **Aroroe
+  Cobugiwuge** — as Larvas Superiores, ou **Aroroe Coreuge**, ou **Aroroe Kurireuge**; **Aroroe Boe
+  E-iadadawuge** — as do centro; **Aroroe Cebegiwuge** — as Inferiores, ou **Aroroe Kujagureuge**, ou
+  **Aroroe Kugurireuge**;
+- **Iwagudu-doge** — as Gralhas Azuis; **Iwagudu-doge Cobugiwuge** — as Superiores, ou **Iwagudu-doge
+  Kugurireuge**, ou **Iwagudu-doge Kujagureuge**; **Iwagudu-doge Boe E-iadadawuge** — as do centro;
+  **Iwagudu-doge Cebegiwuge** — as Inferiores, ou **Iwagudu-doge Coreuge**, ou **Iwagudu-doge
+  Kurireuge**.
+
+Os clãs e subclãs podem ter ainda outros nomes, tirados dos heróis ou chefes lendários de cada um, ou
+de animais e plantas primaciais.
+
+Lévi-Strauss, no capítulo "Structure du village", supõe que a aldeia de Kejari estivesse dividida,
+além das metades, em duas partes, a montante e a jusante do rio Vermelho, com subclãs superiores de um
+lado e inferiores do outro. Mas superioridade e inferioridade não dizem respeito aos clãs (exceto aos
+Baado Jebage), e sim aos subclãs, em relação ao leste: a divisão proposta é errada (Lévi-Strauss 1936,
+XXVIII). Colbacchini e Colbacchini-Albisetti cometeram erros análogos; deve ser abandonada a
+classificação dos Bororo em "fracos" e "fortes" (Colbacchini [1925]: 7–10; Colbacchini-Albisetti 1942:
+33–35).
+
+#### Chefes da aldeia e dos clãs e subclãs
+
+Toda aldeia tem um ou mais chefes principais, autônomos e independentes de qualquer governo central (ver
+**boe e-imejera**, chefe). Cada clã e subclã tem também chefes próprios, respeitados em toda a tribo.
+Com o seu grupo, ocupam um lugar fixo na choupana do clã, marcado pela tradição e designado pelo nome
+de antigos chefes; assim, o chefe atual é conhecido também pelo nome do patrono do seu lugar. O número
+indica o grau de dignidade em todo o clã (**Jerigi Otojiwu**, chefe do seu subclã, é também o 1.º de
+todo o clã):
+
+- **Baado Jebage Cobugiwuge Cobugiwuge**: Jerigi Otojiwu (1.º);
+- **Baado Jebage Cobugiwuge Boe E-iadadawuge**: Mamuiawuge Eceba (3.º) e Boro Okwoda, ou Bokwarebo
+  (4.º);
+- **Baado Jebage Cobugiwuge Cebegiwuge**: Akaruio Bokodori;
+- **Bokodori Ecerae Cobugiwuge**: Kaigu (1.º); **Bokodori Ecerae Cebegiwuge**: Ino Kuri (2.º);
+- **Kie Cobugiwuge**: Toro Akadu, ou Kudoro (2.º); **Kie Cebegiwuge**: Ki Bakororo (1.º);
+- **Baado Jebage Cebegiwuge Cobugiwuge**: Burea Gurumaga (4.º); **… Boe E-iadadawuge**: Arua (3.º);
+  **… Cebegiwuge**: Bakoro Kudu (1.º) e Uwaboreu (2.º);
+- **Paiwoe Cobugiwuge**: Meriri Baru (2.º); **Paiwoe Cebegiwuge**: Baiporo (1.º);
+- **Apiborege Cobugiwuge**: Kurugugwa (2.º); **Apiborege Cebegiwuge**: Akaruio Boroge (1.º);
+- **Aroroe Cobugiwuge**: Baitogogo, ou Kaboreu (1.º) (ver [[baitogogo]]); **Aroroe Boe E-iadadawuge**:
+  Korao Kuri (2.º); **Aroroe Cebegiwuge**: Motojeba (3.º);
+- **Iwagudu-doge Cobugiwuge**: Butore Agadu (3.º); **… Boe E-iadadawuge**: Jureware (2.º); **…
+  Cebegiwuge**: Tadugo (1.º).
+
+Dos subclãs **Bokodori Ecerae Boe E-iadadawuge**, **Kie Boe E-iadadawuge**, **Paiwoe Boe
+E-iadadawuge** e **Apiborege Boe E-iadadawuge** não se conhecem os nomes. Cada chefe pode ter ainda
+outros nomes: Jerigi Otojiwu chama-se também Kuwororo ou Motoda Epa (ver o volume II).
+
+### A choupana central
+
+**Bai mana gejewu** ('a choupana que está sobre o pátio') — choupana central, normalmente reservada aos
+homens púberes (ver [[bai-mana-gejewu]]).
+
+#### Localização e construção
+
+Fica no centro da aldeia, com o eixo maior na linha norte-sul. A planta é retangular, proporcional à
+população: uma boa choupana central pode ter 24 m de comprimento, 8 m de largura e 6 m de altura até a
+cumeeira. Escolhido e limpo o lugar, os chefes determinam a posição e a orientação. Os homens fincam em
+linha reta, no eixo maior, os esteios bifurcados necessários para sustentar a cumeeira, de onde partem
+caibros até o chão; sobre eles, taquaras ou varetas flexíveis servem de ripas, e tudo é amarrado com
+embiras ou cipós. Folhas de babaçu, dobradas a 2 ou 3 m da ponta mais grossa, depois de esmagado o
+pecíolo, são postas a cavalo da cumeeira, em várias camadas, e descem até o chão: a casa não tem paredes
+propriamente ditas, substituídas pelas duas águas do telhado. Tem duas entradas fixas, ao norte e ao sul;
+para as representações no pátio fechado por cerca de folhas, abre-se uma passagem a leste ou a oeste. O
+interior divide-se virtualmente pelo eixo menor: a parte sul é dos homens da metade dos Ecerae, a norte
+dos Tugarege; a zona central, sobretudo nas cerimônias, é reservada aos chefes da aldeia, dos clãs e dos
+subclãs. Esse modelo foi substituído há tempo por outro, com quatro paredes verticais, à semelhança dos
+ranchos dos civilizados.
+
+Nomenclatura das partes:
+
+- **bai aeia gajejewu** — cumeeira;
+- **bai ao** ('cabeça da choupana') — o telhado-parede visto de fora;
+- **bai ia** ('cerca de folhas de palmeira') — espécie de tabernáculo cônico de folhas de palmeira,
+  erguido dentro e no centro da choupana central durante uma breve passagem do auge de um funeral (ver
+  [[itaga]]); hoje tem a forma de um prisma de base retangular;
+- **bai ipo apareu** — esteio bifurcado;
+- **bai ipo bigodu** — face interna do telhado-parede;
+- **baiporo bororo jaogaiwu** ('vão da porta que dá no pátio') — abertura no centro da face leste, ou na
+  face oeste perto da porta dos Tugarege, conforme a posição da cerca de folhas;
+- **baiporo epa** ou **baiporo kejewu** — porta: grande esteira de trançado largo de folhas de babaçu,
+  usada conforme a necessidade;
+- **Ecerae e-waiporo** ('porta dos Ecerae') — porta sul;
+- **ikuredu** — variedade de cipó com que se amarram as partes da choupana;
+- **iwara** — abertura na ponta sul da cerca de folhas levantada a oeste da aldeia, nas representações
+  por um morto para o qual ainda não se matou uma onça;
+- **Tugarege e-waiporo** ('porta dos Tugarege') — porta norte.
+
+#### Frequentadores e ocupações
+
+A choupana central é a residência diurna dos homens casados e solteiros e a noturna destes últimos. A
+entrada é vedada às mulheres, salvo em certas cerimônias, e nenhuma mulher que preze o seu bom nome vai
+lá em dias comuns. Algumas, porém, com relutância aparente, deixam-se levar para dentro pelos moços, com
+quem passam algum tempo "more maritali"; quando se entregam pela primeira vez, são ornadas como
+recém-casadas, mas não recebem nenhuma "flecha de amor", como diz Steinen (1897: 389). Os filhos dessas
+uniões são considerados do homem que mais relações teve com a mãe, e também nelas se respeitam as leis
+exógamas e clânicas; elas não impedem a mulher de depois casar-se normalmente, contra o que afirma
+Steinen (1897: 389). A mulher que deseja essas uniões aproxima-se da choupana central e é agarrada pelos
+moços; a resistência é só aparente, porque para os afazeres diários cada clã tem trilhas próprias,
+**ire-doge**, que levam ao córrego ou ao rio, e ninguém percorre a trilha de outro clã ou passa diante
+da choupana de outro clã sem ser criticado.
+
+Quando não vão à caça ou à pesca, os homens passam a maior parte do dia na choupana central, fazendo
+arcos, flechas, ornamentos e redes de pescar, conversando e dormindo na esteira que cada um leva sempre
+consigo. Os casados vão à choupana da mulher quase só à noite; os solteiros dormem na choupana central.
+Ela serve também para ágapes, festas e danças: é o verdadeiro centro social da vida bororo.
+
+### A choupana
+
+**Bai** — a choupana bororo só difere da central pelo tamanho. Por dentro não tem divisão alguma. Os
+objetos de uso comum ficam no chão ou pendurados nos caibros e ripas, como os enfeites, os arcos, as
+flechas e as redes de pescar. No chão reinam a desordem e a falta de asseio: entre panelas e reservas de
+alimentos andam cães, papagaios e crianças. O único móvel é o **kamo**, jirau de varas, a cerca de 1,5 m
+sobre o fogo sempre aceso, onde se guardam a carne e os restos de comida ou se moqueiam carnes e peixes
+e se assam sementes de coco. O fogo arde continuamente, ao menos em brasas, e há tantas lareiras quantas
+são as mulheres do marido. Em geral cada clã, com os seus subclãs, ocupa uma choupana, mas, se for
+numeroso, pode ocupar mais de uma, até uma por subclã, sempre no mesmo arco; choupanas repetidas de clãs
+ou subclãs homônimos ficam num arco de raio maior, atrás das primeiras. Marido e mulher dormem no chão,
+em esteiras ou peles; as crianças dormem com a mãe…
+
+<!-- Continua na p. 450. -->
+
+*Fonte:* Albisetti & Venturelli (1962), pp. 428–449.
