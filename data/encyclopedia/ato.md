@@ -2,7 +2,7 @@
 id: ato
 title: Ato
 variants: []
-abstract: Pindoba, palmeirinha do cerrado cujas folhas cobrem telhados e paredes das choupanas
+abstract: Pindoba, palmeirinha do cerrado cujas folhas cobrem telhados e paredes das casas
   e cujos cocos são comestíveis.
 categories:
 - natureza/flora/palmeira
@@ -18,7 +18,7 @@ see_also:
 ---
 
 **Ato** — pindoba (*Attalea humilis*). É uma palmeirinha do cerrado cujas folhas fornecem ótima
-cobertura para o telhado ou as paredes da choupana. Os cocos, chamados **ato o**, são
+cobertura para o telhado ou as paredes da casa. Os cocos, chamados **ato o**, são
 comestíveis.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 180.

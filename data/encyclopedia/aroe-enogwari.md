@@ -2,7 +2,7 @@
 id: aroe-enogwari
 title: Aroe enogwari
 variants: []
-abstract: Canto do clã Bokodori Ecerae no funeral, originado, segundo uma lenda, de uma risada.
+abstract: Canto do clã Bokodori Ecerae no funeral, originado, segundo uma narrativa tradicional, de uma risada.
 categories:
 - ritual/canto
 - ritual/funeral
@@ -20,7 +20,7 @@ see_also:
 **Aroe enogwari** ('risada das almas') — canto privativo do clã dos
 [[bokodori-ecerae|Bokodori Ecerae]], executado durante um [[itaga]], funeral.
 
-Uma lenda bororo diz que certo dia os membros do clã dos Bokodori Ecerae estavam na choupana
+Uma narrativa tradicional bororo diz que certo dia os membros do clã dos Bokodori Ecerae estavam na casa
 central partindo cocos. De vez em quando, fragmentos dos caroços atingiam os presentes, causando
 hilaridade. Esta alegria originou o canto.
 

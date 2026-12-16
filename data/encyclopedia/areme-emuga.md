@@ -2,7 +2,7 @@
 id: areme-emuga
 title: Areme emuga
 variants: []
-abstract: Espaço reservado às mulheres na choupana central durante o funeral.
+abstract: Espaço reservado às mulheres na casa central durante o funeral.
 categories:
 - ritual/funeral
 - sociedade/espaço-social
@@ -15,7 +15,7 @@ see_also:
 - areme-eimejerage
 ---
 
-**Areme emuga** — espaço reservado às mulheres no **bai mana gejewu**, choupana central, durante
+**Areme emuga** — espaço reservado às mulheres no **bai mana gejewu**, casa central, durante
 um [[itaga]], funeral.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 91.

@@ -2,7 +2,7 @@
 id: akaduie
 title: Akaduie
 variants: []
-abstract: Pequeno roedor e personagem lendária que espiou Arua enquanto este preparava enfeites
+abstract: Pequeno roedor e personagem das narrativas tradicionais que espiou Arua enquanto este preparava enfeites
   de penas.
 categories:
 - cosmologia/mitologia
@@ -17,9 +17,9 @@ see_also:
 ---
 
 **Akaduie** ('ser com o corpo desenhado em riscos') — variedade de pequeno roedor e personagem
-lendária.
+das narrativas tradicionais.
 
-Segundo a tradição bororo, Akaduie foi à choupana de um certo **Arua** para observá-lo com
+Segundo a tradição bororo, Akaduie foi à casa de um certo **Arua** para observá-lo com
 curiosidade, enquanto este preparava enfeites de penas. Arua, tendo descoberto o indiscreto,
 ofendeu-se e mandou-o embora. Akaduie foi assim chamado porque apresentava o corpo desenhado
 em riscos.

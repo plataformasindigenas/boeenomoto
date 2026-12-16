@@ -24,7 +24,7 @@ pele com **kido guru**, resina. Conforme a ave da qual é retirada, é primacial
 diferentes: por exemplo, a do **aroe eceba**, gavião-real, é do clã dos **Apiborege**; a do
 **turubari**, pato-selvagem, é do clã dos **Paiwoe**; a do **kuje**, mutum, é do clã dos
 **Iwagududoge**; a do **bace**, garça, é do clã dos **Apiborege**; a do **bai**, urubu-rei, é do
-clã dos **Kie**. Todos os membros da tribo podem, porém, em seus enfeites, usar qualquer penugem
+clã dos **Kie**. Todos os membros do povo podem, porém, em seus enfeites, usar qualquer penugem
 sem lesão dos direitos alheios.
 
 Reza uma tradição que antigamente os Bororo não empregavam esta matéria-prima em seus adornos,

@@ -24,7 +24,7 @@ o primeiro chefe, em ordem de dignidade, do subclã dos **Baado Jebage Cobugiwug
 da [[boe-ewa]], aldeia bororo.
 
 Narra a tradição que esta personagem era chamada apenas **Akaruio**. Certo dia, porém, saiu do
-**bai mana gejewu**, choupana central, ostentando adornos de unhas de **bokodori**,
+**bai mana gejewu**, casa central, ostentando adornos de unhas de **bokodori**,
 tatu-canastra, não apenas, como é de costume, à guisa de colar, mas também na fronte, nos pulsos
 e nos braços. Tendo os Bororo gostado daquela ornamentação, resolveram apelidá-lo de Bokodori,
 e assim o seu nome passou à história como Akaruio Bokodori.

@@ -2,7 +2,7 @@
 id: adorodoge
 title: Adorodoge
 variants: []
-abstract: Feras lendárias hoje desconhecidas dos Bororo; nome coletivo dos rapazes do
+abstract: Feras das narrativas tradicionais hoje desconhecidas dos Bororo; nome coletivo dos rapazes do
   subclã Paiwoe Cobugiwuge na cerimônia de imposição do estojo peniano.
 categories:
 - cosmologia/mitologia
@@ -17,7 +17,7 @@ see_also:
 - cobogiwu
 ---
 
-**Adorodoge** — etimologia incerta. Feras lendárias, atualmente desconhecidas dos Bororo.
+**Adorodoge** — etimologia incerta. Feras das narrativas tradicionais, atualmente desconhecidas dos Bororo.
 
 Assim são designados coletivamente os rapazes do subclã dos **Paiwoe Cobugiwuge** durante a
 cerimônia da imposição do [[ba-2-penile-sheath-daily|ba]], estojo peniano. Conservam esta

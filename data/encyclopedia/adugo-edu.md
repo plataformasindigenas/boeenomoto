@@ -2,7 +2,7 @@
 id: adugo-edu
 title: Adugo Edu
 variants: []
-abstract: Personagem lendária, pai dos gêmeos Eigawa Are Enawureu (ou Akaruio Bokodori) e Eigawa
+abstract: Personagem das narrativas tradicionais, pai dos gêmeos Eigawa Are Enawureu (ou Akaruio Bokodori) e Eigawa
   Are.
 categories:
 - cosmologia/mitologia
@@ -14,7 +14,7 @@ references:
 see_also: []
 ---
 
-**Adugo Edu** — personagem lendária, pai dos gêmeos **Eigawa Are Enawureu** ou **Akaruio
+**Adugo Edu** — personagem das narrativas tradicionais, pai dos gêmeos **Eigawa Are Enawureu** ou **Akaruio
 Bokodori** e **Eigawa Are**.
 
 Nome próprio: ver o volume II da *Enciclopédia Bororo*.

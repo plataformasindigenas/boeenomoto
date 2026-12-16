@@ -2,7 +2,7 @@
 id: aorareu
 title: Aorareu
 variants: []
-abstract: Ladrão, mentiroso; nome de indivíduos lendários que desonraram seus clãs, pelo qual
+abstract: Ladrão, mentiroso; nome de indivíduos das narrativas tradicionais que desonraram seus clãs, pelo qual
   podem ser chamados os membros desses clãs.
 categories:
 - organização-social/clãs
@@ -19,7 +19,7 @@ see_also:
 **Aorareu** ('indivíduo com cabeça dura como osso') — ladrão, mentiroso, aquele que tem gênio
 ruim.
 
-Designa certos indivíduos lendários de má vida, membros do clã dos
+Designa certos indivíduos de má vida das narrativas tradicionais, membros do clã dos
 [[baado-jebage-cebegiwuge|Baado Jebage Cebegiwuge]], do subclã dos **Aroroe Cebegiwuge** e do
 subclã dos **Iwagududoge Cobugiwuge**, que, com o seu proceder, desonraram os clãs aos quais
 pertenciam. Assim, hoje, cada membro desses clãs pode ser chamado de aorareu.

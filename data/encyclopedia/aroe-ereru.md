@@ -21,7 +21,7 @@ see_also:
 **Aroe Ereru** ('dança das almas') — a Dança das Almas. Ver [[aroe-etawujedu]].
 
 É uma dança que pode ser feita durante os funerais ou fora deles. Neste último caso, o **bororo**,
-pátio em frente à choupana central, é cuidadosamente vedado com folhas de palmeira, pois a dança é
+pátio em frente à casa central, é cuidadosamente vedado com folhas de palmeira, pois a dança é
 interditada a mulheres e crianças.
 
 Feita à tardinha, é normalmente precedida pelo [[aroe-enogwagedodu|Aroe Enogwagedodu]], Ágape das

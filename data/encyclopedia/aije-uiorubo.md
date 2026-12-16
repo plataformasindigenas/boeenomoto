@@ -21,7 +21,7 @@ see_also:
 **Aije uiorubo** ('vegetal mágico do animal fabuloso') — designação de um [[erubo]], vegetal
 mágico. É a boca-de-sapo, com cujas raízes carbonizadas, pulverizadas e temperadas com **kido
 guru**, resina, os Bororo desenham riscos sobre o corpo das crianças, para que cresçam
-rapidamente e robustas, como o aije da lenda.
+rapidamente e robustas, como o aije da narrativa tradicional.
 
 É também usado pelo homem que agita o zunidor e pelas mulheres e crianças para evitarem as más
 influências do aije durante certas representações. O mesmo vegetal serve ainda para enfeitiçar e

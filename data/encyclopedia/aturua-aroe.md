@@ -2,7 +2,7 @@
 id: aturua-aroe
 title: Aturua Aroe
 variants: []
-abstract: Representação da personagem lendária Aturua, com um único ator coberto por uma enorme
+abstract: Representação da personagem das narrativas tradicionais Aturua, com um único ator coberto por uma enorme
   armação cônica de taquaras encimada por uma meia-lua de metal.
 categories:
 - ritual/representações
@@ -16,7 +16,7 @@ see_also:
 - aroe-etawujedu
 ---
 
-**Aturua Aroe** — a personagem lendária **Aturua**. Ver [[aroe-etawujedu]].
+**Aturua Aroe** — a personagem das narrativas tradicionais **Aturua**. Ver [[aroe-etawujedu]].
 
 O ator é um só, revestido completamente de uma enorme armação cônica de taquaras, encimada por uma
 grande meia-lua de metal (antigamente talvez de prata), com as pontas voltadas para baixo. A

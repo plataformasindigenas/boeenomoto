@@ -17,7 +17,7 @@ see_also:
 - bakororodoge-aroe
 ---
 
-**Arori bakorororeu** ('cobra-coral com as cores do herói lendário Bakororo', isto é, com pinturas
+**Arori bakorororeu** ('cobra-coral com as cores do herói das narrativas tradicionais Bakororo', isto é, com pinturas
 pretas e vermelhas) — variedade de cobra-coral (*Erythrolampus* sp.). O nome vem das listras pretas
 e vermelhas do herói **Bakororo** (ver [[bakororodoge-aroe|Bakororodoge Aroe]]). É um dos animais
 cuja simples vista os Bororo temem como prenúncio de desgraça e de morte (ver [[arodu]]).

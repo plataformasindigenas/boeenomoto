@@ -17,7 +17,7 @@ see_also:
 
 **Aije Are** ('dono do zunidor') — designação de cada membro do clã dos **Aroroe**, dos quais é
 privativo o [[aije]], zunidor de madeira. Os membros do clã são chamados coletivamente
-**Aijedoge** ou **Aije Arege**. Segundo a lenda de origem, esse nome vem desde que **Baitogogo**,
+**Aijedoge** ou **Aije Arege**. Segundo a narrativa tradicional de origem, esse nome vem desde que **Baitogogo**,
 do clã dos Aroroe, tomou para si a propriedade do animal fabuloso.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 25.
