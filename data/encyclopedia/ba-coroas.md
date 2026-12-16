@@ -3,7 +3,7 @@ id: ba-coroas
 title: Ba (tipos de coroa)
 variants: []
 abstract: 'Tipos de coroa dos Bororo chamados ba: ba akirireu, ba aroia atugo, ba buregodureuge
-  edugo e ba kare erareu.'
+  edugo, ba kare erareu e ba puduga.'
 categories:
 - cultura-material/ornamentação
 date: '2026-12-05'
@@ -20,6 +20,7 @@ broto de babaçu (ver [[ba-4-crown]]):
 - **ba akirireu**;
 - **ba aroia atugo**;
 - **ba buregodureuge edugo**;
-- **ba kare erareu**.
+- **ba kare erareu**;
+- **ba puduga**.
 
-*Fonte:* Albisetti & Venturelli (1962), pp. 193, 206.
+*Fonte:* Albisetti & Venturelli (1962), pp. 193, 206, 216.
