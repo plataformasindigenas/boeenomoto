@@ -21,7 +21,7 @@ see_also:
 com círculos concêntricos de guerreiros.
 
 - **bakuredo** — assediar, sitiar, cercar. Ex.: **boe e-re barae e-iari bakuredo**, 'os Bororo
-  assediaram a casa dos civilizados'; **barae e-mode boe e-wa bakuredo**, 'os civilizados sitiarão
+  assediaram a casa dos não indígenas'; **barae e-mode boe e-wa bakuredo**, 'os não indígenas sitiarão
   a aldeia dos Bororo'.
 - **bakuredoda** — lugar do assédio, localidade do sítio. Ex.: **itugo ogwa-re bakuredoda keje**,
   'perdi uma flecha durante o assédio'.

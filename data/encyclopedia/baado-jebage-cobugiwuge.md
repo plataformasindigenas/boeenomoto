@@ -18,7 +18,7 @@ see_also:
 ---
 
 **Baado Jebage Cobugiwuge** — membros, homens e mulheres, de um clã da metade dos
-[[ecerae|Ecerae]]. É um dos dois clãs que, por tradição, fornecem os chefes à tribo (ver
+[[ecerae|Ecerae]]. É um dos dois clãs que, por tradição, fornecem os chefes ao povo (ver
 [[baado-jebage]]). Um homem do clã chama-se **Baado Jeba Cobugiwu**, e uma mulher, **Baado Jebado
 Cobugiwudo**. Para pormenores, ver [[boe-ewa]].
 

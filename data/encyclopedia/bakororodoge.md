@@ -2,7 +2,7 @@
 id: bakororodoge
 title: Bakororodoge
 variants: []
-abstract: Os antepassados Bakororo e Itubore, e os gêmeos lendários depois chamados Eigawa Are
+abstract: Os antepassados Bakororo e Itubore, e os gêmeos das narrativas tradicionais depois chamados Eigawa Are
   e Eigawa Enawureu.
 categories:
 - cosmologia/antepassados
@@ -21,7 +21,7 @@ see_also:
 **Bakororodoge** — designação:
 
 1. dos antepassados [[bakororo|Bakororo]] e **Itubore Pijiwu**;
-2. de dois gêmeos lendários (ver o volume II da *Enciclopédia Bororo*), que, quando crescidos,
+2. de dois gêmeos das narrativas tradicionais (ver o volume II da *Enciclopédia Bororo*), que, quando crescidos,
    receberam os nomes de **Eigawa Are** e **Eigawa Enawureu** (ver [[adugo-edu]]).
 
 Ambos são personificados em representações: ver [[bakororodoge-aroe|Bakororodoge Aroe]] e

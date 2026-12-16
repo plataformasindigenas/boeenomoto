@@ -3,7 +3,7 @@ id: barege
 title: Barege
 variants:
 - marege
-abstract: Mamíferos, feras; também os índios de tribos não bororo (nesta acepção, mais marege).
+abstract: Mamíferos, feras; também os indígenas de povos não bororo (nesta acepção, mais marege).
 categories:
 - natureza/fauna/mamífero
 - natureza/fauna/classificação
@@ -21,7 +21,7 @@ see_also:
 ---
 
 **Barege** — plural de **barogo**; variante **marege** ('animais que têm testículos visíveis').
-Mamíferos, feras; designação genérica dos índios de tribos não bororo. Nesta última acepção usa-se
+Mamíferos, feras; designação genérica dos indígenas de povos não bororo. Nesta última acepção usa-se
 mais a variante **marege**. Ver também [[baraga]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 229.

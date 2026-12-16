@@ -2,7 +2,7 @@
 id: bai-jeke-o-iadowu
 title: Bai Jeke o Iadowu
 variants: []
-abstract: Abertura sul da choupana central, reservada aos membros da metade Ecerae.
+abstract: Abertura sul da casa central, reservada aos membros da metade Ecerae.
 categories:
 - sociedade/espaço-social
 - organização-social/metades
@@ -17,7 +17,7 @@ see_also:
 - boe-ewa
 ---
 
-**Bai Jeke o Iadowu** — abertura meridional do [[bai-mana-gejewu]], choupana central, reservada aos
+**Bai Jeke o Iadowu** — abertura meridional do [[bai-mana-gejewu]], casa central, reservada aos
 membros da metade dos [[ecerae|Ecerae]]. É chamada também **Ecerae Ewaiporo**. As outras aberturas
 são a [[baiporo-togiwu|setentrional]], dos [[tugarege|Tugarege]], e a
 [[baiporo-bororo-jaogaiwu|ocidental]]. Ver [[boe-ewa]].

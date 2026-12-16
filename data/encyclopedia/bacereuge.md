@@ -2,7 +2,7 @@
 id: bacereuge
 title: Bacereuge
 variants: []
-abstract: Animais lendários semelhantes a garças; apelido, para toda a vida, dos iniciados do
+abstract: Animais das narrativas tradicionais semelhantes a garças; apelido, para toda a vida, dos iniciados do
   subclã Apiborege Cebegiwuge.
 categories:
 - cosmologia/mitologia
@@ -19,7 +19,7 @@ see_also:
 - badoda
 ---
 
-**Bacereuge** ('animais semelhantes a garças') — designação de certos animais lendários. Com este
+**Bacereuge** ('animais semelhantes a garças') — designação de certos animais das narrativas tradicionais. Com este
 apelido chamam-se também os iniciados do subclã dos [[apiborege|Apiborege]] **Cebegiwuge**, por
 ocasião da imposição do [[ba-2|ba]], estojo peniano. Conservam esse apelido durante toda a vida
 (compare [[adorodoge]]).

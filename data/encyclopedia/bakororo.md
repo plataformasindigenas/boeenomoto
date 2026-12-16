@@ -2,7 +2,7 @@
 id: bakororo
 title: Bakororo
 variants: []
-abstract: Um dos principais heróis lendários bororo; também a parte ocidental do reino das almas,
+abstract: Um dos principais heróis das narrativas tradicionais bororo; também a parte ocidental do reino das almas,
   por ele presidida, e o oeste.
 categories:
 - cosmologia/mitologia
@@ -21,7 +21,7 @@ see_also:
 
 **Bakororo** — designação:
 
-1. de um dos principais heróis lendários da tribo;
+1. de um dos principais heróis das narrativas tradicionais do povo;
 2. de um chefe do subclã dos [[aroroe|Aroroe]] **Cobugiwuge**, chamado também **Kaboreu**;
 3. da parte do reino das almas situada a ocidente e presidida pela alma de Bakororo (compare
    [[atamio]], a oriente);

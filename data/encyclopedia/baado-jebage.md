@@ -24,7 +24,7 @@ see_also:
 [[baado-jebage-cobugiwuge|Baado Jebage Cobugiwuge]], da metade dos [[ecerae|Ecerae]]. Um homem
 desses clãs chama-se **Baado Jeba**, e uma mulher, **Baado Jebado**.
 
-Estes dois clãs, por direito de tradição, fornecem os chefes à tribo, os quais, entre outras
+Estes dois clãs, por direito de tradição, fornecem os chefes ao povo, os quais, entre outras
 atribuições, têm também a de estabelecer o lugar onde se deve construir uma [[boe-ewa]], aldeia
 bororo. É também um chefe do clã dos Baado Jebage Cebegiwuge quem proclama cada representação (ver
 [[aroe-etawujedu]]).

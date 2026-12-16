@@ -2,8 +2,8 @@
 id: baitogogo
 title: Baitogogo
 variants: []
-abstract: Lendário chefe do subclã Aroroe Cobugiwuge, primeiro em dignidade do clã, que, segundo
-  a lenda, tomou para os Aroroe o aije.
+abstract: Chefe, nas narrativas tradicionais, do subclã Aroroe Cobugiwuge, primeiro em dignidade do clã, que, segundo
+  a narrativa tradicional, tomou para os Aroroe o aije.
 categories:
 - cosmologia/antepassados
 - organização-social/clãs
@@ -20,10 +20,10 @@ see_also:
 - arigao-bororo
 ---
 
-**Baitogogo** — lendário chefe dos membros do subclã dos [[aroroe|Aroroe]] **Cobugiwuge**, chamado
-também **Kaboreu**, o primeiro em ordem de dignidade de todo o clã. Segundo a lenda de origem do
+**Baitogogo** — chefe, nas narrativas tradicionais, dos membros do subclã dos [[aroroe|Aroroe]] **Cobugiwuge**, chamado
+também **Kaboreu**, o primeiro em ordem de dignidade de todo o clã. Segundo a narrativa tradicional de origem do
 [[aije]], foi ele quem tomou para o clã dos Aroroe a propriedade do animal fabuloso e aprendeu a
-fazer os zunidores. Aparece também na lenda de fundação de [[arigao-bororo|Arigao Bororo]].
+fazer os zunidores. Aparece também na narrativa tradicional de fundação de [[arigao-bororo|Arigao Bororo]].
 
 Nome próprio: ver também o volume II da *Enciclopédia Bororo*.
 

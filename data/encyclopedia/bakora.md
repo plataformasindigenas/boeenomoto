@@ -2,7 +2,7 @@
 id: bakora
 title: Bakora
 variants: []
-abstract: 'Poliginia: rara na tribo, mais frequente entre os chefes; segue as regras do casamento
+abstract: 'Poliginia: rara no povo, mais frequente entre os chefes; segue as regras do casamento
   e é vedada aos xamãs.'
 categories:
 - sociedade/parentesco
@@ -19,7 +19,7 @@ see_also:
 
 **Bakora** — poliginia. O homem polígino chama-se **bakorareu**.
 
-A poliginia não é generalizada na tribo, mas era frequente entre os chefes de clãs, sobretudo em
+A poliginia não é generalizada no povo, mas era frequente entre os chefes de clãs, sobretudo em
 tempos passados. Também nos casos de poliginia as esposas devem ser escolhidas de acordo com as leis
 matrimoniais dos Bororo (ver [[boe-ewa]]). Os xamãs das almas e dos espíritos, pelo fato de o serem,
 não têm direito de praticá-la.
@@ -30,7 +30,7 @@ companheiras e dos parentes delas. Daí se conclui que qualquer homem capaz de c
 para muitos pode ter tantas mulheres quantas quiser. Albisetti e Venturelli registram que o chefe
 Cadete, cujo verdadeiro nome era **Ekoe Cereu**, do clã dos [[baado-jebage-cobugiwuge|Baado
 Jebage Cobugiwuge]] (falecido em 1953), que vivia nos arredores de Rondonópolis, chegou a ter cinco
-esposas ao mesmo tempo. No caso de poliginia, o marido frequenta indiferentemente a choupana de uma
+esposas ao mesmo tempo. No caso de poliginia, o marido frequenta indiferentemente a casa de uma
 ou de outra mulher.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 206.

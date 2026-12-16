@@ -2,7 +2,7 @@
 id: bararu
 title: Bararu
 variants: []
-abstract: Gordura; variedade de cará comestível cujo uso os Bororo aprenderam dos civilizados.
+abstract: Gordura; variedade de cará comestível cujo uso os Bororo aprenderam dos não indígenas.
 categories:
 - cultura-material/alimentação
 - natureza/flora
@@ -15,7 +15,7 @@ see_also:
 - baraedu
 ---
 
-**Bararu** — gordura; variedade de cará comestível cujo uso os Bororo aprenderam dos civilizados
+**Bararu** — gordura; variedade de cará comestível cujo uso os Bororo aprenderam dos não indígenas
 ([[baraedu]]). Ex.: **u, i-wararu ka-re i-kogodu ka-re jamedu**, 'não sou gordo, mas também não
 sou doente'.
 

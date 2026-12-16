@@ -2,7 +2,7 @@
 id: baiporo-togiwu
 title: Baiporo Togiwu
 variants: []
-abstract: Abertura norte da choupana central, a da metade Tugarege.
+abstract: Abertura norte da casa central, a da metade Tugarege.
 categories:
 - sociedade/espaço-social
 - organização-social/metades
@@ -16,7 +16,7 @@ see_also:
 - boe-ewa
 ---
 
-**Baiporo Togiwu** — abertura setentrional do [[bai-mana-gejewu]], choupana central. É chamada
+**Baiporo Togiwu** — abertura setentrional do [[bai-mana-gejewu]], casa central. É chamada
 também **Tugarege Ewaiporo**, abertura dos [[tugarege|Tugarege]]. Ver [[boe-ewa]] e
 [[bai-jeke-o-iadowu]].
 

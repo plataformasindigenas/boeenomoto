@@ -2,7 +2,7 @@
 id: baiporo-bororo-jaogaiwu
 title: Baiporo Bororo Jaogaiwu
 variants: []
-abstract: Abertura ocidental da choupana central.
+abstract: Abertura ocidental da casa central.
 categories:
 - sociedade/espaço-social
 date: '2026-12-05'
@@ -14,7 +14,7 @@ see_also:
 - bai-jeke-o-iadowu
 ---
 
-**Baiporo Bororo Jaogaiwu** — abertura do lado ocidental do [[bai-mana-gejewu]], choupana central.
+**Baiporo Bororo Jaogaiwu** — abertura do lado ocidental do [[bai-mana-gejewu]], casa central.
 Ver [[boe-ewa]] e [[bai-jeke-o-iadowu]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 204.

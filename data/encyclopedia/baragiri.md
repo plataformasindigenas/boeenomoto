@@ -2,7 +2,7 @@
 id: baragiri
 title: Baragiri
 variants: []
-abstract: Vassoura, arbusto do cerrado cujos raminhos, em feixe, servem para varrer a choupana.
+abstract: Vassoura, arbusto do cerrado cujos raminhos, em feixe, servem para varrer a casa.
 categories:
 - natureza/flora
 - cultura-material/vida-doméstica
@@ -14,6 +14,6 @@ see_also: []
 ---
 
 **Baragiri** ('arbusto com muitas flores semelhantes a penugem branca') — vassoura, arbusto do
-cerrado. Os seus raminhos, reunidos em feixe, servem para varrer a choupana.
+cerrado. Os seus raminhos, reunidos em feixe, servem para varrer a casa.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 227.
