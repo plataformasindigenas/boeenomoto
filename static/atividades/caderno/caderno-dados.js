@@ -7,182 +7,208 @@ window.CADERNO_DESENHOS = [
   "pt": "porco",
   "grupo": "animais",
   "cor": "7-8-anos/imagens/jugorewu.jpg",
-  "contorno": "caderno/contornos/jugorewu.png"
+  "contorno": "caderno/contornos/jugorewu.png",
+  "audio": "caderno/audio/jugorewu.webm"
  },
  {
   "palavra": "raru",
   "pt": "folha",
   "grupo": "natureza",
   "cor": "7-8-anos/imagens/raru.jpg",
-  "contorno": "caderno/contornos/raru.png"
+  "contorno": "caderno/contornos/raru.png",
+  "audio": ""
  },
  {
   "palavra": "ke",
   "pt": "morcego",
   "grupo": "animais",
   "cor": "7-8-anos/imagens/ke.jpg",
-  "contorno": "caderno/contornos/ke.png"
+  "contorno": "caderno/contornos/ke.png",
+  "audio": ""
  },
  {
   "palavra": "bako",
   "pt": "banana",
   "grupo": "plantas",
   "cor": "7-8-anos/imagens/bako.jpg",
-  "contorno": "caderno/contornos/bako.png"
+  "contorno": "caderno/contornos/bako.png",
+  "audio": ""
  },
  {
   "palavra": "kiwarewu",
   "pt": "rato",
   "grupo": "animais",
   "cor": "7-8-anos/imagens/kiwarewu.jpg",
-  "contorno": "caderno/contornos/kiwarewu.png"
+  "contorno": "caderno/contornos/kiwarewu.png",
+  "audio": ""
  },
  {
   "palavra": "buke",
   "pt": "tamanduá-bandeira",
   "grupo": "animais",
   "cor": "7-8-anos/imagens/buke.jpg",
-  "contorno": "caderno/contornos/buke.png"
+  "contorno": "caderno/contornos/buke.png",
+  "audio": ""
  },
  {
   "palavra": "bace",
   "pt": "garça",
   "grupo": "animais",
   "cor": "7-8-anos/imagens/bace.jpg",
-  "contorno": "caderno/contornos/bace.png"
+  "contorno": "caderno/contornos/bace.png",
+  "audio": ""
  },
  {
   "palavra": "kidorewu",
   "pt": "sanhaço",
   "grupo": "animais",
   "cor": "7-8-anos/imagens/kidorewu.jpg",
-  "contorno": "caderno/contornos/kidorewu.png"
+  "contorno": "caderno/contornos/kidorewu.png",
+  "audio": ""
  },
  {
   "palavra": "apodo",
   "pt": "tucano",
   "grupo": "animais",
   "cor": "7-8-anos/imagens/apodo.jpg",
-  "contorno": "caderno/contornos/apodo.png"
+  "contorno": "caderno/contornos/apodo.png",
+  "audio": ""
  },
  {
   "palavra": "uwai",
   "pt": "jacaré",
   "grupo": "animais",
   "cor": "7-8-anos/imagens/uwai.jpg",
-  "contorno": "caderno/contornos/uwai.png"
+  "contorno": "caderno/contornos/uwai.png",
+  "audio": ""
  },
  {
   "palavra": "kawaru",
   "pt": "cavalo",
   "grupo": "animais",
   "cor": "7-8-anos/imagens/kawaru.jpg",
-  "contorno": "caderno/contornos/kawaru.png"
+  "contorno": "caderno/contornos/kawaru.png",
+  "audio": "caderno/audio/kawaru.webm"
  },
  {
   "palavra": "arigao",
   "pt": "cachorro",
   "grupo": "animais",
   "cor": "7-8-anos/imagens/arigao.jpg",
-  "contorno": "caderno/contornos/arigao.png"
+  "contorno": "caderno/contornos/arigao.png",
+  "audio": ""
  },
  {
   "palavra": "pari",
   "pt": "ema",
   "grupo": "animais",
   "cor": "7-8-anos/imagens/pari.jpg",
-  "contorno": "caderno/contornos/pari.png"
+  "contorno": "caderno/contornos/pari.png",
+  "audio": ""
  },
  {
   "palavra": "kuiada",
   "pt": "milho",
   "grupo": "plantas",
   "cor": "7-8-anos/imagens/kuiada.jpg",
-  "contorno": "caderno/contornos/kuiada.png"
+  "contorno": "caderno/contornos/kuiada.png",
+  "audio": ""
  },
  {
   "palavra": "baipororogu",
   "pt": "janela",
   "grupo": "objetos",
   "cor": "7-8-anos/imagens/baipororogu.jpg",
-  "contorno": "caderno/contornos/baipororogu.png"
+  "contorno": "caderno/contornos/baipororogu.png",
+  "audio": ""
  },
  {
   "palavra": "kudae",
   "pt": "roupa",
   "grupo": "objetos",
   "cor": "7-8-anos/imagens/kudae.jpg",
-  "contorno": "caderno/contornos/kudae.png"
+  "contorno": "caderno/contornos/kudae.png",
+  "audio": ""
  },
  {
   "palavra": "baiga",
   "pt": "arco",
   "grupo": "objetos",
   "cor": "vogais-consoantes/img/objetos/baiga.svg",
-  "contorno": "caderno/contornos/baiga.png"
+  "contorno": "caderno/contornos/baiga.png",
+  "audio": ""
  },
  {
   "palavra": "tugo",
   "pt": "flecha",
   "grupo": "objetos",
   "cor": "vogais-consoantes/img/objetos/tugo.svg",
-  "contorno": "caderno/contornos/tugo.png"
+  "contorno": "caderno/contornos/tugo.png",
+  "audio": ""
  },
  {
   "palavra": "kodorabo",
   "pt": "cesto redondo",
   "grupo": "objetos",
   "cor": "vogais-consoantes/img/objetos/kodorabo.svg",
-  "contorno": "caderno/contornos/kodorabo.png"
+  "contorno": "caderno/contornos/kodorabo.png",
+  "audio": ""
  },
  {
   "palavra": "aria",
   "pt": "panela de barro",
   "grupo": "objetos",
   "cor": "vogais-consoantes/img/objetos/aria.svg",
-  "contorno": "caderno/contornos/aria.png"
+  "contorno": "caderno/contornos/aria.png",
+  "audio": "caderno/audio/aria.webm"
  },
  {
   "palavra": "pori",
   "pt": "pote",
   "grupo": "objetos",
   "cor": "vogais-consoantes/img/objetos/pori.svg",
-  "contorno": "caderno/contornos/pori.png"
+  "contorno": "caderno/contornos/pori.png",
+  "audio": ""
  },
  {
   "palavra": "kaibori",
   "pt": "mão de pilão",
   "grupo": "objetos",
   "cor": "vogais-consoantes/img/objetos/kaibori.svg",
-  "contorno": "caderno/contornos/kaibori.png"
+  "contorno": "caderno/contornos/kaibori.png",
+  "audio": "caderno/audio/kaibori.webm"
  },
  {
   "palavra": "micira",
   "pt": "peneira",
   "grupo": "objetos",
   "cor": "vogais-consoantes/img/objetos/micira.svg",
-  "contorno": "caderno/contornos/micira.png"
+  "contorno": "caderno/contornos/micira.png",
+  "audio": ""
  },
  {
   "palavra": "baku",
   "pt": "abano, bandeja",
   "grupo": "objetos",
   "cor": "vogais-consoantes/img/objetos/baku.svg",
-  "contorno": "caderno/contornos/baku.png"
+  "contorno": "caderno/contornos/baku.png",
+  "audio": "caderno/audio/baku.webm"
  },
  {
   "palavra": "kuiara",
   "pt": "espátula de mexer comida",
   "grupo": "objetos",
   "cor": "vogais-consoantes/img/objetos/kuiara.svg",
-  "contorno": "caderno/contornos/kuiara.png"
+  "contorno": "caderno/contornos/kuiara.png",
+  "audio": ""
  },
  {
   "palavra": "puduga",
   "pt": "pente",
   "grupo": "objetos",
   "cor": "vogais-consoantes/img/objetos/puduga.svg",
-  "contorno": "caderno/contornos/puduga.png"
+  "contorno": "caderno/contornos/puduga.png",
+  "audio": ""
  }
 ];
 window.CADERNO_ALFABETO = [
@@ -190,103 +216,120 @@ window.CADERNO_ALFABETO = [
   "letra": "a",
   "palavra": "apodo",
   "pt": "tucano",
-  "contorno": "caderno/contornos/apodo.png"
+  "contorno": "caderno/contornos/apodo.png",
+  "audio": ""
  },
  {
   "letra": "b",
   "palavra": "bako",
   "pt": "banana",
-  "contorno": "caderno/contornos/bako.png"
+  "contorno": "caderno/contornos/bako.png",
+  "audio": ""
  },
  {
   "letra": "c",
   "palavra": "bace",
   "pt": "garça",
-  "contorno": "caderno/contornos/bace.png"
+  "contorno": "caderno/contornos/bace.png",
+  "audio": ""
  },
  {
   "letra": "d",
   "palavra": "kuiada",
   "pt": "milho",
-  "contorno": "caderno/contornos/kuiada.png"
+  "contorno": "caderno/contornos/kuiada.png",
+  "audio": ""
  },
  {
   "letra": "e",
   "palavra": "ke",
   "pt": "morcego",
-  "contorno": "caderno/contornos/ke.png"
+  "contorno": "caderno/contornos/ke.png",
+  "audio": ""
  },
  {
   "letra": "g",
   "palavra": "baipororogu",
   "pt": "janela",
-  "contorno": "caderno/contornos/baipororogu.png"
+  "contorno": "caderno/contornos/baipororogu.png",
+  "audio": ""
  },
  {
   "letra": "i",
   "palavra": "i",
   "pt": "árvore",
-  "contorno": ""
+  "contorno": "",
+  "audio": ""
  },
  {
   "letra": "j",
   "palavra": "jugorewu",
   "pt": "porco",
-  "contorno": "caderno/contornos/jugorewu.png"
+  "contorno": "caderno/contornos/jugorewu.png",
+  "audio": "caderno/audio/jugorewu.webm"
  },
  {
   "letra": "k",
   "palavra": "kawaru",
   "pt": "cavalo",
-  "contorno": "caderno/contornos/kawaru.png"
+  "contorno": "caderno/contornos/kawaru.png",
+  "audio": "caderno/audio/kawaru.webm"
  },
  {
   "letra": "m",
   "palavra": "micira",
   "pt": "peneira",
-  "contorno": "caderno/contornos/micira.png"
+  "contorno": "caderno/contornos/micira.png",
+  "audio": ""
  },
  {
   "letra": "n",
   "palavra": "nabure",
   "pt": "arara-vermelha",
-  "contorno": ""
+  "contorno": "",
+  "audio": ""
  },
  {
   "letra": "o",
   "palavra": "pori",
   "pt": "pote",
-  "contorno": "caderno/contornos/pori.png"
+  "contorno": "caderno/contornos/pori.png",
+  "audio": ""
  },
  {
   "letra": "p",
   "palavra": "pari",
   "pt": "ema",
-  "contorno": "caderno/contornos/pari.png"
+  "contorno": "caderno/contornos/pari.png",
+  "audio": ""
  },
  {
   "letra": "r",
   "palavra": "raru",
   "pt": "folha",
-  "contorno": "caderno/contornos/raru.png"
+  "contorno": "caderno/contornos/raru.png",
+  "audio": ""
  },
  {
   "letra": "t",
   "palavra": "tugo",
   "pt": "flecha",
-  "contorno": "caderno/contornos/tugo.png"
+  "contorno": "caderno/contornos/tugo.png",
+  "audio": ""
  },
  {
   "letra": "u",
   "palavra": "uwai",
   "pt": "jacaré",
-  "contorno": "caderno/contornos/uwai.png"
+  "contorno": "caderno/contornos/uwai.png",
+  "audio": ""
  },
  {
   "letra": "w",
   "palavra": "kiwarewu",
   "pt": "rato",
-  "contorno": "caderno/contornos/kiwarewu.png"
+  "contorno": "caderno/contornos/kiwarewu.png",
+  "audio": ""
  }
 ];
 window.CADERNO_GLOSSARIO = [
@@ -295,107 +338,133 @@ window.CADERNO_GLOSSARIO = [
   "palavras": [
    {
     "palavra": "adugo",
-    "pt": "onça-pintada"
+    "pt": "onça-pintada",
+    "audio": ""
    },
    {
     "palavra": "ki",
-    "pt": "anta"
+    "pt": "anta",
+    "audio": ""
    },
    {
     "palavra": "jui",
-    "pt": "caititu"
+    "pt": "caititu",
+    "audio": ""
    },
    {
     "palavra": "jugo",
-    "pt": "queixada"
+    "pt": "queixada",
+    "audio": "caderno/audio/jugo.webm"
    },
    {
     "palavra": "akiwa",
-    "pt": "capivara"
+    "pt": "capivara",
+    "audio": ""
    },
    {
     "palavra": "kudobo",
-    "pt": "quati"
+    "pt": "quati",
+    "audio": ""
    },
    {
     "palavra": "buke",
-    "pt": "tamanduá-bandeira"
+    "pt": "tamanduá-bandeira",
+    "audio": ""
    },
    {
     "palavra": "enokuri",
-    "pt": "tatu-bola"
+    "pt": "tatu-bola",
+    "audio": "caderno/audio/enokuri.webm"
    },
    {
     "palavra": "uwai",
-    "pt": "jacaré"
+    "pt": "jacaré",
+    "audio": ""
    },
    {
     "palavra": "pari",
-    "pt": "ema"
+    "pt": "ema",
+    "audio": ""
    },
    {
     "palavra": "mea",
-    "pt": "cutia"
+    "pt": "cutia",
+    "audio": ""
    },
    {
     "palavra": "nabure",
-    "pt": "arara-vermelha"
+    "pt": "arara-vermelha",
+    "audio": ""
    },
    {
     "palavra": "okwa",
-    "pt": "lobinho"
+    "pt": "lobinho",
+    "audio": ""
    },
    {
     "palavra": "rie",
-    "pt": "lobo-guará"
+    "pt": "lobo-guará",
+    "audio": ""
    },
    {
     "palavra": "irui",
-    "pt": "sinimbu"
+    "pt": "sinimbu",
+    "audio": ""
    },
    {
     "palavra": "ciwaje",
-    "pt": "urubu-caçador"
+    "pt": "urubu-caçador",
+    "audio": ""
    },
    {
     "palavra": "apu",
-    "pt": "paca"
+    "pt": "paca",
+    "audio": ""
    },
    {
     "palavra": "kodokodo",
-    "pt": "caxinguelê"
+    "pt": "caxinguelê",
+    "audio": ""
    },
    {
     "palavra": "jugorewu",
-    "pt": "porco"
+    "pt": "porco",
+    "audio": "caderno/audio/jugorewu.webm"
    },
    {
     "palavra": "ke",
-    "pt": "morcego"
+    "pt": "morcego",
+    "audio": ""
    },
    {
     "palavra": "kiwarewu",
-    "pt": "rato"
+    "pt": "rato",
+    "audio": ""
    },
    {
     "palavra": "bace",
-    "pt": "garça"
+    "pt": "garça",
+    "audio": ""
    },
    {
     "palavra": "kidorewu",
-    "pt": "sanhaço"
+    "pt": "sanhaço",
+    "audio": ""
    },
    {
     "palavra": "apodo",
-    "pt": "tucano"
+    "pt": "tucano",
+    "audio": ""
    },
    {
     "palavra": "kawaru",
-    "pt": "cavalo"
+    "pt": "cavalo",
+    "audio": "caderno/audio/kawaru.webm"
    },
    {
     "palavra": "arigao",
-    "pt": "cachorro"
+    "pt": "cachorro",
+    "audio": ""
    }
   ]
  },
@@ -404,55 +473,68 @@ window.CADERNO_GLOSSARIO = [
   "palavras": [
    {
     "palavra": "baiga",
-    "pt": "arco"
+    "pt": "arco",
+    "audio": ""
    },
    {
     "palavra": "tugo",
-    "pt": "flecha"
+    "pt": "flecha",
+    "audio": ""
    },
    {
     "palavra": "kodorabo",
-    "pt": "cesto redondo"
+    "pt": "cesto redondo",
+    "audio": ""
    },
    {
     "palavra": "aria",
-    "pt": "panela"
+    "pt": "panela",
+    "audio": "caderno/audio/aria.webm"
    },
    {
     "palavra": "pori",
-    "pt": "pote"
+    "pt": "pote",
+    "audio": ""
    },
    {
     "palavra": "kaibori",
-    "pt": "mão de pilão"
+    "pt": "mão de pilão",
+    "audio": "caderno/audio/kaibori.webm"
    },
    {
     "palavra": "micira",
-    "pt": "peneira"
+    "pt": "peneira",
+    "audio": ""
    },
    {
     "palavra": "baku",
-    "pt": "abano, bandeja"
+    "pt": "abano, bandeja",
+    "audio": "caderno/audio/baku.webm"
    },
    {
     "palavra": "kuiara",
-    "pt": "espátula de mexer comida"
+    "pt": "espátula de mexer comida",
+    "audio": ""
    },
    {
     "palavra": "puduga",
-    "pt": "pente"
+    "pt": "pente",
+    "audio": ""
    },
    {
     "palavra": "bapera",
-    "pt": "papel, livro, caderno"
+    "pt": "papel, livro, caderno",
+    "audio": "caderno/audio/bapera.webm"
    },
    {
     "palavra": "kudae",
-    "pt": "roupa"
+    "pt": "roupa",
+    "audio": ""
    },
    {
     "palavra": "baipororogu",
-    "pt": "janela"
+    "pt": "janela",
+    "audio": ""
    }
   ]
  },
@@ -461,35 +543,43 @@ window.CADERNO_GLOSSARIO = [
   "palavras": [
    {
     "palavra": "meri",
-    "pt": "sol"
+    "pt": "sol",
+    "audio": "caderno/audio/meri.webm"
    },
    {
     "palavra": "bubutu",
-    "pt": "chuva"
+    "pt": "chuva",
+    "audio": "caderno/audio/bubutu.webm"
    },
    {
     "palavra": "bakuru",
-    "pt": "vento"
+    "pt": "vento",
+    "audio": ""
    },
    {
     "palavra": "pobo",
-    "pt": "água, rio"
+    "pt": "água, rio",
+    "audio": "caderno/audio/pobo.webm"
    },
    {
     "palavra": "itura",
-    "pt": "mata"
+    "pt": "mata",
+    "audio": "caderno/audio/itura.webm"
    },
    {
     "palavra": "moto",
-    "pt": "terra, chão"
+    "pt": "terra, chão",
+    "audio": ""
    },
    {
     "palavra": "raru",
-    "pt": "folha"
+    "pt": "folha",
+    "audio": ""
    },
    {
     "palavra": "i",
-    "pt": "árvore"
+    "pt": "árvore",
+    "audio": ""
    }
   ]
  },
@@ -498,39 +588,48 @@ window.CADERNO_GLOSSARIO = [
   "palavras": [
    {
     "palavra": "kuiada",
-    "pt": "milho"
+    "pt": "milho",
+    "audio": ""
    },
    {
     "palavra": "bako",
-    "pt": "banana"
+    "pt": "banana",
+    "audio": ""
    },
    {
     "palavra": "tugogo",
-    "pt": "buritirana"
+    "pt": "buritirana",
+    "audio": ""
    },
    {
     "palavra": "nonogo",
-    "pt": "urucum"
+    "pt": "urucum",
+    "audio": ""
    },
    {
     "palavra": "bie",
-    "pt": "jenipapo"
+    "pt": "jenipapo",
+    "audio": ""
    },
    {
     "palavra": "bato",
-    "pt": "mangaba"
+    "pt": "mangaba",
+    "audio": ""
    },
    {
     "palavra": "eka",
-    "pt": "mutamba"
+    "pt": "mutamba",
+    "audio": ""
    },
    {
     "palavra": "boko",
-    "pt": "marmelada-preta"
+    "pt": "marmelada-preta",
+    "audio": ""
    },
    {
     "palavra": "pora",
-    "pt": "aguapé"
+    "pt": "aguapé",
+    "audio": ""
    }
   ]
  },
@@ -539,15 +638,18 @@ window.CADERNO_GLOSSARIO = [
   "palavras": [
    {
     "palavra": "boepa",
-    "pt": "roça"
+    "pt": "roça",
+    "audio": "caderno/audio/boepa.webm"
    },
    {
     "palavra": "wororo",
-    "pt": "pátio, aldeia"
+    "pt": "pátio, aldeia",
+    "audio": ""
    },
    {
     "palavra": "ba",
-    "pt": "aldeia"
+    "pt": "aldeia",
+    "audio": ""
    }
   ]
  },
@@ -556,23 +658,63 @@ window.CADERNO_GLOSSARIO = [
   "palavras": [
    {
     "palavra": "imi",
-    "pt": "eu"
+    "pt": "eu",
+    "audio": ""
    },
    {
     "palavra": "muga",
-    "pt": "mãe"
+    "pt": "mãe",
+    "audio": ""
    },
    {
     "palavra": "ogwa",
-    "pt": "pai"
+    "pt": "pai",
+    "audio": ""
    },
    {
     "palavra": "wobe",
-    "pt": "família, povo"
+    "pt": "família, povo",
+    "audio": ""
    },
    {
     "palavra": "imedu",
-    "pt": "homem"
+    "pt": "homem",
+    "audio": ""
+   },
+   {
+    "palavra": "aredu",
+    "pt": "mulher",
+    "audio": ""
+   },
+   {
+    "palavra": "iparedu",
+    "pt": "menino, rapaz",
+    "audio": ""
+   },
+   {
+    "palavra": "nogwaredu",
+    "pt": "menina",
+    "audio": ""
+   },
+   {
+    "palavra": "ore",
+    "pt": "filho",
+    "audio": ""
+   },
+   {
+    "palavra": "ogwa pega",
+    "pt": "avô",
+    "audio": ""
+   },
+   {
+    "palavra": "muga pega",
+    "pt": "avó",
+    "audio": "caderno/audio/muga_pega.webm"
+   },
+   {
+    "palavra": "metuia",
+    "pt": "amigo, colega",
+    "audio": ""
    }
   ]
  },
@@ -581,23 +723,48 @@ window.CADERNO_GLOSSARIO = [
   "palavras": [
    {
     "palavra": "roredu",
-    "pt": "brincar"
+    "pt": "brincar",
+    "audio": ""
    },
    {
     "palavra": "ragodu",
-    "pt": "cantar"
+    "pt": "cantar",
+    "audio": "caderno/audio/ragodu.webm"
    },
    {
     "palavra": "wogu",
-    "pt": "pescar"
+    "pt": "pescar",
+    "audio": ""
    },
    {
     "palavra": "okwage",
-    "pt": "comer, comida"
+    "pt": "comer, comida",
+    "audio": ""
    },
    {
     "palavra": "aiwo",
-    "pt": "olhar, ver"
+    "pt": "olhar, ver",
+    "audio": ""
+   },
+   {
+    "palavra": "arego",
+    "pt": "correr",
+    "audio": ""
+   },
+   {
+    "palavra": "togwagigido",
+    "pt": "rir, sorrir",
+    "audio": ""
+   },
+   {
+    "palavra": "aimo",
+    "pt": "tomar banho",
+    "audio": ""
+   },
+   {
+    "palavra": "mearudu",
+    "pt": "ouvir, pensar",
+    "audio": ""
    }
   ]
  },
@@ -606,31 +773,203 @@ window.CADERNO_GLOSSARIO = [
   "palavras": [
    {
     "palavra": "kigadurewu",
-    "pt": "branco"
+    "pt": "branco",
+    "audio": "caderno/audio/kigadurewu.webm"
    },
    {
     "palavra": "corewu",
-    "pt": "preto"
+    "pt": "preto",
+    "audio": ""
    },
    {
     "palavra": "kujagurewu",
-    "pt": "vermelho"
+    "pt": "vermelho",
+    "audio": ""
    },
    {
     "palavra": "ekurewu",
-    "pt": "amarelo"
+    "pt": "amarelo",
+    "audio": "caderno/audio/ekurewu.webm"
    },
    {
     "palavra": "kaworurewu",
-    "pt": "azul, verde"
+    "pt": "azul, verde",
+    "audio": "caderno/audio/kaworurewu.webm"
    },
    {
     "palavra": "kagorirewu",
-    "pt": "roxo"
+    "pt": "roxo",
+    "audio": ""
    },
    {
     "palavra": "atugorewu",
-    "pt": "pintado, malhado"
+    "pt": "pintado, malhado",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "grupo": "Céu e tempo",
+  "palavras": [
+   {
+    "palavra": "baru",
+    "pt": "céu",
+    "audio": "caderno/audio/baru.webm"
+   },
+   {
+    "palavra": "ari",
+    "pt": "lua",
+    "audio": "caderno/audio/ari.webm"
+   },
+   {
+    "palavra": "boe tugu",
+    "pt": "nuvem",
+    "audio": ""
+   },
+   {
+    "palavra": "boiaruru",
+    "pt": "trovão",
+    "audio": ""
+   },
+   {
+    "palavra": "jeragudu",
+    "pt": "relâmpago",
+    "audio": ""
+   },
+   {
+    "palavra": "uru",
+    "pt": "calor",
+    "audio": "caderno/audio/uru.webm"
+   },
+   {
+    "palavra": "biaku",
+    "pt": "frio",
+    "audio": ""
+   },
+   {
+    "palavra": "meriji",
+    "pt": "dia, de dia",
+    "audio": ""
+   },
+   {
+    "palavra": "boe co",
+    "pt": "noite",
+    "audio": ""
+   },
+   {
+    "palavra": "awu meri ji",
+    "pt": "hoje",
+    "audio": "caderno/audio/awu_meri_ji.webm"
+   },
+   {
+    "palavra": "jawu ji",
+    "pt": "ontem",
+    "audio": ""
+   },
+   {
+    "palavra": "barogwato",
+    "pt": "amanhã",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "grupo": "Casa e comida",
+  "palavras": [
+   {
+    "palavra": "bai",
+    "pt": "casa",
+    "audio": ""
+   },
+   {
+    "palavra": "joru",
+    "pt": "fogo",
+    "audio": ""
+   },
+   {
+    "palavra": "jeredudu",
+    "pt": "fumaça",
+    "audio": ""
+   },
+   {
+    "palavra": "jorugudu",
+    "pt": "cinza",
+    "audio": "caderno/audio/jorugudu.webm"
+   },
+   {
+    "palavra": "kodu",
+    "pt": "carne",
+    "audio": "caderno/audio/kodu.webm"
+   },
+   {
+    "palavra": "jukudu",
+    "pt": "farinha de mandioca",
+    "audio": ""
+   },
+   {
+    "palavra": "ta kudu",
+    "pt": "sal",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "grupo": "O que eu sinto",
+  "palavras": [
+   {
+    "palavra": "jekare",
+    "pt": "alegria",
+    "audio": ""
+   },
+   {
+    "palavra": "maekodugodu",
+    "pt": "tristeza",
+    "audio": ""
+   },
+   {
+    "palavra": "pagudu",
+    "pt": "medo",
+    "audio": "caderno/audio/pagudu.webm"
+   },
+   {
+    "palavra": "boekori",
+    "pt": "raiva",
+    "audio": "caderno/audio/boekori.webm"
+   },
+   {
+    "palavra": "kuroro",
+    "pt": "fome, sede",
+    "audio": ""
+   },
+   {
+    "palavra": "nudu",
+    "pt": "sono",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "grupo": "Como é?",
+  "palavras": [
+   {
+    "palavra": "kurirewu",
+    "pt": "grande",
+    "audio": ""
+   },
+   {
+    "palavra": "pirogo",
+    "pt": "pequeno",
+    "audio": ""
+   },
+   {
+    "palavra": "aidugiri",
+    "pt": "bonito, bom",
+    "audio": ""
+   },
+   {
+    "palavra": "ururewu",
+    "pt": "quente",
+    "audio": ""
    }
   ]
  },
@@ -639,19 +978,28 @@ window.CADERNO_GLOSSARIO = [
   "palavras": [
    {
     "palavra": "bataru",
-    "pt": "palavra, língua"
-   },
-   {
-    "palavra": "aidugiri",
-    "pt": "bonito, bom"
+    "pt": "palavra, língua",
+    "audio": ""
    },
    {
     "palavra": "ema",
-    "pt": "sim"
+    "pt": "sim",
+    "audio": ""
    },
    {
-    "palavra": "barogwato",
-    "pt": "amanhã"
+    "palavra": "kuruga",
+    "pt": "lagoa",
+    "audio": "caderno/audio/kuruga.webm"
+   },
+   {
+    "palavra": "kugaru",
+    "pt": "areia",
+    "audio": ""
+   },
+   {
+    "palavra": "ri",
+    "pt": "pedra, morro",
+    "audio": ""
    }
   ]
  },
@@ -660,43 +1008,93 @@ window.CADERNO_GLOSSARIO = [
   "palavras": [
    {
     "palavra": "aora",
-    "pt": "cabeça"
+    "pt": "cabeça",
+    "audio": "caderno/audio/aora.webm"
    },
    {
     "palavra": "jeri",
-    "pt": "testa"
+    "pt": "testa",
+    "audio": ""
    },
    {
     "palavra": "joku",
-    "pt": "olho"
+    "pt": "olho",
+    "audio": ""
    },
    {
     "palavra": "eno",
-    "pt": "nariz"
+    "pt": "nariz",
+    "audio": ""
    },
    {
     "palavra": "kanao",
-    "pt": "ombro"
+    "pt": "ombro",
+    "audio": ""
    },
    {
     "palavra": "kana",
-    "pt": "braço"
+    "pt": "braço",
+    "audio": ""
    },
    {
     "palavra": "iera",
-    "pt": "mão"
+    "pt": "mão",
+    "audio": "caderno/audio/iera.webm"
    },
    {
     "palavra": "kubaru",
-    "pt": "barriga"
+    "pt": "barriga",
+    "audio": ""
    },
    {
     "palavra": "pogora",
-    "pt": "perna"
+    "pt": "perna",
+    "audio": "caderno/audio/pogora.webm"
    },
    {
     "palavra": "bure",
-    "pt": "pé"
+    "pt": "pé",
+    "audio": "caderno/audio/bure.webm"
+   },
+   {
+    "palavra": "bia",
+    "pt": "orelha",
+    "audio": ""
+   },
+   {
+    "palavra": "okwa",
+    "pt": "boca, lábio",
+    "audio": ""
+   },
+   {
+    "palavra": "eru",
+    "pt": "língua",
+    "audio": "caderno/audio/eru.webm"
+   },
+   {
+    "palavra": "itoru",
+    "pt": "pescoço",
+    "audio": "caderno/audio/itoru.webm"
+   },
+   {
+    "palavra": "ao",
+    "pt": "cabelo",
+    "audio": "caderno/audio/ao.webm"
+   },
+   {
+    "palavra": "inogi",
+    "pt": "unha",
+    "audio": "caderno/audio/inogi.webm"
+   },
+   {
+    "palavra": "pogodao",
+    "pt": "joelho",
+    "audio": "caderno/audio/pogodao.webm"
+   },
+   {
+    "palavra": "bapo",
+    "pt": "coração",
+    "audio": "caderno/audio/bapo.webm"
    }
   ]
  }

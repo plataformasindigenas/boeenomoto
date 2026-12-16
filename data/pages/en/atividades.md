@@ -7,14 +7,15 @@ Games and exercises to learn, practise and share the **Bororo language**, organi
 
 ## Children aged 5 and 6
 
-Four activities to **start writing** in Bororo, each with an A4 sheet to print:
+Five activities to **start writing** in Bororo, each with an A4 sheet to print:
 
 - **Imi · This is me**: a sheet with the child's name, school, teacher, mother (*muga*) and father (*ogwa*), and a self-portrait.
 - **Lines to trace**: eight kinds of line to trace with a finger or a pencil.
 - **Alphabet to trace and colour**: the 17 letters, each with a word and a picture to colour in.
+- **Draw and write**: for each letter, draw something whose name has that letter and write the name.
 - **Colour and write**: 26 pictures from the platform to colour in, with the first letter of the Bororo name.
 
-[**Open the folder Children aged 5 and 6** →](../atividades/5-6-anos/index.html)
+[**Download the whole workbook (PDF)**](../atividades/5-6-anos/caderno-bororo-5-6-anos.pdf) · [**Open the folder Children aged 5 and 6** →](../atividades/5-6-anos/index.html)
 
 ## Children aged 7 to 8
 
@@ -28,11 +29,11 @@ Twelve activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u 
 - **Memory game**: animal photos and Bororo words, for 1 or 2 players.
 - **Plants in Bororo**: look at the photo and find the plant's Bororo name; a memory game and a sheet to match photo and name.
 - **Colours in Bororo**: look at the colour or pattern and choose the word; a sheet to print and colour in.
-- **Exercise book**: write the name, tick the right word, circle, match, number, fill in the vowels, count the letters, write in Bororo and draw; A4 sheet with answer key.
-- **Word book**: about 100 Bororo words by theme, to look up or print.
+- **Exercise book**: 13 exercises (write the name, tick the right word, circle, match, number, fill in the vowels, the consonants and the missing piece, count the letters, write in Bororo, draw, word search by theme and a review sheet); A4 sheet with answer key.
+- **Word book**: about 140 Bororo words by theme, to look up or print.
 - **Crossword** and **word search**: nature and animals, the human body and colours.
 
-[**Open the folder Children aged 7 to 8** →](../atividades/7-8-anos/index.html)
+[**Download the whole workbook (PDF)**](../atividades/7-8-anos/caderno-bororo-7-8-anos.pdf) · [**Open the folder Children aged 7 to 8** →](../atividades/7-8-anos/index.html)
 
 ## Children aged 9 and 10
 

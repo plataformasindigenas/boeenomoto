@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desenhe e escreva · Atividades Bororo · Boe Eno Moto</title>
+<meta name="description" content="Para cada letra do alfabeto Bororo, a criança desenha algo cujo nome tem essa letra e escreve o nome. Na tela e em folhas A4.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../../caderno/caderno.css?v=3">
+<style>
+  .cartoes-letra { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+  .cl { background: var(--papel); border-radius: var(--raio); padding: 14px; box-shadow: 0 2px 0 rgba(0,0,0,.08); display: grid; gap: 8px; }
+  .cl .topo-l { display: flex; justify-content: space-between; align-items: center; }
+  .cl .L { font: 800 40px/1 Georgia, serif; color: var(--urucum); }
+  .cl .L.c { color: var(--texto); }
+  .cl .quadro-desenho { aspect-ratio: 4/3; }
+  .cl details { font-size: 15px; color: var(--cinza); }
+  .cl details b { color: var(--texto); font-family: Georgia, serif; }
+  .cl .mini { font: inherit; font-size: 14px; border: 0; background: none; color: var(--cinza); cursor: pointer; text-decoration: underline; }
+  @media print {
+    .ficha .dl { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm 8mm; }
+    .ficha .dl .c1 { break-inside: avoid; display: grid; grid-template-columns: 14mm 1fr; gap: 2mm 3mm; }
+    .ficha .dl .Lp { font: 800 30pt/1 Georgia, serif; color: var(--urucum); }
+    .ficha .dl .cx { border: 2px solid #999; border-radius: 3mm; height: 50mm; }
+    .ficha .dl .ls { grid-column: 1 / -1; }
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../">← Crianças de 5 e 6 anos</a>
+  <p class="olho">DESENHAR · ESCREVER</p>
+  <h1>Desenhe e escreva</h1>
+  <p>Para cada letra, desenhe uma coisa cujo nome em Bororo tem essa letra e escreva o nome embaixo. Se precisar, abra “ideias”.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="barra">
+    <span class="pt">17 letras do alfabeto Bororo</span>
+    <div class="acoes">
+      <label><input type="checkbox" id="ideias"> imprimir com ideias</label>
+      <button class="btn principal" id="imprimir" type="button">🖨 Imprimir (3 folhas A4)</button>
+    </div>
+  </div>
+  <div class="cartoes-letra" id="cartoes"></div>
+  <p class="nota">As ideias são palavras do Caderno de palavras (conferidas no Dicionário). Em Bororo, algumas letras quase nunca começam palavras (como d e g); por isso vale palavra que tenha a letra em qualquer lugar.</p>
+</main>
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
+<script src="../../caderno/caderno-dados.js?v=4"></script>
+<script src="../../caderno/caderno.js?v=3"></script>
+<script>
+(function () {
+  const C = CADERNO, esc = C.esc;
+  const LETRAS = 'abcdegijkmnoprtuw'.split('');
+  const todas = []; CADERNO_GLOSSARIO.forEach(g => g.palavras.forEach(p => { if (!/\s/.test(p.palavra) && !todas.some(q => q.palavra === p.palavra)) todas.push(p); }));
+  const ideias = l => { const ini = todas.filter(p => p.palavra[0] === l), meio = todas.filter(p => p.palavra[0] !== l && p.palavra.includes(l)); return [...C.embaralha(ini), ...C.embaralha(meio)].slice(0, 4); };
+  const dados = C.le('desenhe-escreva', {});
+  C.$('#cartoes').innerHTML = LETRAS.map(l => `<div class="cl"><div class="topo-l"><span class="L ${C.vogal(l) ? '' : 'c'}">${l.toUpperCase()} ${l}</span><button class="mini" type="button" data-apaga>apagar</button></div>
+    <div class="quadro-desenho"><canvas></canvas></div>
+    <input class="escreve" data-l="${l}" value="${esc(dados[l] || '')}" placeholder="nome em Bororo" aria-label="palavra com a letra ${l}" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <details><summary>ideias</summary>${ideias(l).map(p => `<b>${esc(p.palavra)}</b> (${esc(p.pt)})`).join(' · ')}</details></div>`).join('');
+  C.$$('.cl').forEach(c => { const q = C.quadro(C.$('canvas', c), { largura: 5 }); C.$('[data-apaga]', c).onclick = () => q.limpa(); });
+  C.$('#cartoes').addEventListener('input', e => { if (e.target.dataset.l) { dados[e.target.dataset.l] = e.target.value; C.salva('desenhe-escreva', dados); } });
+  C.$('#imprimir').onclick = () => {
+    const com = C.$('#ideias').checked, f = [];
+    for (let i = 0; i < LETRAS.length; i += 6) f.push(C.folha('Desenhe e escreva', 'Desenhe uma coisa cujo nome em Bororo tem a letra e escreva o nome na linha.',
+      `<div class="dl">${LETRAS.slice(i, i + 6).map(l => `<div class="c1"><span class="Lp">${l.toUpperCase()}<br>${l}</span><div class="cx"></div><div class="ls"><div class="linha-p"></div>${com ? `<p style="margin:1mm 0 0;font-size:8.5pt;color:#666">Ideias: ${ideias(l).map(p => esc(p.palavra)).join(', ')}</p>` : ''}</div></div>`).join('')}</div>`));
+    C.imprimir(f);
+  };
+})();
+</script>
+</body>
+</html>

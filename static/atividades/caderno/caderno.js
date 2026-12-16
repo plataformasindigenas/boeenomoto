@@ -26,9 +26,24 @@
     folha(titulo, instr, corpo, opts = {}) {
       return `<section class="folha"><h1>${titulo}</h1><div class="faixa"></div>
         ${opts.semCampos ? '' : '<div class="campos"><span>Nome:</span><span>Escola:</span><span>Data:</span></div>'}
-        ${instr ? `<p class="instr">${instr}</p>` : ''}${corpo}
+        ${instr ? `<p class="instr">${instr}</p>` : ''}${corpo}${opts.semAvaliacao ? '' : C.avaliacao()}
         <p class="nota-p">Boe Eno Moto · Atividades em língua Bororo · grafias a conferir com professoras e professores Boe.</p></section>`;
     },
+    // "Como foi?": três carinhas para a criança pintar no pé da folha
+    avaliacao() {
+      const cara = (boca, rot) => `<span class="cara"><svg viewBox="0 0 40 40" width="30" height="30"><circle cx="20" cy="20" r="17" fill="none" stroke="#666" stroke-width="2"/><circle cx="14" cy="16" r="2" fill="#666"/><circle cx="26" cy="16" r="2" fill="#666"/><path d="${boca}" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round"/></svg>${rot}</span>`;
+      return `<div class="avaliacao"><b>Como foi?</b> Pinte uma carinha: ${cara('M12 24 Q20 32 28 24', 'gostei e consegui')}${cara('M12 26 L28 26', 'consegui com ajuda')}${cara('M12 29 Q20 22 28 29', 'achei difícil')}</div>`;
+    },
+    // botão de ouvir (gravações do Dicionário)
+    ouvir: (x, txt = '') => x && x.audio ? `<button type="button" class="ouvir" data-som="${C.img(x.audio)}" aria-label="ouvir ${C.esc(x.palavra)}" title="ouvir">🔊${txt}</button>` : '',
+    // comemoração quando acerta tudo
+    festa(el) {
+      const box = document.createElement('div'); box.className = 'festa'; box.setAttribute('aria-hidden', 'true');
+      box.innerHTML = Array.from({ length: 26 }, (_, i) => `<span style="left:${Math.random() * 100}%;animation-delay:${Math.random() * .4}s;font-size:${18 + Math.random() * 22}px">${['⭐', '✨', '🌟'][i % 3]}</span>`).join('');
+      document.body.appendChild(box); setTimeout(() => box.remove(), 2200);
+    },
+    medalha(id, sim) { const m = C.le('medalhas', {}); if (sim === undefined) return !!m[id]; m[id] = 1; C.salva('medalhas', m); },
+
     // imprime as folhas (espera as imagens carregarem)
     imprimir(folhas) {
       let f = document.getElementById('ficha');
@@ -78,8 +93,16 @@
         base = ctx.getImageData(0, 0, W, H);
       };
       img.src = src;
+      let modo = 'balde', ult = null;
+      const xy = e => { const r = canvas.getBoundingClientRect(); return [(e.clientX - r.left) * canvas.width / r.width, (e.clientY - r.top) * canvas.height / r.height]; };
+      canvas.addEventListener('pointerdown', e => { if (modo !== 'pincel' || !base) return; canvas.setPointerCapture(e.pointerId); ult = xy(e); risca(ult, ult); });
+      canvas.addEventListener('pointermove', e => { if (!ult) return; const p = xy(e); risca(ult, p); ult = p; });
+      ['pointerup', 'pointercancel'].forEach(t => canvas.addEventListener(t, () => { if (ult) { ult = null; linhasPorCima(); } }));
+      function risca(a, b) { ctx.strokeStyle = cor; ctx.lineWidth = 18; ctx.lineCap = ctx.lineJoin = 'round'; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0] + .01, b[1]); ctx.stroke(); }
+      // o pincel não pode apagar o contorno: os traços escuros do desenho voltam por cima
+      function linhasPorCima() { const at = ctx.getImageData(0, 0, canvas.width, canvas.height), d = at.data, b = base.data; for (let i = 0; i < d.length; i += 4) { const l = (b[i] + b[i + 1] + b[i + 2]) / 3; if (l < 140) { const k = l / 255; d[i] = d[i] * k; d[i + 1] = d[i + 1] * k; d[i + 2] = d[i + 2] * k; } } ctx.putImageData(at, 0, 0); }
       canvas.addEventListener('click', e => {
-        if (!base) return;
+        if (!base || modo !== 'balde') return;
         const r = canvas.getBoundingClientRect();
         const x = Math.floor((e.clientX - r.left) * canvas.width / r.width), y = Math.floor((e.clientY - r.top) * canvas.height / r.height);
         enche(x, y);
@@ -107,6 +130,7 @@
       }
       return {
         set cor(c) { cor = c; },
+        set modo(m) { modo = m; canvas.style.touchAction = m === 'pincel' ? 'none' : 'auto'; },
         limpa() { if (base) ctx.putImageData(base, 0, 0); },
         png: () => canvas.toDataURL('image/png'),
       };
@@ -121,5 +145,13 @@
       aoEscolher(C.CORES[1]);
     },
   };
+  // qualquer botão 🔊 da página toca o som
+  let tocando = null;
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-som]'); if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    if (tocando) tocando.pause();
+    tocando = new Audio(b.dataset.som); tocando.play().catch(() => {});
+  }, true);
   window.CADERNO = C;
 })();

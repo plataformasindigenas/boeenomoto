@@ -7,7 +7,7 @@
 <meta name="description" content="Ficha para a criança escrever o próprio nome, a escola, a professora ou o professor, o nome da mãe e do pai, e desenhar a si mesma. Na tela e em folha A4.">
 <link rel="icon" href="../../../images/favicon.ico">
 <link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
-<link rel="stylesheet" href="../../caderno/caderno.css?v=1">
+<link rel="stylesheet" href="../../caderno/caderno.css?v=3">
 <style>
   .campos-eu { display: grid; gap: 14px; max-width: 640px; }
   .campos-eu label { display: grid; gap: 2px; font-weight: 800; color: var(--cinza); font-size: 15px; }
@@ -45,7 +45,7 @@
   <p class="nota">Palavras do Dicionário: <b>imi</b> (eu), <b>muga</b> (mãe), <b>ogwa</b> (pai). A data de nascimento fica em aberto para a criança ou a família preencher.</p>
 </main>
 <footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
-<script src="../../caderno/caderno.js?v=1"></script>
+<script src="../../caderno/caderno.js?v=3"></script>
 <script>
 (function () {
   const C = CADERNO, esc = C.esc;
@@ -61,7 +61,7 @@
   C.$('#apaga').onclick = () => q.limpa();
   const folha = (meu, img) => C.folha('Imi · Eu sou assim', 'Escreva e desenhe você mesmo.',
     `<div class="eu" style="display:grid;grid-template-columns:1fr 75mm;gap:8mm"><div>${CAMPOS.map(([id, rot, bor]) => `<p>${rot}${bor ? ` · <b>${bor}</b>` : ''}</p><div class="linha-p">${meu ? esc(dados[id] || '') : ''}</div>`).join('')}</div>
-     <div><p>Desenhe você mesmo</p><div class="ret">${img ? `<img src="${img}" alt="">` : ''}</div></div></div>`, { semCampos: true });
+     <div><p>Desenhe você mesmo</p><div class="ret">${img ? `<img src="${img}" alt="">` : ''}</div></div></div>`, { semCampos: true, semAvaliacao: true });
   C.$('#impBranco').onclick = () => C.imprimir([folha(false)]);
   C.$('#impMeu').onclick = () => C.imprimir([folha(true, C.$('#retrato').toDataURL('image/png'))]);
 })();

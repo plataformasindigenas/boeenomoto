@@ -17,7 +17,7 @@ As partes do corpo também seguem o dicionário (mesmas palavras do caça-palavr
 Uso:  python3 scripts/atividades/gerar_caderno.py [--sem-contornos]
 Precisa de: opencv-python, numpy, rsvg-convert (só para os contornos).
 """
-import csv, json, os, subprocess, sys, tempfile
+import csv, json, os, re, subprocess, sys, tempfile
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ATIV = os.path.join(RAIZ, "static", "atividades")
@@ -85,25 +85,49 @@ GLOSSARIO = [
     ("Pessoas e família", [
         ("imi", "eu", "eu"), ("muga", "mãe", "mãe"), ("ogwa", "pai", "pai"), ("wobe", "família, povo", "família"),
         ("imedu", "homem", "homem"),
+        ("aredu", "mulher", "mulher"), ("iparedu", "menino, rapaz", "menino"), ("nogwaredu", "menina", "menina"),
+        ("ore", "filho", "filho"), ("ogwa pega", "avô", "avô"), ("muga pega", "avó", "avó"),
+        ("metuia", "amigo, colega", "amigo"),
     ]),
     ("Fazer", [
         ("roredu", "brincar", "brincar"), ("ragodu", "cantar", "cantar"), ("wogu", "pescar", "pescar"),
-        ("okwage", "comer, comida", "comer"), ("aiwo", "olhar, ver", "olhar"),
+        ("okwage", "comer, comida", "comer"), ("aiwo", "olhar, ver", "olhar"), ("arego", "correr", "correr"),
+        ("togwagigido", "rir, sorrir", "rir"), ("aimo", "tomar banho", "banhar"), ("mearudu", "ouvir, pensar", "ouvir"),
     ]),
     ("Cores", [
         ("kigadurewu", "branco", "branco"), ("corewu", "preto", "preto"), ("kujagurewu", "vermelho", "vermelho"),
         ("ekurewu", "amarelo", "amarelo"), ("kaworurewu", "azul, verde", "azul"), ("kagorirewu", "roxo", "roxo"),
         ("atugorewu", "pintado, malhado", "malhado"),
     ]),
+    ("Céu e tempo", [
+        ("baru", "céu", "céu"), ("ari", "lua", "lua"), ("boe tugu", "nuvem", "nuvem"), ("boiaruru", "trovão", "trovão"),
+        ("jeragudu", "relâmpago", "relâmpago"), ("uru", "calor", "calor"), ("biaku", "frio", "frio"),
+        ("meriji", "dia, de dia", "dia"), ("boe co", "noite", "noite"), ("awu meri ji", "hoje", "hoje"),
+        ("jawu ji", "ontem", "ontem"), ("barogwato", "amanhã", "amanhã"),
+    ]),
+    ("Casa e comida", [
+        ("bai", "casa", "casa"), ("joru", "fogo", "fogo"), ("jeredudu", "fumaça", "fumaça"), ("jorugudu", "cinza", "cinza"),
+        ("kodu", "carne", "carne"), ("jukudu", "farinha de mandioca", "farinha"), ("ta kudu", "sal", "sal"),
+    ]),
+    ("O que eu sinto", [
+        ("jekare", "alegria", "alegria"), ("maekodugodu", "tristeza", "tristeza"), ("pagudu", "medo", "medo"),
+        ("boekori", "raiva", "raiva"), ("kuroro", "fome, sede", "fome"), ("nudu", "sono", "sono"),
+    ]),
+    ("Como é?", [
+        ("kurirewu", "grande", "grande"), ("pirogo", "pequeno", "pequeno"), ("aidugiri", "bonito, bom", "bonito"),
+        ("ururewu", "quente", "quente"),
+    ]),
     ("Outras palavras", [
-        ("bataru", "palavra, língua", "palavra"), ("aidugiri", "bonito, bom", "bonito"), ("ema", "sim", "sim"),
-        ("barogwato", "amanhã", "amanhã"),
+        ("bataru", "palavra, língua", "palavra"), ("ema", "sim", "sim"), ("kuruga", "lagoa", "lagoa"),
+        ("kugaru", "areia", "areia"), ("ri", "pedra, morro", "pedra"),
     ]),
 ]
 CORPO = [  # forma do Dicionário (revisão de 16/12/2026; antes: formas com i- dos textos de Coqueiro)
     ("aora", "cabeça", "cabeça"), ("jeri", "testa", "testa"), ("joku", "olho", "olho"), ("eno", "nariz", "nariz"),
     ("kanao", "ombro", "ombro"), ("kana", "braço", "braço"), ("iera", "mão", "mão"), ("kubaru", "barriga", "barriga"),
-    ("pogora", "perna", "perna"), ("bure", "pé", "pé"),
+    ("pogora", "perna", "perna"), ("bure", "pé", "pé"), ("bia", "orelha", "orelha"), ("okwa", "boca, lábio", "boca"),
+    ("eru", "língua", "língua"), ("itoru", "pescoço", "pescoço"), ("ao", "cabelo", "cabelo"), ("inogi", "unha", "unha"),
+    ("pogodao", "joelho", "joelho"), ("bapo", "coração", "coração"),
 ]
 
 
@@ -111,9 +135,36 @@ def dicionario():
     d = {}
     with open(os.path.join(RAIZ, "data", "dictionary.tsv"), encoding="utf-8") as f:
         for r in csv.DictReader(f, delimiter="\t"):
-            cabeca = r["entry"].strip().split(" ")[0]
-            d.setdefault(cabeca, []).append(r["definition"].lower())
+            entrada = r["entry"].strip()
+            cabeca = entrada.split(" ")[0]
+            inteira = re.sub(r"\s*\(.*$", "", entrada)  # entrada sem o que vem entre parênteses
+            for k in {cabeca, inteira}:
+                d.setdefault(k, []).append(r["definition"].lower())
     return d
+
+
+def audios(D_ids):
+    """Escolhe uma gravação do dicionário para cada palavra, pelo manifest (entrada certa, sentido certo).
+    Prefere o arquivo sem sufixo de falante. Devolve {palavra: nome do arquivo em data/audio}."""
+    rows = {}
+    with open(os.path.join(RAIZ, "data", "dictionary.tsv"), encoding="utf-8") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            rows[r["id"]] = r
+    man = []
+    with open(os.path.join(RAIZ, "data", "audio", "manifest.tsv"), encoding="utf-8") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            if r.get("consent", "").strip() == "approved" and r["entry_id"] in rows:
+                man.append(r)
+    escolha = {}
+    for palavra, chave in D_ids:
+        cands = []
+        for m in man:
+            e = rows[m["entry_id"]]
+            if re.sub(r"\s*\(.*$", "", e["entry"].strip()) == palavra and chave in e["definition"].lower():
+                cands.append(m["file"])
+        if cands:
+            escolha[palavra] = sorted(cands, key=lambda a: ("__" in a, a))[0]
+    return escolha
 
 
 def contorno(src, dst, objeto=False, tam=900):
@@ -184,6 +235,23 @@ def main():
                 faltas.append((nome, p))
         glossario.append({"grupo": nome, "palavras": ok})
 
+    # áudios do dicionário (só gravações aprovadas, do sentido certo)
+    pedidos = [(x["palavra"], x["pt"].split(",")[0].split(" ")[0].lower()) for x in desenhos]
+    for g in GLOSSARIO + [("Corpo", CORPO)]:
+        pedidos += [(p, chave) for p, pt, chave in g[1]]
+    pedidos += [("i", "árvore")]
+    som = audios(pedidos)
+    os.makedirs(os.path.join(SAIDA, "audio"), exist_ok=True)
+    import shutil
+    for palavra, arq in som.items():
+        shutil.copyfile(os.path.join(RAIZ, "data", "audio", arq), os.path.join(SAIDA, "audio", palavra.replace(" ", "_") + ".webm"))
+    caminho_som = lambda p: f"caderno/audio/{p.replace(' ', '_')}.webm" if p in som else ""
+    for x in desenhos + alfabeto:
+        x["audio"] = caminho_som(x["palavra"])
+    for g in glossario:
+        for x in g["palavras"]:
+            x["audio"] = caminho_som(x["palavra"])
+
     with open(os.path.join(SAIDA, "caderno-dados.js"), "w", encoding="utf-8") as f:
         f.write("// Caderno de atividades Bororo: palavras com desenho, alfabeto para cobrir e glossário.\n")
         f.write("// Caminhos a partir de static/atividades/. Gerado por scripts/atividades/gerar_caderno.py:\n")
@@ -204,6 +272,7 @@ def main():
                     src = png
                 contorno(src, os.path.join(ATIV, x["contorno"]), objeto=objeto)
 
+    print(f"{len(som)} áudios:", ", ".join(f"{k}<-{v}" for k, v in sorted(som.items())))
     print(f"{len(desenhos)} desenhos, {sum(len(g['palavras']) for g in glossario)} palavras no glossário")
     for f in faltas:
         print("FORA (não confere no dicionário):", f)
