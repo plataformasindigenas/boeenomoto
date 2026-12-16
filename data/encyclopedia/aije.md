@@ -45,7 +45,7 @@ resumo é o seguinte. O Bororo **Rubugu**, do subclã dos **Paiwoe Cebegiwuge**,
 vez um interessante animalzinho, que levou para a própria casa e começou a criar numa
 pequena vasilha de água. Crescendo ele, o vaso tornava-se insuficiente e devia amiúde ser
 substituído por outros maiores. Cada vez que o renovava, Rubugu dizia: **Aijedo aki inai!**,
-'Faze-te rosto de onça para mim', isto é, 'Transforma-te em coisa extraordinária para mim'.
+'Transforma-te em coisa extraordinária para mim'.
 
 Adquirindo o aije proporções assustadoras, **Baitogogo**, do clã dos **Aroroe**, achou
 conveniente reservar-se a propriedade do animal, alegando não terem os **Paiwoe** enfeites e
