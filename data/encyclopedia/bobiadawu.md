@@ -17,6 +17,6 @@ see_also:
 
 **Bobiadawu** ('vegetal semelhante a penugem, usado às vezes como brinco'; de **bo**, penugem, e
 **biadawu**, brinco) — variedade de araruta cujas flores brancas são às vezes usadas como
-[[boe-e-viadawu|boe e-viadawu]], brinco dos bororo.
+[[boe-e-viadawu|boe e-viadawu]], brinco dos Bororo.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 280.

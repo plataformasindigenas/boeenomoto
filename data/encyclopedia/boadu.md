@@ -18,7 +18,7 @@ see_also:
 ---
 
 **Boadu** ('ação que exige espaço', de [[boa]]) — brinquedo, passeio, caçada: *noge kugure
-e-woadu nure pobo-to* 'os meninos brincam no rio'; *barogwato boe e-woadu mode* 'os bororo irão
+e-woadu nure pobo-to* 'os meninos brincam no rio'; *barogwato boe e-woadu mode* 'os Bororo irão
 caçar amanhã'.
 
 A índole jovial, comunicativa e alegre dos Bororo manifesta-se com frequência em jogos e

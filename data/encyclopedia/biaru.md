@@ -20,7 +20,7 @@ quietude, cautela, precaução, prudência: *ta-merudo biaru t'abo* 'caminhai co
 - **biarudo** — agir com prudência, fazer com cautela: *ta-mode ta-wadaru biarudo* 'falareis com
   prudência';
 - **biarudodu** — feito com prudência: *a-meru biarudodu t'abo ma, boe e-mearudu modu ka-re a-tu-ji*
-  'se saíres com prudência, os bororo não escutarão teus passos';
+  'se saíres com prudência, os Bororo não escutarão teus passos';
 - **biarureu** — o cauteloso, o quieto, o solitário.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 273.

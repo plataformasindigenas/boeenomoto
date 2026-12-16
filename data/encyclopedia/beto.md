@@ -13,7 +13,7 @@ see_also:
 - boe-ekudawu
 ---
 
-**Beto** — tipo de [[boe-ekudawu|boe e-kudawu]], esteira dos bororo.
+**Beto** — tipo de [[boe-ekudawu|boe e-kudawu]], esteira dos Bororo.
 
 - **beto atugoreu** — outro tipo de esteira;
 - **beto j'areu** — saco para dormir trançado com broto de palmeiras;

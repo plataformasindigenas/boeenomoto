@@ -17,6 +17,6 @@ see_also:
 **Boe bo** ('rachadura', isto é, travessia de uma localidade com a própria pessoa) — chegada pela
 primeira vez: *i-nure boe bo Kejari kae* 'cheguei pela primeira vez à aldeia de Kejari'.
 
-**Boe bo** — tipo de [[boe-e-pemegadodu|boe e-pemegadodu]], pintura do corpo dos bororo.
+**Boe bo** — tipo de [[boe-e-pemegadodu|boe e-pemegadodu]], pintura do corpo dos Bororo.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 297.

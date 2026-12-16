@@ -13,10 +13,10 @@ references:
 see_also: []
 ---
 
-**Boe e-ke roia** ('canto dos bororo feito com a boca') — canto bororo, indistintamente (ver *rao*,
+**Boe e-ke roia** ('canto dos Bororo feito com a boca') — canto bororo, indistintamente (ver *rao*,
 canto).
 
-**Boe e-ke roia ko** ('canto dos bororo que é como o seu alimento') — execução de um canto,
+**Boe e-ke roia ko** ('canto dos Bororo que é como o seu alimento') — execução de um canto,
 indistintamente.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 334.

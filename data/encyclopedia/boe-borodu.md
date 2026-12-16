@@ -13,7 +13,7 @@ see_also: []
 ---
 
 **Boe borodu** ('coisa calma') — calma do tempo, sereno, sossego, calma: *boe borodu nure* 'o tempo
-está se acalmando'; *boe e-rugodu-re pui, mare boe borodu mode* 'os bororo discutiram entre si, mas
+está se acalmando'; *boe e-rugodu-re pui, mare boe borodu mode* 'os Bororo discutiram entre si, mas
 se acalmarão'.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 297.

@@ -30,7 +30,7 @@ prática mecânica para provocá-lo, embora às vezes se usem raízes finas de v
 remédio da ema.
 
 - **bearido** — fazer vomitar, excitar o vômito: *beo uke jorubo koia, boe e-re eto-vearido boe
-  cogodu t'abo* 'os bororo provocam o vômito com uma raizinha, ao anoitecer';
+  cogodu t'abo* 'os Bororo provocam o vômito com uma raizinha, ao anoitecer';
 - **bearidodu** — feito vomitar: *ako-vearidodu keje a-kuri pemega mode* 'se vomitares te sentirás
   melhor';
 - **bearigodu** — vômito iminente: *i-kuri kugudugodu, ito-vearigodu nure* 'estou enjoado e tenho

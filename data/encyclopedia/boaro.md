@@ -13,7 +13,7 @@ see_also:
 - boe-e-viadawu
 ---
 
-**Boaro** — tipo de [[boe-e-viadawu|boe e-viadawu]], brinco dos bororo.
+**Boaro** — tipo de [[boe-e-viadawu|boe e-viadawu]], brinco dos Bororo.
 
 **Boaro j'areu u-tugo** — tipo de **tugo**, flecha.
 

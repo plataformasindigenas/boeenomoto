@@ -22,7 +22,7 @@ chamado também [[cijiji]].
 haverá nenhuma morte nem desgraça, mas também de que a caçada não terá bom êxito. Isso se deduz da
 etimologia popular da forma **bika** (**bi**, morte; **ka**, negação): não haverá mortes, nem entre
 os caçadores nem entre a caça. Quando, ao contrário, o anu-branco canta *cijiji*, tudo correrá
-melhor. Para outros fenômenos de bom ou mau agouro, ver *boe e-mearudae*, superstições dos bororo.
+melhor. Para outros fenômenos de bom ou mau agouro, ver *boe e-mearudae*, crenças dos Bororo.
 
 **Bika joku** ('olho de anu-branco') — designação: 1. do olho do anu-branco; 2. do planeta Marte,
 vermelho como o olho do anu-branco.

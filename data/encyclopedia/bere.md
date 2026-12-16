@@ -22,7 +22,7 @@ see_also:
 - **beregodudo** — fazer ferver; **beregodugodu** — estar para ferver: *"Ak-aiwodo pobo beregodu du
   bogai." "Kodomai: beregodugodu nure"* '"Olha se a água está fervendo." "Ainda não, mas está para
   ferver"'; **beregodureu** — aquilo que ferve;
-- **bereboe** — designação genérica de sopa (ver [[boe-eke|boe e-ke]], alimento dos bororo);
+- **bereboe** — designação genérica de sopa (ver [[boe-eke|boe e-ke]], alimento dos Bororo);
 - **berereu** — aquilo que está em ebulição.
 
 **Beredu** — calor; cor vermelha do rosto: *a-veredu remawu nure* 'tens mesmo boa saúde'; *boeru nure

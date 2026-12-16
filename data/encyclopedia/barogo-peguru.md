@@ -14,7 +14,7 @@ see_also:
 - barogo
 ---
 
-**Barogo peguru** ('verme semelhante ao intestino dos mamíferos') — minhoca. Os índios usam-na como
+**Barogo peguru** ('verme semelhante ao intestino dos mamíferos') — minhoca. Os indígenas usam-na como
 isca para a pesca.
 
 **Barogo pegurureu** ('verme semelhante à minhoca') — designação genérica dos vermes parasitas dos

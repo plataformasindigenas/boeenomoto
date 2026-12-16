@@ -19,7 +19,7 @@ see_also:
 
 1. das orelhas. *"A-te bie i-wadaru-ji." "U, i-mode bie"* '"Refere à tua mãe as minhas palavras."
    "Sim, referirei"'; *"Kodiba ta-ga-re i-vie?"* '"Por que não me avisastes?"'; *i-mode ta-vie ki
-   boe e-ro-i boe epa to duji* 'informar-vos-ei minuciosamente daquilo que os bororo fizeram na roça';
+   boe e-ro-i boe epa to duji* 'informar-vos-ei minuciosamente daquilo que os Bororo fizeram na roça';
 2. de certa fruta semelhante a orelhas penduradas: jenipapos. O nome se justifica porque essas
    frutas, presas aos galhos sem folhas, parecem orelhas pendentes dos ramos;
 3. de várias relações de parentesco, correspondentes às expressões **imedu rogu** e **aredu rogu**

@@ -17,7 +17,7 @@ relação a seres inanimados.
 
 - **beragadu** — inferioridade, má qualidade;
 - **beragadureu**, **beragareu** — aquilo que é de pouco valor, de qualidade inferior; o ruim: *a-re
-  pago-roe makado; mare boe beragareu awadu* 'trouxeste muitas coisas aos bororo, mas somente objetos
+  pago-roe makado; mare boe beragareu awadu* 'trouxeste muitas coisas aos Bororo, mas somente objetos
   de pouco valor'.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 268.

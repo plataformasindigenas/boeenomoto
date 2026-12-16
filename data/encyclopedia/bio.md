@@ -22,7 +22,7 @@ see_also:
 **Bio** ('morte' + sufixo possessivo) — assassínio, homicídio, acidente, desgraça.
 
 A forma encerra o conceito de assassínio na mais ampla acepção. Segundo os autores, o estudo das
-lendas mostra que a prática ocorria nas mais variadas ocasiões, até entre parentes próximos. A morte
+narrativas tradicionais mostra que a prática ocorria nas mais variadas ocasiões, até entre parentes próximos. A morte
 da pessoa odiada podia ser obtida por meios violentos — sempre com disfarce e traição: flechadas,
 cacetadas, punhaladas, a ponta do arco usada como lança, sufocamento durante o sono — ou por meios
 lentos e incruentos, recorrendo a algum [[erubo]], muito temido pelos Bororo.

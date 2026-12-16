@@ -12,10 +12,10 @@ references:
 see_also: []
 ---
 
-**Bica** — grito, brado. Indica a vozeria dos índios durante uma caçada, depois de descobrirem a
+**Bica** — grito, brado. Indica a vozeria dos indígenas durante uma caçada, depois de descobrirem a
 caça, para acuá-la e matá-la; corresponderia ao português "pega!".
 
-- **bicado** — gritar, bradar: *boe e-re bicado adugo rekoda-ji* 'os bororo gritaram atrás do jaguar
+- **bicado** — gritar, bradar: *boe e-re bicado adugo rekoda-ji* 'os Bororo gritaram atrás do jaguar
   que fugia'.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 273.

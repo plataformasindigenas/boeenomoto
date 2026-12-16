@@ -14,7 +14,7 @@ see_also:
 - bato-2
 ---
 
-**Bato** — exploração: *boe e-re itura bato* 'os bororo exploraram a floresta'.
+**Bato** — exploração: *boe e-re itura bato* 'os Bororo exploraram a floresta'.
 
 - **batodu** — exploração: *tago-e batodu mode pobo-ji* 'explorareis o rio';
 - **batodureu** — aquilo que foi explorado, visitado.
