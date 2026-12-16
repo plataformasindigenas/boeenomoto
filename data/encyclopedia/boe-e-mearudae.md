@@ -2,7 +2,7 @@
 id: boe-e-mearudae
 title: Boe e-mearudae
 variants: []
-abstract: Crença, superstição — práticas para afastar a chuva, presságios de caça e pesca e outras crenças
+abstract: Crença, crendice — práticas para afastar a chuva, presságios de caça e pesca e outras crenças
   registradas na Enciclopédia Bororo.
 categories:
 - cosmologia
@@ -18,7 +18,7 @@ see_also:
 - jirie-aroe
 ---
 
-**Boe e-mearudae** ('pensamento dos bororo') — crença, superstição, crendice.
+**Boe e-mearudae** ('pensamento dos Bororo') — crença, crendice.
 
 Segundo os autores, toda a vida bororo é entremeada de pequenas crenças desse tipo, algumas citadas
 em outros verbetes. O desejo de conhecer o futuro, de ter êxito nas caçadas e pescarias, de se

@@ -18,7 +18,7 @@ see_also:
 - boe-e-iadadawu
 ---
 
-**Boe e-kana kajejewu** ('adorno que está ao redor dos braços dos bororo') — designação genérica de
+**Boe e-kana kajejewu** ('adorno que está ao redor dos braços dos Bororo') — designação genérica de
 qualquer bracelete. Os principais são:
 
 1. **Adugo o** ('cauda de jaguar') — tirinha de pele de cauda de jaguar com dois atilhos; do meio
@@ -36,7 +36,7 @@ qualquer bracelete. Os principais são:
    ararapiranga e brancas de **kuje**, mutum. Subclã dos Baado Jebage Cobugiwuge Cobugiwuge. Há
    outros tipos semelhantes, com pequenas variantes nas penas, que mudam o subclã possuidor. Ver
    [[bakaraia]].
-5. **Boe e-ido kajejewu kiogoaro** ('tufo de penas usado pelos bororo ao redor dos braços') — tufo de
+5. **Boe e-ido kajejewu kiogoaro** ('tufo de penas usado pelos Bororo ao redor dos braços') — tufo de
    penas e plumas que normalmente enfeita o occipício, mas que também pode servir de bracelete,
    recebendo então este nome. Pertence a vários clãs e subclãs, conforme a qualidade e a cor das penas.
 6. **Itogwareu** ('bracelete de penas dispostas como pecíolos de palmeira presos ao estipe') — cordel

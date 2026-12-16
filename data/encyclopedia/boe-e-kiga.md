@@ -21,7 +21,7 @@ see_also:
 - akiri
 ---
 
-**Boe e-kiga** ('chifre dos bororo') — designação genérica dos adornos da cabeça usados como pregos
+**Boe e-kiga** ('chifre dos Bororo') — designação genérica dos adornos da cabeça usados como pregos
 nos cabelos. São numerosíssimos, variados, belos e delicados, com comprimento de cerca de 30 cm,
 como o **peku**, a cerca de 2 m, como o **itira akiri**. A parte essencial é uma vareta — de estipe de
 palmeira, de taquarinha ou, em certos casos, de osso — sobre a qual se colam, amarram e adaptam penas

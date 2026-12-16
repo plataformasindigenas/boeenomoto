@@ -36,14 +36,14 @@ Os principais tipos, em geral acompanhados de canto e instrumentos, estão descr
 representações (ver [[aroe-etawujedu]]) e em outras cerimônias, como a **ipare e-reru**, dança dos
 moços. As danças são numerosíssimas e quase sempre coletivas: em regra, em movimento circular, com os
 dançarinos em fila indiana; se as mulheres participam, alternam-se com os homens. Há também, em
-pequeno número, danças individuais de um índio que toca o **bapo**, maracá, ou o **ika** ou o
+pequeno número, danças individuais de um indígena que toca o **bapo**, maracá, ou o **ika** ou o
 **pana**, instrumentos de sopro, e danças de pares, como na festa [[barege-e-kedodu|barege
 e-kedodu]].
 
 ## Lugar das danças
 
 Conforme a ocasião, dança-se na aldeia, dentro ou fora do **bororo**, pátio diante do **bai mana
-gejewu**, choupana central, ou em qualquer lugar preparado fora da aldeia, sobretudo nas caçadas.
+gejewu**, casa central, ou em qualquer lugar preparado fora da aldeia, sobretudo nas caçadas.
 Quando a dança é vedada a mulheres e crianças, o **bororo** é fechado por uma cerca de folhas de
 palmeira (ver [[boe-ewa]], aldeia bororo).
 

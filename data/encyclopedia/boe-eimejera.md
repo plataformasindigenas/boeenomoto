@@ -24,7 +24,7 @@ see_also:
 - boe-ewa
 ---
 
-**Boe e-imejera** ('chefe dos bororo') — chefe de uma aldeia bororo. Plural **boe e-imejerage**.
+**Boe e-imejera** ('chefe dos Bororo') — chefe de uma aldeia bororo. Plural **boe e-imejerage**.
 
 ## Preliminares
 
@@ -112,7 +112,7 @@ Cebegiwuge.
 
 Quando um grupo combina uma caçada, ao entardecer da véspera pede a um Iwagudu-dogedu que convide o
 chefe a proclamá-la. O mensageiro vai à casa dos Baado Jebage Cobugiwuge, põe a mão sobre a cabeça
-do chefe e diz: "Manda os bororo buscar antas, queixadas, caititus e tamanduás, lá na grande mata.
+do chefe e diz: "Manda os Bororo buscar antas, queixadas, caititus e tamanduás, lá na grande mata.
 Eles depois receberão, como comida e bebida, canjica, bolos de farinha de milho, cocos e vinho de
 palmeiras." O chefe repete em voz alta e solene as mesmas palavras e termina com o bom augúrio: "Os
 bororo voltem da caçada carregados de animais." Um *wo* fortíssimo manifesta a alegria de todos. À

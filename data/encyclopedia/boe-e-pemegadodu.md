@@ -66,8 +66,8 @@ representações (**aroe e-tawujedu**):
 - **aroe eceba-doge e'dugo** — pintura dos Gaviões-Reais (ver [[aroe-ecebadoge-aroe]]);
 - **Bakororo-doge e'dugo** — pintura das Almas de Bakororo e companheiro, e também dos Antepassados
   Gêmeos **Bakororo-doge** (ver [[bakororodoge-aroe]]);
-- **barae e-imejera** ('chefe dos civilizados') — pintura introduzida depois do contato com os
-  civilizados, talvez imitando as rendas das roupas de algum governador dos tempos coloniais (ver
+- **barae e-imejera** ('chefe dos não indígenas') — pintura introduzida depois do contato com os
+  não indígenas, talvez imitando as rendas das roupas de algum governador dos tempos coloniais (ver
   [[baraedu]]): o corpo todo coberto de pasta de urucum; ao redor do pescoço, até as clavículas, uma
   gorjeira preta de pó de carvão, bordada por uma larga listra de penugem branca; mãos, a partir da
   metade dos antebraços, e pés, a partir da metade das pernas, pintados de preto com bordas de penugem

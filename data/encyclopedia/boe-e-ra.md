@@ -20,7 +20,7 @@ see_also:
 sepultura definitiva na água, ver **aroe j'aro**, cesta funerária.
 
 A palavra designa globalmente os ossos do esqueleto humano. A nomenclatura bororo do esqueleto é
-bastante exata e completa, certamente porque as cerimônias fúnebres obrigam os índios a manipular,
+bastante exata e completa, certamente porque as cerimônias fúnebres obrigam os indígenas a manipular,
 ver e observar todos os ossos do morto (ver [[itaga]]). Ver também [[iwu]], corpo humano.
 
 ## Cabeça

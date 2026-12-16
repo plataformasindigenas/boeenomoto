@@ -19,19 +19,19 @@ see_also:
 - bakaraia
 ---
 
-**Boe e-kuie** ('colar dos bororo') — designação genérica de qualquer adorno usado como colar.
+**Boe e-kuie** ('colar dos Bororo') — designação genérica de qualquer adorno usado como colar.
 
 ## Preliminares
 
 Os colares bororo são numerosíssimos e, em geral, de fabricação esmerada. Steinen (1897) afirma ter
-visto colares de dentes humanos tirados de inimigos não indígenas e até maxilares de brancos, e os
+visto colares de dentes humanos tirados de inimigos não indígenas e até maxilares de não indígenas, e os
 autores lhe dão razão nisso. Contestam, porém, que os pingentes de dentes de feras fossem usados para
 tornar alguém forte e ágil: os Bororo os usam apenas como enfeite ou, se de dentes de onça, também
 como lembrança de um parente morto.
 
 ## Colares de algodão
 
-- **akigu boe e-iadadawu** ('peça de algodão dentro da qual estão os bororo') — não é propriamente
+- **akigu boe e-iadadawu** ('peça de algodão dentro da qual estão os Bororo') — não é propriamente
   um colar: são dois feixes de cordéis usados a tiracolo nos dois ombros, cruzando-se no peito e nas
   costas; nos cruzamentos há um **kigudu**, franja de fios de algodão, e às vezes um pequeno trançado
   de espinhos de ouriço e plumas. Cada cordel é feito assim: dois caniços de cerca de 5 cm de diâmetro
@@ -151,7 +151,7 @@ ossinhos de tartaruga. Comum a todos os clãs, usado por homens e mulheres.
   ararapiranga nas pontas e no meio e molhinhos de plumas vermelhas e amarelas de arara junto aos dois
   vértices superiores; preso ao pescoço por um cordel. Clã dos Baado Jebage Cobugiwuge
   [[boe-e-iadadawu|Boe E-iadadawuge]]. Ver [[bakaraia]];
-- **boe ek-enawu** ('enfeite dos bororo') — cordel coberto de penugem branca, com muitas plumas
+- **boe ek-enawu** ('enfeite dos Bororo') — cordel coberto de penugem branca, com muitas plumas
   amarelas e vermelhas de arara presas pela base; usa-se em par, como suspensório, como se segurasse o
   cinto. Subclã dos Bokodori Ecerae Cebegiwuge;
 - **iakomea** — espécie de peitoral retangular preso ao pescoço e amarrado à cintura por cordéis nos
