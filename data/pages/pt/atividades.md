@@ -5,9 +5,20 @@ nav: 2
 ---
 Jogos e propostas para aprender, praticar e compartilhar a **língua Bororo**, organizados em pastas por idade. Funcionam no computador e no celular.
 
+## Crianças de 5 e 6 anos
+
+Quatro atividades para **começar a escrever** em Bororo, todas com folha A4 para imprimir:
+
+- **Imi · Eu sou assim**: ficha com o nome da criança, a escola, a professora ou o professor, a mãe (*muga*) e o pai (*ogwa*), e um desenho de si mesma.
+- **Linhas para cobrir**: oito tipos de linha para cobrir com o dedo ou com o lápis.
+- **Alfabeto para cobrir e pintar**: as 17 letras, cada uma com uma palavra e um desenho para pintar.
+- **Pinte e escreva**: 26 desenhos da plataforma para pintar, com a primeira letra do nome em Bororo.
+
+[**Abrir a pasta Crianças de 5 e 6 anos** →](../atividades/5-6-anos/index.html)
+
 ## Crianças de 7 a 8 anos
 
-Dez atividades com o **alfabeto Bororo** (a b c d e g i j k m n o p r t u w):
+Doze atividades com o **alfabeto Bororo** (a b c d e g i j k m n o p r t u w):
 
 - **Alfabeto Bororo**: vídeo com música e uma palavra ilustrada para cada letra.
 - **Vogais e consoantes**: a palavra aparece só com as vogais ou só com as consoantes.
@@ -17,6 +28,8 @@ Dez atividades com o **alfabeto Bororo** (a b c d e g i j k m n o p r t u w):
 - **Jogo da memória**: fotos de animais e palavras em Bororo, para 1 ou 2 jogadores.
 - **Plantas em Bororo**: olhe a foto e descubra o nome da planta; jogo da memória e folha para ligar foto e nome.
 - **Cores em Bororo**: veja a cor ou o padrão e escolha a palavra; ficha para imprimir e pintar.
+- **Caderno de exercícios**: escreva o nome, marque a correta, circule, ligue, enumere, complete as vogais, conte as letras, escreva em Bororo e desenhe; folha A4 com gabarito.
+- **Caderno de palavras**: cerca de 100 palavras em Bororo por tema, para consultar ou imprimir.
 - **Palavras cruzadas** e **caça-palavras**: natureza e animais, corpo humano e cores.
 
 [**Abrir a pasta Crianças de 7 a 8 anos** →](../atividades/7-8-anos/index.html)

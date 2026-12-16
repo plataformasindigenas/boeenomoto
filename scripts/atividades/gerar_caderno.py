@@ -1,0 +1,207 @@
+#!/usr/bin/env python3
+"""Gera os dados e os desenhos de contorno do "Caderno de atividades" Bororo.
+
+Modelo de atividades: caderno de palavras da língua Terena (professora Tati). Do caderno Terena veio
+só o formato das atividades (escreva o nome, marque a correta, ligue, circule, enumere, complete as
+letras, conte as letras, para desenhar, para colorir, linhas básicas, alfabeto para cobrir, ficha
+"eu sou"). Palavras, desenhos e letras são só do Boe Eno Moto (regra: não misturar os povos).
+
+Saídas:
+  static/atividades/caderno/caderno-dados.js   (palavras com desenho, alfabeto para cobrir, glossário)
+  static/atividades/caderno/contornos/*.png    (desenhos para pintar, tirados das aquarelas e dos objetos)
+
+Cada palavra do glossário é conferida em data/dictionary.tsv (primeira palavra da entrada + uma
+palavra-chave do significado). Quem não passa fica de fora e aparece no relatório.
+As partes do corpo vêm da atividade "Partes do corpo" (formas possuídas com i-, fontes: Coqueiro e NT
+Bororo) e não são entradas do dicionário.
+
+Uso:  python3 scripts/atividades/gerar_caderno.py [--sem-contornos]
+Precisa de: opencv-python, numpy, rsvg-convert (só para os contornos).
+"""
+import csv, json, os, subprocess, sys, tempfile
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ATIV = os.path.join(RAIZ, "static", "atividades")
+SAIDA = os.path.join(ATIV, "caderno")
+
+# ---------------------------------------------------------------- palavras com desenho
+# caminho da imagem colorida a partir de static/atividades/
+AQUARELAS = [  # 7-8-anos/imagens (aquarelas da plataforma)
+    ("jugorewu", "porco", "animais"), ("raru", "folha", "natureza"), ("ke", "morcego", "animais"),
+    ("bako", "banana", "plantas"), ("kiwarewu", "rato", "animais"), ("buke", "tamanduá-bandeira", "animais"),
+    ("bace", "garça", "animais"), ("kidorewu", "sanhaço", "animais"), ("apodo", "tucano", "animais"),
+    ("uwai", "jacaré", "animais"), ("kawaru", "cavalo", "animais"), ("arigao", "cachorro", "animais"),
+    ("pari", "ema", "animais"), ("kuiada", "milho", "plantas"), ("baipororogu", "janela", "objetos"),
+    ("kudae", "roupa", "objetos"),
+]
+OBJETOS = [  # vogais-consoantes/img/objetos (desenhos provisórios; beto e buke/rede ficam de fora)
+    ("baiga", "arco"), ("tugo", "flecha"), ("kodorabo", "cesto redondo"), ("aria", "panela de barro"),
+    ("pori", "pote"), ("kaibori", "mão de pilão"), ("micira", "peneira"), ("baku", "abano, bandeja"),
+    ("kuiara", "espátula de mexer comida"), ("puduga", "pente"),
+]
+
+# ---------------------------------------------------------------- alfabeto para cobrir (5 e 6 anos)
+# letra -> palavra; "desenho" = tem contorno; sem desenho a criança desenha no quadro
+ALFABETO = [
+    ("a", "apodo"), ("b", "bako"), ("c", "bace"), ("d", "kuiada"), ("e", "ke"), ("g", "baipororogu"),
+    ("i", "i"), ("j", "jugorewu"), ("k", "kawaru"), ("m", "micira"), ("n", "nabure"), ("o", "pori"),
+    ("p", "pari"), ("r", "raru"), ("t", "tugo"), ("u", "uwai"), ("w", "kiwarewu"),
+]
+SEM_DESENHO = {"i": "árvore", "nabure": "arara-vermelha"}
+
+# ---------------------------------------------------------------- glossário (palavra, pt, chave no dicionário)
+GLOSSARIO = [
+    ("Animais", [
+        ("adugo", "onça-pintada", "onça"), ("ki", "anta", "anta"), ("jui", "caititu", "caititu"),
+        ("jugo", "queixada", "queixada"), ("akiwa", "capivara", "capivara"), ("kudobo", "quati", "quati"),
+        ("buke", "tamanduá-bandeira", "tamanduá"), ("enokuri", "tatu-bola", "tatu"), ("uwai", "jacaré", "jacaré"),
+        ("pari", "ema", "ema"), ("mea", "cutia", "cutia"), ("nabure", "arara-vermelha", "arara"),
+        ("okwa", "lobinho", "lobinho"), ("rie", "lobo-guará", "lobo"), ("irui", "sinimbu", "sinimbu"),
+        ("ciwaje", "urubu-caçador", "urubu"), ("apu", "paca", "paca"), ("kodokodo", "caxinguelê", "caxinguelê"),
+        ("jugorewu", "porco", "porco"), ("ke", "morcego", "morcego"), ("kiwarewu", "rato", "rato"),
+        ("bace", "garça", "garça"), ("kidorewu", "sanhaço", "sanhaço"), ("apodo", "tucano", "tucano"),
+        ("kawaru", "cavalo", "cavalo"), ("arigao", "cachorro", "cachorro"),
+    ]),
+    ("Objetos", [
+        ("baiga", "arco", "arco"), ("tugo", "flecha", "flecha"), ("kodorabo", "cesto redondo", "cesto"),
+        ("aria", "panela", "panela"), ("pori", "pote", "pote"), ("kaibori", "mão de pilão", "pilão"),
+        ("micira", "peneira", "peneira"), ("baku", "abano, bandeja", "bandeja"),
+        ("kuiara", "espátula de mexer comida", "espátula"), ("puduga", "pente", "pente"),
+        ("bapera", "papel, livro, caderno", "papel"), ("kudae", "roupa", "roupa"),
+        ("baipororogu", "janela", "janela"),
+    ]),
+    ("Natureza", [
+        ("meri", "sol", "sol"), ("bubutu", "chuva", "chuva"), ("bakuru", "vento", "vento"),
+        ("pobo", "água, rio", "água"), ("itura", "mata", "mata"), ("moto", "terra, chão", "terra"),
+        ("raru", "folha", "folha"), ("i", "árvore", "árvore"),
+    ]),
+    ("Plantas e alimentos", [
+        ("kuiada", "milho", "milho"), ("bako", "banana", "banana"), ("tugogo", "buritirana", "buritirana"),
+        ("nonogo", "urucum", "urucu"), ("bie", "jenipapo", "jenipapo"), ("bato", "mangaba", "mangaba"),
+        ("eka", "mutamba", "mutamba"), ("boko", "marmelada-preta", "marmelada"), ("pora", "aguapé", "aguapé"),
+    ]),
+    ("Lugares", [
+        ("boepa", "roça", "roça"), ("wororo", "pátio, aldeia", "pátio"), ("ba", "aldeia", "aldeia"),
+    ]),
+    ("Pessoas e família", [
+        ("imi", "eu", "eu"), ("muga", "mãe", "mãe"), ("ogwa", "pai", "pai"), ("wobe", "família, povo", "família"),
+        ("imedu", "homem", "homem"),
+    ]),
+    ("Fazer", [
+        ("roredu", "brincar", "brincar"), ("ragodu", "cantar", "cantar"), ("wogu", "pescar", "pescar"),
+        ("okwage", "comer, comida", "comer"), ("aiwo", "olhar, ver", "olhar"),
+    ]),
+    ("Cores", [
+        ("kigadurewu", "branco", "branco"), ("corewu", "preto", "preto"), ("kujagurewu", "vermelho", "vermelho"),
+        ("ekurewu", "amarelo", "amarelo"), ("kaworurewu", "azul, verde", "azul"), ("kagorirewu", "roxo", "roxo"),
+        ("atugorewu", "pintado, malhado", "malhado"),
+    ]),
+    ("Outras palavras", [
+        ("bataru", "palavra, língua", "palavra"), ("aidugiri", "bonito, bom", "bonito"), ("ema", "sim", "sim"),
+        ("barogwato", "amanhã", "amanhã"),
+    ]),
+]
+CORPO = [  # da atividade Partes do corpo (validação em atividades/partes-do-corpo-fontes.md)
+    ("itaora", "minha cabeça"), ("ieri", "minha testa"), ("ioku", "meu olho"), ("ikeno", "meu nariz"),
+    ("ikanaora", "meu ombro"), ("ikana", "meu braço"), ("ikera", "minha mão"), ("ikuri", "minha barriga"),
+    ("ipogora", "minha perna"), ("iwure", "meu pé"),
+]
+
+
+def dicionario():
+    d = {}
+    with open(os.path.join(RAIZ, "data", "dictionary.tsv"), encoding="utf-8") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            cabeca = r["entry"].strip().split(" ")[0]
+            d.setdefault(cabeca, []).append(r["definition"].lower())
+    return d
+
+
+def contorno(src, dst, objeto=False, tam=900):
+    import cv2, numpy as np
+    im = cv2.imread(src)
+    h, w = im.shape[:2]
+    s = tam / max(h, w)
+    im = cv2.resize(im, (int(w * s), int(h * s)), interpolation=cv2.INTER_AREA)
+    g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
+    d = cv2.divide(g, cv2.GaussianBlur(g, (0, 0), 9), scale=255)
+    lab = cv2.cvtColor(im, cv2.COLOR_BGR2LAB)
+    if objeto:
+        bordas = cv2.Canny(cv2.GaussianBlur(lab, (0, 0), 1.5), 25, 60)
+        linha = (d < 185).astype(np.uint8) * 255
+    else:
+        bordas = cv2.Canny(cv2.GaussianBlur(lab, (0, 0), 2.2), 30, 70)
+        linha = (d < 205).astype(np.uint8) * 255
+    linha = cv2.bitwise_or(linha, bordas)
+    n, rot, est, _ = cv2.connectedComponentsWithStats(linha, 8)
+    manter = np.isin(rot, [i for i in range(1, n) if est[i, 4] >= 40])
+    traco = cv2.dilate((manter * 255).astype(np.uint8), np.ones((3, 3) if objeto else (2, 2), np.uint8))
+    ys, xs = np.where(traco > 0)
+    m = 30
+    traco = traco[max(0, ys.min() - m):ys.max() + m, max(0, xs.min() - m):xs.max() + m]
+    out = cv2.GaussianBlur(255 - traco, (0, 0), 0.7)
+    out = (out // 32 * 32 + (out >= 224) * 31).astype(np.uint8)  # poucos tons de cinza: arquivo menor
+    cv2.imwrite(dst, out, [cv2.IMWRITE_PNG_COMPRESSION, 9])
+
+
+def main():
+    D = dicionario()
+    faltas = []
+    desenhos = []
+    for p, pt, grupo in AQUARELAS:
+        desenhos.append({"palavra": p, "pt": pt, "grupo": grupo, "cor": f"7-8-anos/imagens/{p}.jpg",
+                         "contorno": f"caderno/contornos/{p}.png"})
+    for p, pt in OBJETOS:
+        desenhos.append({"palavra": p, "pt": pt, "grupo": "objetos", "cor": f"vogais-consoantes/img/objetos/{p}.svg",
+                         "contorno": f"caderno/contornos/{p}.png"})
+    for x in desenhos:
+        if x["palavra"] not in D:
+            faltas.append(("desenho", x["palavra"]))
+
+    por_palavra = {x["palavra"]: x for x in desenhos}
+    alfabeto = []
+    for letra, p in ALFABETO:
+        x = por_palavra.get(p)
+        alfabeto.append({"letra": letra, "palavra": p, "pt": x["pt"] if x else SEM_DESENHO[p],
+                         "contorno": x["contorno"] if x else ""})
+
+    glossario = []
+    for nome, itens in GLOSSARIO:
+        ok = []
+        for p, pt, chave in itens:
+            defs = D.get(p, [])
+            if any(chave.lower() in d for d in defs):
+                ok.append({"palavra": p, "pt": pt})
+            else:
+                faltas.append((nome, p))
+        glossario.append({"grupo": nome, "palavras": ok})
+    glossario.append({"grupo": "Meu corpo", "nota": "Partes do corpo são ditas com dono: i- = meu, minha.",
+                      "palavras": [{"palavra": p, "pt": pt} for p, pt in CORPO]})
+
+    with open(os.path.join(SAIDA, "caderno-dados.js"), "w", encoding="utf-8") as f:
+        f.write("// Caderno de atividades Bororo: palavras com desenho, alfabeto para cobrir e glossário.\n")
+        f.write("// Caminhos a partir de static/atividades/. Gerado por scripts/atividades/gerar_caderno.py:\n")
+        f.write("// edite o script, não este arquivo.\n")
+        for nome, val in (("CADERNO_DESENHOS", desenhos), ("CADERNO_ALFABETO", alfabeto),
+                          ("CADERNO_GLOSSARIO", glossario)):
+            f.write(f"window.{nome} = {json.dumps(val, ensure_ascii=False, indent=1)};\n")
+
+    if "--sem-contornos" not in sys.argv:
+        os.makedirs(os.path.join(SAIDA, "contornos"), exist_ok=True)
+        with tempfile.TemporaryDirectory() as tmp:
+            for x in desenhos:
+                src = os.path.join(ATIV, x["cor"])
+                objeto = src.endswith(".svg")
+                if objeto:
+                    png = os.path.join(tmp, x["palavra"] + ".png")
+                    subprocess.run(["rsvg-convert", "-w", "800", src, "-o", png], check=True)
+                    src = png
+                contorno(src, os.path.join(ATIV, x["contorno"]), objeto=objeto)
+
+    print(f"{len(desenhos)} desenhos, {sum(len(g['palavras']) for g in glossario)} palavras no glossário")
+    for f in faltas:
+        print("FORA (não confere no dicionário):", f)
+
+
+if __name__ == "__main__":
+    main()

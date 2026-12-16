@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinte e escreva · Atividades Bororo · Boe Eno Moto</title>
+<meta name="description" content="Desenhos da plataforma Boe Eno Moto para pintar na tela ou no papel, com a primeira letra do nome em Bororo e espaços para completar.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../../caderno/caderno.css?v=1">
+<style>
+  .miniaturas { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; margin: 0 0 16px; }
+  .miniaturas button { background: #fff; border: 3px solid #E4DDCB; border-radius: 12px; padding: 4px; cursor: pointer; aspect-ratio: 1; }
+  .miniaturas button[aria-pressed="true"] { border-color: var(--urucum); }
+  .miniaturas img { width: 100%; height: 100%; object-fit: contain; }
+  .pintar { display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; align-items: start; }
+  #tela { width: 100%; height: auto; background: #fff; border-radius: 12px; border: 2px solid #E4DDCB; cursor: crosshair; display: block; }
+  @media (max-width: 720px) { .pintar { grid-template-columns: 1fr; } }
+  @media print {
+    .ficha .pinta img { width: 100%; height: 100mm; object-fit: contain; display: block; margin: 2mm 0 4mm; }
+    .ficha .pinta { break-inside: avoid; margin-bottom: 4mm; }
+    .ficha .pinta .lacunas { font-size: 26pt; }
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../">← Crianças de 5 e 6 anos</a>
+  <p class="olho">PINTAR · ESCREVER</p>
+  <h1>Pinte e escreva</h1>
+  <p>Escolha um desenho, escolha uma cor e toque no desenho para pintar. Depois complete o nome em Bororo.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="miniaturas" id="mini"></div>
+  <section class="cartao-ativ">
+    <div class="pintar">
+      <div><canvas id="tela"></canvas></div>
+      <div>
+        <div class="paleta" id="paleta"></div>
+        <p><button class="btn" id="limpa" type="button">Apagar a pintura</button></p>
+        <p class="olho" style="margin-top:14px">COMPLETE O NOME EM BORORO</p>
+        <div class="letras-palavra" id="nome"></div>
+        <p class="retorno" id="ret"></p>
+        <p class="pt" id="dica"></p>
+        <div class="acoes" style="margin-top:14px">
+          <button class="btn" id="imp1" type="button">🖨 Este desenho</button>
+          <button class="btn principal" id="impTudo" type="button">🖨 Todos (2 por folha)</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <p class="nota">Os desenhos de contorno foram feitos a partir das aquarelas da pasta 7 a 8 anos e dos desenhos (provisórios) dos objetos.</p>
+</main>
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
+<script src="../../caderno/caderno-dados.js?v=1"></script>
+<script src="../../caderno/caderno.js?v=1"></script>
+<script>
+(function () {
+  const C = CADERNO, D = CADERNO_DESENHOS, esc = C.esc;
+  let atual = 0, pint = null;
+  C.$('#mini').innerHTML = D.map((x, i) => `<button type="button" data-i="${i}" aria-label="desenho ${i + 1}"><img src="${C.img(x.contorno)}" alt="" loading="lazy"></button>`).join('');
+  C.$('#mini').addEventListener('click', e => { const b = e.target.closest('button'); if (b) mostra(+b.dataset.i); });
+  let cor = C.CORES[1];
+  C.paleta(C.$('#paleta'), c => { cor = c; if (pint) pint.cor = c; });
+  C.$('#limpa').onclick = () => pint && pint.limpa();
+  function mostra(i) {
+    atual = i; const x = D[i];
+    C.$$('#mini button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i));
+    const velho = C.$('#tela'), novo = velho.cloneNode(false); velho.replaceWith(novo);
+    pint = C.pintura(novo, C.img(x.contorno)); pint.cor = cor;
+    C.$('#nome').innerHTML = [...x.palavra].map((l, k) => k === 0 ? `<span>${l}</span>` : `<input class="letra-falta" maxlength="1" data-resp="${l}" aria-label="letra ${k + 1}" autocomplete="off" autocapitalize="off">`).join('');
+    C.$('#dica').textContent = `Em português: ${x.pt}. A palavra tem ${x.palavra.length} letras.`;
+    C.$('#ret').textContent = '';
+  }
+  C.$('#nome').addEventListener('input', e => {
+    const t = C.$$('#nome input'), k = t.indexOf(e.target); if (e.target.value && t[k + 1]) t[k + 1].focus();
+    const ok = t.every(i => C.normal(i.value) === i.dataset.resp);
+    t.forEach(i => i.classList.toggle('certo', C.normal(i.value) === i.dataset.resp));
+    C.$('#ret').textContent = ok ? `Muito bem! ${D[atual].palavra}` : ''; C.$('#ret').classList.toggle('bom', ok);
+  });
+  const bloco = x => `<div class="pinta"><img src="${C.img(x.contorno)}" alt=""><p class="lacunas" style="margin:0">${x.palavra[0]} ${'_ '.repeat(x.palavra.length - 1)}</p></div>`;
+  const instr = 'Pinte o desenho e complete o nome em Bororo. A primeira letra já está escrita.';
+  C.$('#imp1').onclick = () => C.imprimir([C.folha('Pinte e escreva', instr, bloco(D[atual]))]);
+  C.$('#impTudo').onclick = () => { const f = []; for (let i = 0; i < D.length; i += 2) f.push(C.folha('Pinte e escreva', instr, D.slice(i, i + 2).map(bloco).join(''))); C.imprimir(f); };
+  mostra(0);
+})();
+</script>
+</body>
+</html>

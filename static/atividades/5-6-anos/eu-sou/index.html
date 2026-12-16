@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imi · Eu sou assim · Atividades Bororo · Boe Eno Moto</title>
+<meta name="description" content="Ficha para a criança escrever o próprio nome, a escola, a professora ou o professor, o nome da mãe e do pai, e desenhar a si mesma. Na tela e em folha A4.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../../caderno/caderno.css?v=1">
+<style>
+  .campos-eu { display: grid; gap: 14px; max-width: 640px; }
+  .campos-eu label { display: grid; gap: 2px; font-weight: 800; color: var(--cinza); font-size: 15px; }
+  .campos-eu label b { color: var(--urucum); font: 800 18px Georgia, serif; }
+  .retrato { aspect-ratio: 3/4; max-width: 360px; margin-top: 8px; }
+  @media print {
+    .ficha .eu p { margin: 0 0 1mm; font-weight: 800; font-size: 12pt; }
+    .ficha .eu p b { color: var(--urucum); font-family: Georgia, serif; }
+    .ficha .eu .linha-p { margin-bottom: 4mm; font: 700 14pt "Courier New", monospace; display: flex; align-items: flex-end; }
+    .ficha .eu .ret { border: 2px solid #999; border-radius: 4mm; height: 95mm; width: 75mm; overflow: hidden; }
+    .ficha .eu .ret img { width: 100%; height: 100%; object-fit: contain; }
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../">← Crianças de 5 e 6 anos</a>
+  <p class="olho">FICHA · QUEM SOU EU</p>
+  <h1>Imi · Eu sou assim</h1>
+  <p><b>imi</b> = eu. Escreva quem você é e desenhe você mesmo. O que você escreve fica só neste aparelho.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <section class="cartao-ativ">
+    <div class="campos-eu" id="campos"></div>
+    <p class="olho" style="margin-top:18px">DESENHE VOCÊ MESMO</p>
+    <div class="paleta" id="paleta"></div>
+    <div class="quadro-desenho retrato"><canvas id="retrato"></canvas></div>
+    <div class="acoes" style="margin-top:14px">
+      <button class="btn" id="apaga" type="button">Apagar o desenho</button>
+      <button class="btn" id="impBranco" type="button">🖨 Folha em branco</button>
+      <button class="btn principal" id="impMeu" type="button">🖨 Imprimir o que fiz</button>
+    </div>
+  </section>
+  <p class="nota">Palavras do Dicionário: <b>imi</b> (eu), <b>muga</b> (mãe), <b>ogwa</b> (pai). A data de nascimento fica em aberto para a criança ou a família preencher.</p>
+</main>
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
+<script src="../../caderno/caderno.js?v=1"></script>
+<script>
+(function () {
+  const C = CADERNO, esc = C.esc;
+  const CAMPOS = [
+    ['nome', 'Meu nome', ''], ['nasc', 'Data de nascimento', ''], ['escola', 'Minha escola', ''],
+    ['prof', 'Minha professora ou meu professor', ''], ['mae', 'Nome da mãe', 'muga'], ['pai', 'Nome do pai', 'ogwa'],
+  ];
+  const dados = C.le('eu-sou', {});
+  C.$('#campos').innerHTML = CAMPOS.map(([id, rot, bor]) => `<label>${rot}${bor ? ` · <b>${bor}</b>` : ''}<input class="escreve" style="text-transform:none" data-id="${id}" value="${esc(dados[id] || '')}" autocomplete="off"></label>`).join('');
+  C.$('#campos').addEventListener('input', e => { dados[e.target.dataset.id] = e.target.value; C.salva('eu-sou', dados); });
+  const q = C.quadro(C.$('#retrato'), { cor: '#111827', largura: 6, fundo: (ctx, W, H) => { ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, H); } });
+  C.paleta(C.$('#paleta'), c => { q.st.cor = c; });
+  C.$('#apaga').onclick = () => q.limpa();
+  const folha = (meu, img) => C.folha('Imi · Eu sou assim', 'Escreva e desenhe você mesmo.',
+    `<div class="eu" style="display:grid;grid-template-columns:1fr 75mm;gap:8mm"><div>${CAMPOS.map(([id, rot, bor]) => `<p>${rot}${bor ? ` · <b>${bor}</b>` : ''}</p><div class="linha-p">${meu ? esc(dados[id] || '') : ''}</div>`).join('')}</div>
+     <div><p>Desenhe você mesmo</p><div class="ret">${img ? `<img src="${img}" alt="">` : ''}</div></div></div>`, { semCampos: true });
+  C.$('#impBranco').onclick = () => C.imprimir([folha(false)]);
+  C.$('#impMeu').onclick = () => C.imprimir([folha(true, C.$('#retrato').toDataURL('image/png'))]);
+})();
+</script>
+</body>
+</html>

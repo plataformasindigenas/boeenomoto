@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alfabeto para cobrir e pintar · Atividades Bororo · Boe Eno Moto</title>
+<meta name="description" content="As 17 letras do alfabeto Bororo para cobrir com o dedo ou o lápis, com uma palavra e um desenho para pintar em cada letra. Na tela e em folhas A4.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../../caderno/caderno.css?v=1">
+<style>
+  .letras { display: flex; flex-wrap: wrap; gap: 8px; }
+  .letras button { font: 800 22px/1 Georgia, serif; width: 46px; height: 50px; border-radius: 10px; border: 0; cursor: pointer; color: #fff; }
+  .letras button.v { background: var(--urucum); } .letras button.c { background: var(--texto); }
+  .letras button[aria-pressed="true"] { outline: 4px solid var(--pena); outline-offset: 2px; }
+  .cartao-letra { display: grid; grid-template-columns: 1.1fr 1fr; gap: 18px; align-items: start; }
+  .cobrir { aspect-ratio: 1; }
+  .palavra-letra { font: 800 44px/1.1 Georgia, serif; letter-spacing: .04em; margin: 8px 0 2px; }
+  .palavra-letra mark { background: none; color: var(--urucum); text-decoration: underline 4px var(--pena); text-underline-offset: 6px; }
+  .desenhe { aspect-ratio: 4/3; display: grid; place-items: center; color: #A3A08F; text-align: center; }
+  .linha-cobrir { height: 110px; margin-top: 14px; }
+  @media (max-width: 720px) { .cartao-letra { grid-template-columns: 1fr; } }
+  @media print {
+    .ficha .bl { display: grid; grid-template-columns: 52mm 1fr; gap: 3mm 6mm; align-items: center; break-inside: avoid; margin-bottom: 5mm; padding-bottom: 4mm; border-bottom: 1.5px dashed #bbb; }
+    .ficha .bl svg.oca { width: 52mm; height: 44mm; }
+    .ficha .bl .dir { display: grid; grid-template-columns: 1fr 46mm; gap: 4mm; align-items: center; }
+    .ficha .bl .dir img { width: 46mm; height: 34mm; object-fit: contain; }
+    .ficha .bl .dir .cx { width: 46mm; height: 34mm; border: 2px dashed #aaa; border-radius: 3mm; font-size: 9pt; color: #777; display: grid; place-items: center; text-align: center; }
+    .ficha .bl .pal { font: 800 22pt "Courier New", monospace; }
+    .ficha .bl .pal mark { background: none; color: var(--urucum); text-decoration: underline; }
+    .ficha .bl svg.trilho { grid-column: 1 / -1; width: 100%; height: 17mm; }
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../">← Crianças de 5 e 6 anos</a>
+  <p class="olho">COBRIR · PINTAR · ESCREVER</p>
+  <h1>Alfabeto para cobrir e pintar</h1>
+  <p>Escolha uma letra. Cubra a letra com o dedo, veja a palavra e procure a letra dentro dela.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="barra">
+    <div class="letras" id="letras" aria-label="Letras do alfabeto Bororo"></div>
+    <div class="acoes">
+      <button class="btn" id="imp1" type="button">🖨 Esta letra</button>
+      <button class="btn principal" id="impTudo" type="button">🖨 Todas as letras (6 folhas)</button>
+    </div>
+  </div>
+  <section class="cartao-ativ" id="cartao"></section>
+  <p class="nota">As 17 letras do alfabeto Bororo, na ordem do Dicionário. Quando a palavra não começa com a letra, a letra aparece marcada no meio da palavra.
+  Os desenhos são as aquarelas e os objetos da plataforma, em contorno para pintar.</p>
+</main>
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
+<script src="../../caderno/caderno-dados.js?v=1"></script>
+<script src="../../caderno/caderno.js?v=1"></script>
+<script>
+(function () {
+  const C = CADERNO, A = CADERNO_ALFABETO, esc = C.esc;
+  const marca = (p, l) => { const i = p.indexOf(l); return esc(p.slice(0, i)) + `<mark>${esc(l)}</mark>` + esc(p.slice(i + 1)); };
+  let atual = 0;
+  C.$('#letras').innerHTML = A.map((x, i) => `<button type="button" class="${C.vogal(x.letra) ? 'v' : 'c'}" data-i="${i}">${x.letra}</button>`).join('');
+  C.$('#letras').addEventListener('click', e => { const b = e.target.closest('button'); if (b) mostra(+b.dataset.i); });
+
+  function guiaLetra(texto, tam, y) {
+    return (ctx, W, H) => {
+      ctx.clearRect(0, 0, W, H);
+      ctx.font = `800 ${tam(W, H)}px Georgia, serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+      ctx.lineWidth = 3; ctx.setLineDash([3, 7]); ctx.strokeStyle = '#9E9A88';
+      texto(W).forEach(([t, x]) => ctx.strokeText(t, x, y(H)));
+      ctx.setLineDash([]);
+    };
+  }
+  function mostra(i) {
+    atual = i; const x = A[i];
+    C.$$('#letras button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i));
+    const fig = x.contorno ? `<img class="fig" src="${C.img(x.contorno)}" alt="${esc(x.pt)}">` : `<div class="quadro-desenho desenhe"><span>Desenhe aqui:<br><b>${esc(x.palavra)}</b> (${esc(x.pt)})</span></div>`;
+    C.$('#cartao').innerHTML = `<div class="cartao-letra">
+      <div><div class="quadro-desenho cobrir"><canvas id="cv1"></canvas></div><button class="btn" type="button" id="ap1" style="margin-top:8px">Apagar</button></div>
+      <div>${fig}<p class="palavra-letra">${marca(x.palavra, x.letra)}</p><p class="pt">${esc(x.pt)}</p></div></div>
+      <p class="olho" style="margin-top:12px">AGORA COBRIR A LETRA PEQUENA</p>
+      <div class="quadro-desenho linha-cobrir"><canvas id="cv2"></canvas></div>`;
+    const L = x.letra;
+    const q1 = C.quadro(C.$('#cv1'), { cor: '#C81F2D', largura: 14, fundo: guiaLetra(W => [[L.toUpperCase(), W * .3], [L, W * .74]], W => W * .5, H => H * .7) });
+    const q2 = C.quadro(C.$('#cv2'), { cor: '#111827', largura: 6, fundo: guiaLetra(W => Array.from({ length: Math.max(3, Math.floor(W / 80)) }, (_, k) => [L, 45 + k * 80]), (W, H) => H * .72, H => H * .78) });
+    C.$('#ap1').onclick = () => q1.limpa();
+    if (!x.contorno) { const d = C.$('.desenhe'); d.innerHTML = '<canvas></canvas>'; C.quadro(C.$('canvas', d), { largura: 5 }); }
+  }
+  const bloco = x => {
+    const oca = `<svg class="oca" viewBox="0 0 200 170"><text x="62" y="140" text-anchor="middle" font-family="Georgia,serif" font-weight="800" font-size="150" fill="none" stroke="#333" stroke-width="2.5">${x.letra.toUpperCase()}</text><text x="155" y="140" text-anchor="middle" font-family="Georgia,serif" font-weight="800" font-size="120" fill="none" stroke="#C81F2D" stroke-width="2.5">${x.letra}</text></svg>`;
+    const trilho = `<svg class="trilho" viewBox="0 0 700 60" preserveAspectRatio="xMinYMid meet">${Array.from({ length: 12 }, (_, k) => `<text x="${20 + k * 56}" y="48" font-family="Georgia,serif" font-weight="800" font-size="52" fill="none" stroke="#888" stroke-width="1.6" stroke-dasharray="2 4">${k < 6 ? x.letra.toUpperCase() : x.letra}</text>`).join('')}<line x1="0" y1="50" x2="700" y2="50" stroke="#C81F2D" stroke-width="1"/></svg>`;
+    const fig = x.contorno ? `<img src="${C.img(x.contorno)}" alt="">` : `<div class="cx">Desenhe:<br>${esc(x.pt)}</div>`;
+    return `<div class="bl">${oca}<div class="dir"><div><p class="pal" style="margin:0">${marca(x.palavra, x.letra)}</p><p style="margin:1mm 0 0;font-size:11pt;color:#555">${esc(x.pt)}</p><div class="linha-p" style="margin-top:3mm"></div></div>${fig}</div>${trilho}</div>`;
+  };
+  const instr = 'Pinte a letra grande, cubra as letras pontilhadas, pinte o desenho e copie a palavra na linha.';
+  C.$('#imp1').onclick = () => C.imprimir([C.folha('Alfabeto Bororo · letra ' + A[atual].letra, instr, bloco(A[atual]))]);
+  C.$('#impTudo').onclick = () => { const f = []; for (let i = 0; i < A.length; i += 3) f.push(C.folha('Alfabeto Bororo', instr, A.slice(i, i + 3).map(bloco).join(''))); C.imprimir(f); };
+  mostra(0);
+})();
+</script>
+</body>
+</html>
