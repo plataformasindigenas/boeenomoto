@@ -65,7 +65,7 @@ Cáceres.
 - **Orari Mogo-doge**, 'habitantes das plagas do peixe pintado'. Embora todos os bororo orientais
   usem este nome, ele designa mais propriamente o grupo do curso inferior do Pogubo Cereu. Cruz
   (1942) atribui a **orari** o sentido de uma centopeia; a forma designa de fato também um
-  miríápode, mas os Bororo nunca se imaginaram moradores dos lugares desse animal;
+  miriápode, mas os Bororo nunca se imaginaram moradores dos lugares desse animal;
 - **Tori Okwa Mogorege**, 'habitantes da montanha', aproximadamente a região da serra de São
   Jerônimo.
 
