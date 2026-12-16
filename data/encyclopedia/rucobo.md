@@ -20,7 +20,7 @@ see_also:
 **Rucobo** — plural **rucebe**. Variedade de pequeno caranguejo de água doce. **Ruca** — variedade de
 pequeno caranguejo.
 
-**Ruca ba, ruca ba** — palavras ditas por superstição (ver [[boe-e-mearudae|boe e-mearudae]]): os
+**Ruca ba, ruca ba** — palavras ditas segundo uma crença (ver [[boe-e-mearudae|boe e-mearudae]]): os
 Bororo as pronunciam ao chegar perto de um rio, para encontrá-lo com pouca água e atravessá-lo com
 facilidade.
 

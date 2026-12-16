@@ -26,7 +26,7 @@ coco de acuri usada como carimbo (ver [[apeadu-okwa-burea-epa]]). As mãos, até
 antebraço, os pés, até a barriga da perna, e o rosto, desde a base do nariz até o peito na frente
 e até as omoplatas atrás, são pintados de preto com pó de carvão.
 
-Os atores preparam-se na choupana dos Aroroe e, uma vez prontos, dão duas voltas ao redor da
+Os atores preparam-se na casa dos Aroroe e, uma vez prontos, dão duas voltas ao redor da
 sepultura provisória, parando aos pés e à cabeça, onde termina a representação. O guia da dança
 imita o grito dos lobinhos, enquanto os outros levantam e abaixam as mãos.
 

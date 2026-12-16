@@ -2,7 +2,7 @@
 id: raru-doge
 title: Raru-doge
 variants: []
-abstract: '''As folhas'': nome com que os Bororo se designam em certas lendas.'
+abstract: '''As folhas'': nome com que os Bororo se designam em certas narrativas tradicionais.'
 categories:
 - tradição-oral
 - linguística
@@ -15,7 +15,7 @@ see_also:
 ---
 
 **Raru-doge** ('folhas', de **raru**, folha) — nome com que os Bororo se designam a si mesmos em certas
-lendas (vol. II). **Raru** é a folha em geral, exceto a de palmeira, que se chama **ai**. Ver também
+narrativas tradicionais (vol. II). **Raru** é a folha em geral, exceto a de palmeira, que se chama **ai**. Ver também
 [[boe-indio-bororo|boe — o povo bororo]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 895.

@@ -20,7 +20,7 @@ see_also:
 
 **Meru** — caminho, marcha, caçada, viagem. Formas possuídas: **i-meru**, **a-meru**, **meru** ou
 **tu-meru**, **pa-meru**, **ce-meru**, **ta-meru**, **e-meru** ('minha, tua, sua, nossa (incl.),
-nossa (excl.), vossa, deles caçada'): *barogwato boe e-meru mode* 'amanhã os bororo irão caçar';
+nossa (excl.), vossa, deles caçada'): *barogwato boe e-meru mode* 'amanhã os Bororo irão caçar';
 *i-meru pega-re, i-pogora o-kori-re kodi* 'caminho mal porque me dói a perna'. Ver
 [[boe-e-meru|boe e-meru]].
 

@@ -2,7 +2,7 @@
 id: pobogo
 title: Pobogo
 variants: []
-abstract: Guaçuetê (Mazama americana); a fêmea da lenda de Meriri Poro e as constelações do Veado Maior
+abstract: Guaçuetê (Mazama americana); a fêmea da narrativa tradicional de Meriri Poro e as constelações do Veado Maior
   e do Veado Menor.
 categories:
 - natureza/fauna/mamífero
@@ -19,7 +19,7 @@ see_also:
 
 **Pobogo** — guaçuetê (*Mazama americana*).
 
-- **pobogo aredu** ('guaçuetê fêmea') — designação: 1. da fêmea do guaçuetê. Segundo uma lenda, foi
+- **pobogo aredu** ('guaçuetê fêmea') — designação: 1. da fêmea do guaçuetê. Segundo uma narrativa tradicional, foi
   com uma dessas fêmeas que **Meriri Poro** se uniu, depois do **Aroe Jakomea Po**, a Inundação Geral,
   para refazer o povo bororo (ver [[boe-ewa|boe e-wa]]); 2. do Veado Menor (ver [[ikuieje]], astro);
 - **pobogo imedu** ('guaçuetê macho') — designação: 1. do macho do guaçuetê; 2. do Veado Maior;

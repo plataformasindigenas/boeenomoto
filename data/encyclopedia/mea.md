@@ -36,10 +36,10 @@ Não se sabe ao certo como conheceram esse fumo, mas uma tradição afirma que f
 
 ## Plantas fumadas antes do tabaco
 
-Além do tabaco, fumavam folhas de origem lendária:
+Além do tabaco, fumavam folhas cuja origem é contada nas narrativas tradicionais:
 
 - uma, primacial do clã **Paiwoe**, encontrada no ventre do peixe **kudogo** (“abotoado”);
-- outra, primacial do clã **Bokodori Ecerae**, nascida das cinzas de um sucuri lendário cremado.
+- outra, primacial do clã **Bokodori Ecerae**, nascida, segundo as narrativas tradicionais, das cinzas de um sucuri cremado.
 
 Também fumavam:
 

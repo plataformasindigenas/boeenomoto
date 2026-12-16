@@ -22,7 +22,7 @@ que convidam um **Aroroedu Cobugiwu** e um **Iwagududogedu Cebegiwu** para inter
 [[aroe-etawujedu]].
 
 Os atores levam os mesmos enfeites e pinturas da [[okoge-cibae-eiari-aroe|Okoge Cibae Eiari
-Aroe]]. Preparam-se na choupana dos Kie, de onde saem para executar uma dança como a da
+Aroe]]. Preparam-se na casa dos Kie, de onde saem para executar uma dança como a da
 [[okoge-bakororodoge-aroe|Okoge Bakororodoge Aroe]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 157.

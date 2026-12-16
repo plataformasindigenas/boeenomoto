@@ -14,7 +14,7 @@ see_also:
 - marege
 ---
 
-**Raraidoge** ('índios de pernas compridas') — povo hoje desconhecido dos Bororo. Estes dizem que
+**Raraidoge** ('indígenas de pernas compridas') — povo hoje desconhecido dos Bororo. Estes dizem que
 tinham pernas compridas e moravam em grutas no sul de Mato Grosso, e que encontraram vestígios deles,
 como flechas, cestas e trançados. Ver também [[marege]].
 

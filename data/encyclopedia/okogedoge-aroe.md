@@ -27,9 +27,9 @@ Eiari Aroe]], e outros os mesmos traços alternados com alguns de branco **noa**
 cabeça cingem um **pariko**, grande diadema de penas de arara. As mulheres não levam riscos nem
 diademas, salvo a Iwagududogedu, que excepcionalmente usa um pariko.
 
-Os atores preparam-se atrás das choupanas e depois, em fila indiana, encabeçados por um homem,
+Os atores preparam-se atrás das casas e depois, em fila indiana, encabeçados por um homem,
 seguido logo da mulher Iwagududogedu e dos demais homens e mulheres alternados, rodeiam primeiro o
 pátio, depois a sepultura provisória e de novo o pátio. Cada um volta em seguida à própria
-choupana.
+casa.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 157.

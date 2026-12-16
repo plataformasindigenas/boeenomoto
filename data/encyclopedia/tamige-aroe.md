@@ -25,7 +25,7 @@ de vários clãs da metade dos [[ecerae|Ecerae]] para interpretá-la, de prefer�
 Os atores levam manchas irregulares e desordenadas de carvão e de branco **noa**, tabatinga, em
 todo o corpo. Um **Baado Jeba Cebegiwu** interpreta o **Tamigi Imedu**, Anhuma Macho, e um **Baado
 Jeba Cobugiwu** personifica o **Tamigi Aredu**, Anhuma Fêmea; outros homens e mulheres dos clãs
-mencionados acompanham-nos. Todos saem da mesma choupana dos Aroroe gritando **tamigi, tamigi,
+mencionados acompanham-nos. Todos saem da mesma casa dos Aroroe gritando **tamigi, tamigi,
 iou, iou** e, agitando os braços, aproximam-se da sepultura provisória. Param à cabeceira e aos pés
 do morto e mais uma vez à cabeceira, onde termina a representação.
 

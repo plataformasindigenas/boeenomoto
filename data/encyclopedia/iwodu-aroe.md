@@ -20,7 +20,7 @@ see_also:
 executá-la todos os caçadores de ambas as metades que já abateram alguma fera como [[mori]],
 retribuição, pela morte de algum membro do clã dos Iwagududoge. Ver [[aroe-etawujedu]].
 
-No **bai mana gejewu**, choupana central, os atores revestem-se completamente de folhas de
+No **bai mana gejewu**, casa central, os atores revestem-se completamente de folhas de
 tatajuba, grande árvore da floresta, reunidas em feixezinhos e presas a uma espécie de rede
 grosseira de fibras de buriti que cobre o corpo todo. Um mestre de canto, ungido de pasta de
 **nonogo**, urucu, cingindo o **pariko**, grande diadema de penas de arara, e outros adornos,

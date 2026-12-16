@@ -19,7 +19,7 @@ see_also:
 [[ecerae|Ecerae]], chefiados por um membro do clã dos
 [[baado-jebage-cebegiwuge|Baado Jebage Cebegiwuge]]. Ver [[aroe-etawujedu]].
 
-Saindo da choupana dos **Aroroe**, percorrem o pátio da aldeia fingindo cavar o chão com as mãos,
+Saindo da casa dos **Aroroe**, percorrem o pátio da aldeia fingindo cavar o chão com as mãos,
 à imitação dos animais que representam. Chegando perto da sepultura provisória, param e
 retiram-se.
 

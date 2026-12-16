@@ -23,7 +23,7 @@ desleixado e sujo, armado de **parotori**, machado de pedra, finge procurar mel 
 de antemão no pátio da aldeia. O neto acompanha-o, carregando um **kodorabo rogu**, pequeno cesto,
 com um **pori**, pote de cerâmica, destinado a receber o imaginário mel.
 
-Uma representação análoga e homônima é a de um velho que dança com um cajado na choupana central
+Uma representação análoga e homônima é a de um velho que dança com um cajado na casa central
 durante a [[aroe-ekudu-aregodui-marido-kaedu|Aroe Ekudu Aregodui Marido Kaedu]].
 
 *Fonte:* Albisetti & Venturelli (1962), pp. 150–151.
