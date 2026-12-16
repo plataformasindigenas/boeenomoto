@@ -40,7 +40,7 @@ dos Bororo que convém reunir esses conceitos.
 
 ### Nomenclatura relativa à aldeia
 
-- **Tribo** — conjunto de aldeias de descendência comum, ligadas pela mesma língua, tradições,
+- **Povo** — conjunto de aldeias de descendência comum, ligadas pela mesma língua, tradições,
   religião, usos e costumes, cada uma regida por chefes autônomos, sem governo central. Incluem-se aqui
   todos os Bororo orientais, que, segundo uma narrativa tradicional, descendem de **Pobogo Aredu**, a Guaçuetê Fêmea,
   fecundada pelo Bororo **Meriri Poro**, sobrevivente de uma grande inundação.

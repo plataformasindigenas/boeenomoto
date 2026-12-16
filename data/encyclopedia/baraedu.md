@@ -80,7 +80,7 @@ sendo superior da missão o Pe. Antonio Malan. Oferecida de novo a direção da 
 salesianos, não foi mais aceita, embora em 1899 uma delegação de quinze Bororo tivesse ido a
 Cuiabá pedir ao antigo diretor, Pe. Giovanni Balzola, o regresso dos missionários. Anos mais
 tarde, a colônia e os Bororo do curso inferior do Pogubo Cereu entraram na esfera do Serviço de
-Proteção aos Indígenas.
+Proteção aos Índios.
 
 ## Primeiros contatos dos salesianos com os Bororo do planalto a leste de Cuiabá
 
