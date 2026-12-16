@@ -2,20 +2,17 @@
 id: uwarinogo
 title: Uwarinogo
 variants: []
-abstract: Uwarinogo Gavião-tesoura (Elanoides forficatus).
+abstract: Gavião-tesoura.
 categories:
 - natureza/fauna/ave
-date: '2026-01-04'
-url: https://pt.wikipedia.org/wiki/Gavião-tesoura
-images:
-- url: images/uwarinogo.jpg
-  alt: Uwarinogo
-  credit: ''
-examples: []
-entry_type: ''
-infobox: {}
-references: []
+date: '2026-12-16'
+images: []
+references:
+- Albisetti1962aEnciclopedia
 see_also: []
 ---
 
+**Uwarinogo** — gavião-tesoura. **Uwarinogo o-iaga atugo padu-re jiwu baku** é um tipo de
+**bakuie**, abanico.
 
+*Fonte:* Albisetti & Venturelli (1962), p. 963.
