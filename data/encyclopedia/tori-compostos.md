@@ -42,7 +42,7 @@ Compostos de [[tori]], pedra, morro. A lista dos principais morros conhecidos pe
 - **tori mo** ('peito da serra') — frente de uma serra;
 - **tori pegagari** ('pedra estragada em grandes lascas') — superfície de laterita carcomida pela
   erosão;
-- **tori boe en-ogwadawu** ('labrete de pedra') — labrete de pedra de que se fala numa lenda. Os
+- **tori boe en-ogwadawu** ('labrete de pedra') — labrete de pedra de que se fala numa narrativa tradicional. Os
   Bororo atuais não usam tembetá nem guardam notícia dele na tradição oral.
 
 Lugares:
@@ -72,7 +72,7 @@ Lugares:
 
 Antepassados:
 
-- **Tori Atugo** — lendária progenitora do subclã dos [[paiwoe|Paiwoe]] Cebegiwuge;
+- **Tori Atugo** — progenitora do subclã dos [[paiwoe|Paiwoe]] Cebegiwuge, segundo as narrativas tradicionais;
 - **Toribugu** — célebre antepassado, chefe do subclã dos Paiwoe Cebegiwuge, primeiro em dignidade de
   todo o clã, chamado também **Baiporo** (ver [[boe-ewa|boe e-wa]]).
 

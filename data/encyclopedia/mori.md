@@ -72,7 +72,7 @@ O termo pode significar também:
 Quem oferece um presente frequentemente diminui o valor do objeto para desencorajar retribuição — fórmula de delicadeza que não suspende a obrigação.
 
 A reciprocidade não é simétrica com não indígenas:  
-o Bororo não se considera obrigado a retribuir presentes aos brancos, mas espera compensações deles.
+o Bororo não se considera obrigado a retribuir presentes aos não indígenas, mas espera compensações deles.
 
 Velhos e doentes graves são dispensados do mori e agradecem apertando a mão do doador.
 

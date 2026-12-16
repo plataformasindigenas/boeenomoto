@@ -21,8 +21,8 @@ see_also:
 - boadu
 ---
 
-**Boe** — singular e plural. Coisa, índio bororo, tempo astronômico, estado atmosférico. O verbete
-de Albisetti e Venturelli divide-se em: 1. coisa; 2. índio bororo; 3. tempo astronômico; 4.
+**Boe** — singular e plural. Coisa, indígena bororo, tempo astronômico, estado atmosférico. O verbete
+de Albisetti e Venturelli divide-se em: 1. coisa; 2. indígena bororo; 3. tempo astronômico; 4.
 estações. Este texto resume a parte 2; as partes 3 e 4 estão em [[boe-tempo|boe — tempo e
 estações]], e uma síntese moderna do termo está em [[boe]].
 
@@ -62,7 +62,7 @@ Cáceres.
   paralelo 15°;
 - **Itura Mogorege**, 'habitantes da floresta', na bacia do curso médio e superior do **Pogubo
   Cereu**, rio São Lourenço;
-- **Orari Mogo-doge**, 'habitantes das plagas do peixe pintado'. Embora todos os bororo orientais
+- **Orari Mogo-doge**, 'habitantes das plagas do peixe pintado'. Embora todos os Bororo orientais
   usem este nome, ele designa mais propriamente o grupo do curso inferior do Pogubo Cereu. Cruz
   (1942) atribui a **orari** o sentido de uma centopeia; a forma designa de fato também um
   miriápode, mas os Bororo nunca se imaginaram moradores dos lugares desse animal;
@@ -71,13 +71,13 @@ Cáceres.
 
 Há ainda o núcleo dos **Utugo Kuri-doge**, 'bororo que usam flechas longas'. A língua deles, salvo
 variantes desprezíveis, é idêntica à dos outros grupos, com os quais mantêm amizade e troca
-constante de pessoas. Uma lenda trata das relações amigáveis entre os Utugo Kuri-doge e os outros
+constante de pessoas. Uma narrativa tradicional trata das relações amigáveis entre os Utugo Kuri-doge e os outros
 grupos orientais, e diz que eles se originaram de bororo do subclã dos Apiborege Cebegiwuge,
 chamados também **Kado Mogarege**. Estes se estabeleceram mais ao sul, às margens do **Kadomogo**,
 'localidade das taquaras', o curso médio do rio Taquari. Um trecho desse rio é chamado **Koto I**,
 'cajueiro', nome que talvez tenha dado o atual Coxim.
 
-Os bororo orientais sempre mantiveram contato entre si, e é comum a passagem temporária ou
+Os Bororo orientais sempre mantiveram contato entre si, e é comum a passagem temporária ou
 definitiva de pessoas de um grupo para outro; os autores constataram que conservam inalterados
 costumes, tradições, língua, cantos e organização. O território de todos os grupos, orientais e
 ocidentais, pode ser delimitado entre as latitudes 14° e 19° S e as longitudes 51° e 59° W, cerca de
@@ -86,7 +86,7 @@ maior parte dos Bororo nas colônias da missão salesiana e nas do serviço leig
 
 ## Origem
 
-Os mais velhos e os mais novos respondem igualmente: *Pa-erudu-ka*, 'não sabemos'. As lendas,
+Os mais velhos e os mais novos respondem igualmente: *Pa-erudu-ka*, 'não sabemos'. As narrativas tradicionais,
 imperfeitas na cronologia, nada dizem sobre o problema. Os Bororo não têm ideia de grandes
 extensões de água salgada; a expressão **po maereu** ('água que é sempre', isto é, sem fim), mar,
 foi criada depois do contato, a partir de fotografias e descrições. Entre várias hipóteses, os
@@ -118,7 +118,7 @@ A cor da pele é bronzeada, com variação individual, e os Bororo distinguem **
 escura, e **biri kigadureu-ge**, pele clara (ver [[biri-2|biri]]). Os recém-nascidos têm pele clara
 e manchas pigmentares oliváceas na região sacra. Em julho de 1954 Albisetti determinou o grupo
 sanguíneo de trinta bororo orientais: todos do grupo O, resultado que Ottensooser e Pasqualin (1949)
-já haviam obtido com 119 pessoas. Os autores distinguem dois tipos somáticos e, lembrando as lendas
+já haviam obtido com 119 pessoas. Os autores distinguem dois tipos somáticos e, lembrando as narrativas tradicionais
 que falam dos **Koroge**, povo do qual alguns indivíduos foram incorporados aos Bororo, e de duas
 mulheres de um povo inimigo que se casaram com os chefes **Aroia Kurireu** e **Jerigi Otojiwu**,
 supõem que o povo bororo inclua elementos vindos de outros grupos.
@@ -133,7 +133,7 @@ fazendas eram organizados por instigação de chefes (Colbacchini 1925). Insiste
 de "ferocidade" atribuídos ao povo têm raiz no ódio aos não indígenas, nascido de antigos contatos
 hostis provocados por estes e lembrado de pais a filhos; que essa ferocidade resulta de vinganças
 julgadas legítimas e da defesa do território contra o avanço dos não indígenas; e que, sem essa
-cadeia de ódio, "cujo primeiro elo foi fechado" pelos brancos, os Bororo não se distinguiriam dos
+cadeia de ódio, "cujo primeiro elo foi fechado" pelos não indígenas, os Bororo não se distinguiriam dos
 povos vizinhos visitados por Steinen.
 
 Na tradição, homicídio, adultério, incesto e furto são ações más e, se descobertas, merecem um
@@ -153,7 +153,7 @@ nem escolha de lugar, e as funções de um ciclo funerário equivalem a um mês 
 exercícios militares. Os não indígenas consideram trabalho apenas o que a sua sociedade impõe,
 enquanto o Bororo considera ocupação tudo o que é necessário à sua vida e às suas necessidades
 religiosas e sociais. Quanto à inteligência, basta ver o aproveitamento elegante da matéria-prima
-nos adornos e utensílios e a vivacidade e a memória com que narram lendas e contos. Houve chefes e
+nos adornos e utensílios e a vivacidade e a memória com que narram narrativas tradicionais e contos. Houve chefes e
 xamãs que, pela indignidade no exercício do cargo, foram substituídos ou mesmo eliminados.
 <!-- Omitido nesta versão: parágrafo das pp. 288–289 sobre homossexualidade (os autores contestam
 Steinen e dizem não conhecer a prática nem forma para designá-la). Decisão editorial a confirmar. -->
@@ -195,7 +195,7 @@ não indígenas: [[baraedu]].
 Documentos históricos registram relações hostis com vários povos, como os Payaguá e os Kayapó. Sá
 Carvalho (1946) narra como Antônio Pires de Campos, depois de ser duramente vencido pelos
 "coxiponé" (Bororo) no primeiro encontro, conseguiu dominar parte do povo, tornou-se chefe estimado
-também entre eles e os levou, com brancos e negros, contra os Payaguá, vencidos em 1734 com mais de
+também entre eles e os levou, com não indígenas e negros, contra os Payaguá, vencidos em 1734 com mais de
 seiscentos mortos e 266 prisioneiros. Em 1742 chefiou outro grande grupo de Bororo contra os Kayapó,
 inimigos destes, e em 1744 deixou muitos Bororo aldeados no rio das Pedras, afluente do rio das
 Velhas (hoje Araguari, tributário do Paranaíba), então província de Goiás. Daí os chamados bororo
@@ -203,13 +203,13 @@ do rio das Velhas. Segundo Castelnau, em 1811 uma parte deles foi levada para um
 da ilha do Bananal; em 1819 Saint-Hilaire não encontrou ali mais que um ou dois indivíduos "de raça
 pura".
 
-As lendas pouco dizem desses contatos, mas a das façanhas de **Jerigi Otojiwu** narra como esse
-herói aprisionou e repartiu entre vários clãs quatro casais de índios **Koroge**. Os povos amigos não
+As narrativas tradicionais pouco dizem desses contatos, mas a das façanhas de **Jerigi Otojiwu** narra como esse
+herói aprisionou e repartiu entre vários clãs quatro casais de indígenas **Koroge**. Os povos amigos não
 bororo são chamados **Marege** ou **Barege**, 'animais'; os inimigos, **Kaiamo-doge**, nome que ficou
-reservado aos Xavante (Savante, na grafia da fonte), único povo com o qual havia, em 1962, provas
+reservado aos Xavante (Xavante, na grafia da fonte), único povo com o qual havia, em 1962, provas
 de inimizade e lutas. Os autores presenciaram vários encontros durante a missão salesiana e
 registram num mapa as incursões xavante na região do morro **Kaiamori** entre 1908 e 1935. Segundo
-as lendas, as guerras com os Kaiamo-doge consistiam em ataques coletivos ou em combates de um só
+as narrativas tradicionais, as guerras com os Kaiamo-doge consistiam em ataques coletivos ou em combates de um só
 guerreiro bororo, que de longe procurava esgotar as flechas dos inimigos, depois atacados pelo
 grosso do grupo escondido na floresta. Nos primeiros confrontos com os não indígenas usavam os
 mesmos métodos. As armas eram o arco e as flechas.
@@ -218,8 +218,8 @@ mesmos métodos. As armas eram o arco e as flechas.
 
 **Bororo ocidentais.** Provavelmente menos numerosos desde a separação, diminuíram mais depressa e
 foram absorvidos pela população regional. Rondon (1938) não obteve notícia dos cabaçais em 1936 e os
-supunha assimilados; dos bororo da campanha disse que eram ainda três ou quatro centenas, muito
-misturados com os brancos.
+supunha assimilados; dos Bororo da campanha disse que eram ainda três ou quatro centenas, muito
+misturados com os não indígenas.
 
 **Bororo orientais.** Cerca de mil pessoas em 1962, em três grupos:
 

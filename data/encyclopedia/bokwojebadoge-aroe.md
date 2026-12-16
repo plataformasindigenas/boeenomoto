@@ -39,7 +39,7 @@ Ambos usam ao redor dos olhos aros de palha, como grandes óculos, que querem im
 
 ## A representação
 
-Saindo da choupana central, com uma mão nos lábios e a outra empunhando uma vareta descascada,
+Saindo da casa central, com uma mão nos lábios e a outra empunhando uma vareta descascada,
 dançam até a sepultura provisória, dão algumas voltas ao seu redor e emitem de vez em quando um
 **u...** abafado. Depois depositam as varetas sobre o túmulo e retiram-se.
 

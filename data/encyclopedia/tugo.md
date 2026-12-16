@@ -6,7 +6,7 @@ variants:
 - tugora
 - butuie
 - itira
-abstract: 'A flecha bororo: origem lendária, tipos (itira, tugora, butuie), dimensões, matéria-prima,
+abstract: 'A flecha bororo: origem nas narrativas tradicionais, tipos (itira, tugora, butuie), dimensões, matéria-prima,
   fabrico, distintivos dos clãs, nomenclatura das partes e as principais flechas.'
 categories:
 - cultura-material/arma
@@ -29,9 +29,9 @@ see_also:
 **Tugo** ('objeto que vai') — designação: 1. de uma variedade de taquarinha que cresce em terrenos
 úmidos, em grandes touceiras; 2. da flecha; 3. de certo **aroe**, espírito.
 
-## 1. Origem lendária da flecha
+## 1. Origem da flecha segundo as narrativas tradicionais
 
-Segundo uma lenda (vol. II), certa vez **Butore Agadu**, do subclã dos Iwagudu-doge Cobugiwuge,
+Segundo uma narrativa tradicional (vol. II), certa vez **Butore Agadu**, do subclã dos Iwagudu-doge Cobugiwuge,
 encontrou dois espíritos; um deles, interrogado, disse chamar-se **Tugo**, Taquarinha. Butore Agadu
 apoderou-se dos dois e os levou à sua casa, mostrando-os ao parente **Aroia Kurireu**, do subclã dos
 Iwagudu-doge Cebegiwuge, que o convidou a apresentar o achado a **Baitogogo**, do subclã dos Aroroe
@@ -43,7 +43,7 @@ tipo **tugora** por meio de uma longa atadura de cipó-imbé perto da emplumaç�
 de um **tugo imedu**, e separada, no caso de um **tugo aredu**. Daí, respectivamente, a primazia dos
 membros do clã dos Aroroe e do clã dos Iwagudu-doge sobre esses objetos.
 
-As taquarinhas, continua a lenda, ainda não tinham asas, que normalmente são de penas de arara. Os
+As taquarinhas, continua a narrativa tradicional, ainda não tinham asas, que normalmente são de penas de arara. Os
 descobridores reuniram então muitos **ekure kujagureu-ge**, **ekure ekureu-ge** e **ekure coreu-ge**,
 percevejos silvestres vermelhos, amarelos e pretos, e os transformaram em **nabure**, ararapirangas,
 **kuidoe**, araras, e **kudoroe**, araraúnas, para que dessem penas e plumas às flechas. Assim as

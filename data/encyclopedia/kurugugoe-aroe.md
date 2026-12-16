@@ -33,7 +33,7 @@ see_also:
 
 ## A representação
 
-Ambos preparam-se na choupana central. Na dança são guiados por um **kurugugoe eimejera**, chefe dos
+Ambos preparam-se na casa central. Na dança são guiados por um **kurugugoe eimejera**, chefe dos
 gaviões, e fazem movimentos que imitam os gaviões, ao redor do **bororo**, pátio, e da sepultura
 provisória. O mestre, caminhando de costas à frente deles, dá ordens sacudindo um par de grandes
 maracás, para dirigir e uniformizar a dança. Como a dança é muito cansativa, por causa dos adornos

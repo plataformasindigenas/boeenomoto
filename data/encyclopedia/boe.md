@@ -71,7 +71,7 @@ Outros povos recebem nomes diferentes:
 | termo | referência |
 |------|------|
 | kaiamodoge | inimigos |
-| barae | brancos |
+| barae | não indígenas |
 | tabae | negros |
 
 A oposição fundamental não é étnica no sentido moderno, mas ontológica:  
