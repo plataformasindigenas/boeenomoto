@@ -21,7 +21,7 @@ see_also:
 - ba-2
 ---
 
-**Boe e-kajejewu** ('peça que está ao redor dos bororo') — designação genérica de qualquer cinto,
+**Boe e-kajejewu** ('peça que está ao redor dos Bororo') — designação genérica de qualquer cinto,
 faixa ou tanga, de uso masculino ou feminino. Os principais tipos são:
 
 1. **Aewara** ('trançado rígido de folhas de palmeira') — delgado cinto duplo de tirinhas de folíolo

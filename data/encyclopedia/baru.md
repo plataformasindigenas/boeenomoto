@@ -46,7 +46,7 @@ a imaginária morada dos espíritos, mas não a das almas. Há outras duas palav
   'vou me aquecer porque faz frio';
 - **barudu** — mudança, ausência; **barududo**, mudar; **barudugodu**, mudança recente;
   **barudureu**, quem muda de domicílio. Ex.: **ia baraedu pega u-re pa-warududo**, 'um mau
-  civilizado obrigou-nos a mudar de lugar';
+  não indígena obrigou-nos a mudar de lugar';
 - **barugodu** — fuga de um perigo; **barugodureu**, quem foge de um perigo. Ex.: **i-warugodu mode
   j'orubo piji**, 'fugirei da epidemia que ameaça chegar';
 - **baru meru** ('viagem do céu', a mudança aparente do céu durante uma marcha) — viagem, mudança;

@@ -5,7 +5,7 @@ variants:
 - boadodo
 - i-woadodu
 - e-woadodu
-abstract: Discurso, sobretudo o discurso noturno, em que o orador relata as notícias do dia, narra lendas
+abstract: Discurso, sobretudo o discurso noturno, em que o orador relata as notícias do dia, narra narrativas tradicionais
   e, se é chefe, dá avisos.
 categories:
 - tradição-oral
@@ -26,7 +26,7 @@ discurso noturno; pregação (neologismo). Formas possuídas: **i-woadodu**, **a
 (incl.), nosso (excl.), vosso, deles discurso noturno').
 
 É a forma própria para indicar quaisquer discursos, inclusive os noturnos. Nestes, sempre prolixos,
-o orador relata os acontecimentos e as notícias do dia, narra lendas e, se é chefe, dá avisos ou faz
+o orador relata os acontecimentos e as notícias do dia, narra narrativas tradicionais e, se é chefe, dá avisos ou faz
 admoestações. São declamados com oratória peculiar, em voz estentórea e tipicamente modulada, e
 frequentemente interrompidos pela assistência com longos e repetidos *u* 'sim' e assobios de
 aprovação e alegria, quando o assunto merece. O silêncio e os comentários privados indicam

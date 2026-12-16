@@ -2,7 +2,7 @@
 id: biri-2
 title: Biri
 variants: []
-abstract: Pele, epiderme, casca, couro; a pele dos Bororo; nudez e dermatoses; Birimodu, herói lendário.
+abstract: Pele, epiderme, casca, couro; a pele dos Bororo; nudez e dermatoses; Birimodu, herói das narrativas tradicionais.
 categories:
 - corpo
 date: '2026-12-16'
@@ -43,7 +43,7 @@ arrancam todos, com cuidado e repetidamente.
 - **biriuru** ('calor da pele') — indignação, raiva, febre: *a-mago kaba 'i; i-viriuru-re i-iogi*
   'não me fales: estou indignado'.
 
-**Birimodu**, variante **Birimodo** ('indivíduo de pele bonita') — herói lendário, chamado também
+**Birimodu**, variante **Birimodo** ('indivíduo de pele bonita') — herói das narrativas tradicionais, chamado também
 [[baitogogo|Baitogogo]], [[bakororo|Bakororo]] ou Kaboreu; chefe do subclã dos Arore Cobugiwuge, o
 primeiro em dignidade de todo o clã (ver [[boe-ewa|boe e-wa]]).
 

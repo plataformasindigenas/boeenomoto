@@ -25,7 +25,7 @@ see_also:
 - **biaboro** ('furo da orelha') — furo aberto no lóbulo das orelhas, durante a perfuração do lábio
   inferior dos recém-nascidos (*ipare en-ogwa porododu*); ouvido das armas de fogo (neologismo);
 - **biaboro tadawu**, **biadawu** ('objeto que está dentro da orelha') — designação genérica de
-  qualquer tipo de brinco, chamado também [[boe-e-viadawu|boe e-viadawu]], brinco dos bororo;
+  qualquer tipo de brinco, chamado também [[boe-e-viadawu|boe e-viadawu]], brinco dos Bororo;
 - **biaja** — orifício externo do conduto auditivo; **biaja poro** — conduto auditivo externo;
   **biaja bori** — cerume;
 - **biaja bokwa** ('ausência do conduto auditivo') — surdez, teimosia; **biaja bokwado** — ensurdecer:

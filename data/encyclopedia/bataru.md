@@ -72,7 +72,7 @@ Os autores avaliam assim os trabalhos anteriores:
 - **Guido Boggiani** (divulgado por Frič e Radin, 1906) — cerca de duzentas formas, registradas e
   traduzidas com satisfatória exatidão;
 - **Pe. Giuseppe Pessina** — trabalhou com os **Boku Mogorege** ('habitantes do cerrado'), no planalto
-  a leste de Cuiabá. Os índios a princípio ensinavam pouco e errado, até que o chefe **Meriri
+  a leste de Cuiabá. Os indígenas a princípio ensinavam pouco e errado, até que o chefe **Meriri
   Otoduia**, conhecido como **Uke Iwagu Uo** ou Capitão Major, os persuadiu a ensinar a língua aos
   missionários. Pessina, encarregado dos meninos, fez de cada um deles um pequeno mestre; daí saiu a
   primeira gramática com dicionário, publicada anonimamente em Cuiabá em 1908 (Missão Salesiana 1908);
@@ -84,7 +84,7 @@ Os autores avaliam assim os trabalhos anteriores:
   fidelidade;
 - **Cândido Mariano da Silva Rondon** (1948) — esboço gramatical e vocabulário, rico de material mas
   bastante imperfeito;
-- **Francis Castelnau** (1851) — cerca de cem palavras dos bororo ocidentais, que alguns autores
+- **Francis Castelnau** (1851) — cerca de cem palavras dos Bororo ocidentais, que alguns autores
   confundem com as dos orientais.
 
 ### Estudos sobre o material recolhido
@@ -93,9 +93,9 @@ Os autores avaliam assim os trabalhos anteriores:
   trabalho sério, mas que não distingue as formas ocidentais de Castelnau das orientais de Steinen e
   Boggiani;
 - **Colbacchini** (1925) — estudo fonético, morfológico e sintático muito bem conduzido, com o
-  capítulo "Mutamenti fonetici" e comentários aos textos das lendas;
+  capítulo "Mutamenti fonetici" e comentários aos textos das narrativas tradicionais;
 - **Trombetti** (1926) — estudo comparativo de âmbito muito vasto, baseado em Colbacchini;
-- **Tonelli** (1928) — estudo sobre formas que considera verbos, a partir das lendas recolhidas por
+- **Tonelli** (1928) — estudo sobre formas que considera verbos, a partir das narrativas tradicionais recolhidas por
   Colbacchini.
 
 ### Nova orientação linguística

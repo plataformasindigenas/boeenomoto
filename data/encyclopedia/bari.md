@@ -4,7 +4,7 @@ title: Bari
 variants:
 - bori
 - baire
-abstract: 'Xamã dos espíritos: origem lendária, iniciação, autoridade e deveres, poderes (predição,
+abstract: 'Xamã dos espíritos: origem nas narrativas tradicionais, iniciação, autoridade e deveres, poderes (predição,
   oferta das carnes reservadas, cura de doentes, transformação em fera), classes de xamãs e
   alimentos reservados ao bope.'
 categories:
@@ -29,7 +29,7 @@ see_also:
 - erubo
 ---
 
-**Bari** — variante **bori**; plural **baire** ('índio grande'). Designação:
+**Bari** — variante **bori**; plural **baire** ('indígena grande'). Designação:
 
 1. do xamã dos espíritos;
 2. de qualquer coisa grande, leve, larga, aberta;
@@ -39,7 +39,7 @@ see_also:
 
 ## Preliminares
 
-O **bari**, que chamamos "xamã dos espíritos", é o indivíduo da tribo que mais se destaca aos olhos
+O **bari**, que chamamos "xamã dos espíritos", é o indivíduo do povo que mais se destaca aos olhos
 dos de fora; por isso viajantes e exploradores não deixam de mencioná-lo. Não leva nenhum sinal
 externo do seu cargo, nem na vida cotidiana nem no exercício das funções. É, em regra, um homem,
 mas em tempos bastante recentes houve mulheres com a mesma honra (ver [[bari-aredu]]). Uma aldeia
@@ -52,17 +52,17 @@ prática: se manda alguma coisa, age como chefe; se cura invocando as almas, age
 Vários autores confundem o **bari** com o xamã das almas, ou, como Steinen, com qualquer cantor ou
 chefe de canto (Steinen 1897: 348–350).
 
-## Origem lendária do bari e da reserva dos alimentos
+## Origem do bari e da reserva dos alimentos segundo as narrativas tradicionais
 
-Uma lenda (ver o volume II) narra a origem da reserva de certos alimentos a um ser superior e a
+Uma narrativa tradicional (ver o volume II) narra a origem da reserva de certos alimentos a um ser superior e a
 instituição do seu xamã. Os protagonistas são os espíritos **Meri** e **Ari**, o sol e a lua, que
 tinham tomado forma humana e viviam entre os Bororo, fazendo coisas extraordinárias. **Meri** é o
 próprio **Maereboe-doge Etu-o**, Pai dos Espíritos, morador do **baru kaworu**, céu azul, o mais
 alto. Tendo ele quebrado de propósito uma grande cerâmica dos membros do clã dos **Iwagudu-doge**,
 estes o ofenderam com violentas recriminações, e o espírito vingou-se transformando-os em
-**karawoe**, aves do pantanal. Os índios zombaram dele e fizeram-no subir ao céu com o vento dos
+**karawoe**, aves do pantanal. Os indígenas zombaram dele e fizeram-no subir ao céu com o vento dos
 abanicos; depois fizeram-lhe muitas promessas, como **mori**, retribuição do mal praticado. O
-trecho da lenda que enumera as obrigações dos índios, em tradução livre:
+trecho da narrativa tradicional que enumera as obrigações dos indígenas, em tradução livre:
 
 > *Meri feito subir ao céu.* Então os **Karawoe Kujagureuge** (membros de um subclã dos
 > Iwagudu-doge) fizeram subir ao céu Meri, dizendo-lhe: "Tu não és um ser que deva caminhar e viver
@@ -74,9 +74,9 @@ trecho da lenda que enumera as obrigações dos índios, em tradução livre:
 > ferido, ou levarem à boca esses alimentos, tu te irarás e os farás morrer logo. Esses alimentos
 > te serão oferecidos pela boca de um homem, mas não de um Bororo qualquer."
 
-<!-- O texto bororo interlinear da lenda (pp. 241–242) não está transcrito aqui. -->
+<!-- O texto bororo interlinear da narrativa tradicional (pp. 241–242) não está transcrito aqui. -->
 
-A lenda mostra a pesada taxa a que os Bororo se submeteram, obrigados a oferecer ao xamã dos
+A narrativa tradicional mostra a pesada taxa a que os Bororo se submeteram, obrigados a oferecer ao xamã dos
 espíritos numerosos animais e vegetais sob pena de morte, e a instituição de um intermediário entre
 os homens e os espíritos, a que depois deram o nome de "grande", **bari**.
 
@@ -189,11 +189,11 @@ Quando um bólide passa e cai, o **bari** ganha a máxima importância (ver **ar
 ### Transformação em fera
 
 Os Bororo creem que os **baire**, ainda vivos, podem transformar-se por algum tempo em onças ou
-cobras. Os anciãos do Meruri afirmam que Arigao Koca certa vez virou onça para matar um civilizado,
+cobras. Os anciãos do Meruri afirmam que Arigao Koca certa vez virou onça para matar um não indígena,
 o que os cães impediram. Quando creem que alguém morreu atacado pelo **bari** feito fera, ou de
 doença enviada por ele, dizem **bari u-re ko**, 'o xamã o comeu'; a expressão, traduzida ao pé da
 letra, levou Baldus (1937: 305) a escrever que um velho **bari** de Jarudori, **Ioku Kaworu**,
-'Olho Verde', comia Bororo e brancos.
+'Olho Verde', comia Bororo e não indígenas.
 
 ## Classes de baire
 
@@ -230,7 +230,7 @@ As diferenças principais:
 - o xamã das almas evoca só almas e só por elas é possuído; o **bari**, espíritos;
 - as doenças com que os xamãs são castigados podem ser curadas no xamã das almas, nunca no **bari**;
 - o **bari** transforma-se em onça ou cobra para prejudicar; o xamã das almas, em lontra para pescar,
-  em ave de rapina para caçar pássaros ou em anta para dar carne aos índios;
+  em ave de rapina para caçar pássaros ou em anta para dar carne aos indígenas;
 - o **bari** só exige charutos para iniciar os ritos; o xamã das almas, charutos, água límpida ou
   lodosa, canjica, água adoçada ou vinho de acuri;
 - para o xamã das almas, as doenças vêm das almas; para o **bari**, dos maus espíritos;
@@ -274,7 +274,7 @@ devidas:
   **oturo** e **pagaje**; **pu**, cará; e algumas espigas de **kuiada**, milho, de cada roça.
 
 Steinen (1897: 380–381) afirma que o **bari** se apodera dos melhores animais e frutas e chefia
-caçadas e pescarias; mas os alimentos reservados são os marcados na lenda, muitos animais apreciados
+caçadas e pescarias; mas os alimentos reservados são os marcados na narrativa tradicional, muitos animais apreciados
 (porcos, pacas, tamanduás, quatis, pacus, pintados, dourados) não lhe cabem, e quem determina
 oficialmente caçadas e pescarias são membros do clã dos **Baado Jebage Cobugiwuge**.
 

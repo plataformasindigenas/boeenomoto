@@ -20,7 +20,7 @@ see_also:
 - erubo
 ---
 
-**Boe e-ejiwu** ('aquilo que está sobre o rosto dos bororo') — pintura facial dos bororo. Para as
+**Boe e-ejiwu** ('aquilo que está sobre o rosto dos Bororo') — pintura facial dos Bororo. Para as
 imagens e a organização por metade, clã e subclã, ver [[pinturas-faciais|pinturas faciais]]; para a
 pintura do corpo, [[boe-e-pemegadodu|boe e-pemegadodu]].
 
