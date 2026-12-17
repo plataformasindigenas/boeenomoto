@@ -122,6 +122,43 @@ GLOSSARIO = [
         ("kugaru", "areia", "areia"), ("ri", "pedra, morro", "pedra"),
     ]),
 ]
+# palavras opostas (7 a 8 anos): (palavra, pt, chave no dicionário, emoji)
+OPOSTOS = [
+    (("kurirewu", "grande", "grande", "🐘"), ("pirogo", "pequeno", "pequeno", "🐜")),
+    (("ururewu", "quente", "quente", "🔥"), ("biaku", "frio", "frio", "🧊")),
+    (("meriji", "de dia", "dia", "☀️"), ("boe co", "noite", "noite", "🌙")),
+    (("kigadurewu", "branco", "branco", "⚪"), ("corewu", "preto", "preto", "⚫")),
+    (("jawu ji", "ontem", "ontem", "⬅️"), ("barogwato", "amanhã", "amanhã", "➡️")),
+    (("jekare", "alegria", "alegria", "😄"), ("maekodugodu", "tristeza", "tristeza", "😢")),
+    (("amarewu", "bom", "bom", "👍"), ("beragadurewu", "ruim", "ruim", "👎")),
+    (("imedu", "homem", "homem", "👨"), ("aredu", "mulher", "mulher", "👩")),
+    (("iparedu", "menino", "menino", "👦"), ("nogwaredu", "menina", "menina", "👧")),
+    (("ogwa", "pai", "pai", "👨‍👧"), ("muga", "mãe", "mãe", "👩‍👧")),
+    (("ogwa pega", "avô", "avô", "👴"), ("muga pega", "avó", "avó", "👵")),
+]
+# sinônimos (9 e 10 anos): pares com o mesmo sentido no dicionário; diferenças de uso a pesquisar
+SINONIMOS = [
+    ("perna, coxa", ("pogora", "perna"), ("bopona", "perna")),
+    ("ombro", ("kanao", "ombro"), ("itowuia", "ombro")),
+    ("pescoço", ("itoru", "pescoço"), ("koboa", "pescoço")),
+    ("fogo", ("joru", "fogo"), ("ru", "fogo")),
+    ("medo", ("pagudu", "medo"), ("jokugudu", "medo")),
+    ("grande", ("kurirewu", "grande"), ("korigiri", "grande")),
+    ("pequeno", ("pirogo", "pequeno"), ("biegarewu", "pequeno")),
+    ("fraco", ("kuruporewu", "fraco"), ("rakagirikarewu", "fraco")),
+]
+
+# fotos da Fauna (data/fauna.yaml) para os opostos: (id grande, id pequeno) e (id branco, id preto)
+# só bichos com nome Bororo e sentido em português no dicionário: (id, palavra, pt, chave)
+FAUNA_GRANDE_PEQUENO = [((10, "ki", "anta", "anta"), (26, "kodokodo", "caxinguelê", "caxinguelê")),
+                        ((12, "buke", "tamanduá-bandeira", "tamanduá"), (24, "apogo", "tamanduá-mirim", "tamanduá mirim")),
+                        ((92, "pari", "ema", "ema"), (91, "parikiogodo", "perdiz", "perdiz")),
+                        ((29, "akiwa", "capivara", "capivara"), (39, "kurugo", "preá", "preá")),
+                        ((1, "adugo", "onça-pintada", "onça"), (3, "aimearewu", "gato-mourisco", "gato mourisco"))]
+FAUNA_BRANCO_PRETO = [((63, "bace", "garça", "garça"), (50, "kugu corewu", "coruja preta", "coruja preta"))]
+# bichos com duas formas do nome no dicionário (para pesquisar com os mais velhos, 9 e 10 anos)
+FAUNA_DOIS_NOMES = [(29, "akiwa", "okiwa"), (56, "kudoro", "kudora"), (70, "kadagare", "kadogare")]
+
 CORPO = [  # forma do Dicionário (revisão de 16/12/2026; antes: formas com i- dos textos de Coqueiro)
     ("aora", "cabeça", "cabeça"), ("jeri", "testa", "testa"), ("joku", "olho", "olho"), ("eno", "nariz", "nariz"),
     ("kanao", "ombro", "ombro"), ("kana", "braço", "braço"), ("iera", "mão", "mão"), ("kubaru", "barriga", "barriga"),
@@ -235,10 +272,50 @@ def main():
                 faltas.append((nome, p))
         glossario.append({"grupo": nome, "palavras": ok})
 
+    # opostos e sinônimos: os dois lados precisam conferir no dicionário
+    opostos, sinonimos = [], []
+    for a, b in OPOSTOS:
+        if all(any(x[2] in d for d in D.get(x[0], [])) for x in (a, b)):
+            opostos.append([{"palavra": x[0], "pt": x[1], "emoji": x[3]} for x in (a, b)])
+        else:
+            faltas.append(("opostos", a[0] + "/" + b[0]))
+    for sentido, a, b in SINONIMOS:
+        if all(any(x[1] in d for d in D.get(x[0], [])) for x in (a, b)):
+            defs = {x[0]: next(d for d in D[x[0]] if x[1] in d) for x in (a, b)}
+            sinonimos.append({"sentido": sentido, "palavras": [{"palavra": x[0], "pt": defs[x[0]]} for x in (a, b)]})
+        else:
+            faltas.append(("sinônimos", a[0] + "/" + b[0]))
+
+    # fauna: fotos com crédito
+    import yaml
+    fauna = {x["id"]: x for x in yaml.safe_load(open(os.path.join(RAIZ, "data", "fauna.yaml"), encoding="utf-8"))}
+    def foto(i, palavra=None, pt=None, chave=None):
+        x = fauna[i]
+        img = [a for a in os.listdir(os.path.join(RAIZ, "static", "images")) if a.startswith("fauna_%03d_" % i)]
+        assert img and x.get("pic_credit"), i
+        if palavra:  # nome Bororo precisa estar no dicionário com o sentido em português
+            assert any(chave in d for d in D.get(palavra, [])), (palavra, chave)
+        return {"palavra": palavra, "pt": pt or x["name_portuguese"].split(" / ")[0].split(" (")[0],
+                "img": "../images/" + img[0], "credito": x["pic_credit"]}
+    fauna_opostos = {"grande_pequeno": [[foto(*a), foto(*b)] for a, b in FAUNA_GRANDE_PEQUENO],
+                     "branco_preto": [[foto(*a), foto(*b)] for a, b in FAUNA_BRANCO_PRETO]}
+    entradas = []
+    with open(os.path.join(RAIZ, "data", "dictionary.tsv"), encoding="utf-8") as f:
+        entradas = [(r["entry"].lower(), r["definition"]) for r in csv.DictReader(f, delimiter="\t")]
+    fauna_dois = []
+    for i, a, b in FAUNA_DOIS_NOMES:
+        prova = [e + " = " + d for e, d in entradas if re.search(r"\b%s\b" % a, e) and re.search(r"\b%s\b" % b, e + " " + d)]
+        if prova:
+            fauna_dois.append({**foto(i), "palavra": a, "nomes": [a, b], "dicionario": prova[0][:120]})
+        else:
+            faltas.append(("dois nomes", a + "/" + b))
+
     # áudios do dicionário (só gravações aprovadas, do sentido certo)
     pedidos = [(x["palavra"], x["pt"].split(",")[0].split(" ")[0].lower()) for x in desenhos]
     for g in GLOSSARIO + [("Corpo", CORPO)]:
         pedidos += [(p, chave) for p, pt, chave in g[1]]
+    pedidos += [(x[0], x[2]) for par in OPOSTOS for x in par]
+    pedidos += [x for _, a, b in SINONIMOS for x in (a, b)]
     pedidos += [("i", "árvore")]
     som = audios(pedidos)
     os.makedirs(os.path.join(SAIDA, "audio"), exist_ok=True)
@@ -251,13 +328,21 @@ def main():
     for g in glossario:
         for x in g["palavras"]:
             x["audio"] = caminho_som(x["palavra"])
+    for par in opostos:
+        for x in par:
+            x["audio"] = caminho_som(x["palavra"])
+    for s_ in sinonimos:
+        for x in s_["palavras"]:
+            x["audio"] = caminho_som(x["palavra"])
 
     with open(os.path.join(SAIDA, "caderno-dados.js"), "w", encoding="utf-8") as f:
         f.write("// Caderno de atividades Bororo: palavras com desenho, alfabeto para cobrir e glossário.\n")
         f.write("// Caminhos a partir de static/atividades/. Gerado por scripts/atividades/gerar_caderno.py:\n")
         f.write("// edite o script, não este arquivo.\n")
         for nome, val in (("CADERNO_DESENHOS", desenhos), ("CADERNO_ALFABETO", alfabeto),
-                          ("CADERNO_GLOSSARIO", glossario)):
+                          ("CADERNO_GLOSSARIO", glossario), ("CADERNO_OPOSTOS", opostos),
+                          ("CADERNO_SINONIMOS", sinonimos), ("CADERNO_FAUNA_OPOSTOS", fauna_opostos),
+                          ("CADERNO_FAUNA_DOIS_NOMES", fauna_dois)):
             f.write(f"window.{nome} = {json.dumps(val, ensure_ascii=False, indent=1)};\n")
 
     if "--sem-contornos" not in sys.argv:
@@ -273,6 +358,7 @@ def main():
                 contorno(src, os.path.join(ATIV, x["contorno"]), objeto=objeto)
 
     print(f"{len(som)} áudios:", ", ".join(f"{k}<-{v}" for k, v in sorted(som.items())))
+    print(f"{len(opostos)} pares de opostos, {len(sinonimos)} pares de sinônimos")
     print(f"{len(desenhos)} desenhos, {sum(len(g['palavras']) for g in glossario)} palavras no glossário")
     for f in faltas:
         print("FORA (não confere no dicionário):", f)

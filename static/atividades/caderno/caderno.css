@@ -81,6 +81,7 @@ button.ouvir:hover { background: var(--pena); }
 .festa span { position: absolute; top: -40px; animation: cair 1.8s ease-in forwards; }
 @keyframes cair { to { transform: translateY(105vh) rotate(300deg); opacity: .2; } }
 @media (prefers-reduced-motion: reduce) { .festa { display: none; } }
+@media print { .festa { display: none !important; } }
 .abas button .estrela { margin-left: 4px; }
 button.dica { font: inherit; font-size: 14px; border: 0; background: none; color: var(--cinza); text-decoration: underline; cursor: pointer; padding: 0; justify-self: start; }
 .avaliacao { display: none; }

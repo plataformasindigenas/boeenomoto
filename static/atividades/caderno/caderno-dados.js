@@ -1099,3 +1099,406 @@ window.CADERNO_GLOSSARIO = [
   ]
  }
 ];
+window.CADERNO_OPOSTOS = [
+ [
+  {
+   "palavra": "kurirewu",
+   "pt": "grande",
+   "emoji": "🐘",
+   "audio": ""
+  },
+  {
+   "palavra": "pirogo",
+   "pt": "pequeno",
+   "emoji": "🐜",
+   "audio": ""
+  }
+ ],
+ [
+  {
+   "palavra": "ururewu",
+   "pt": "quente",
+   "emoji": "🔥",
+   "audio": ""
+  },
+  {
+   "palavra": "biaku",
+   "pt": "frio",
+   "emoji": "🧊",
+   "audio": ""
+  }
+ ],
+ [
+  {
+   "palavra": "meriji",
+   "pt": "de dia",
+   "emoji": "☀️",
+   "audio": ""
+  },
+  {
+   "palavra": "boe co",
+   "pt": "noite",
+   "emoji": "🌙",
+   "audio": ""
+  }
+ ],
+ [
+  {
+   "palavra": "kigadurewu",
+   "pt": "branco",
+   "emoji": "⚪",
+   "audio": "caderno/audio/kigadurewu.webm"
+  },
+  {
+   "palavra": "corewu",
+   "pt": "preto",
+   "emoji": "⚫",
+   "audio": ""
+  }
+ ],
+ [
+  {
+   "palavra": "jawu ji",
+   "pt": "ontem",
+   "emoji": "⬅️",
+   "audio": ""
+  },
+  {
+   "palavra": "barogwato",
+   "pt": "amanhã",
+   "emoji": "➡️",
+   "audio": ""
+  }
+ ],
+ [
+  {
+   "palavra": "jekare",
+   "pt": "alegria",
+   "emoji": "😄",
+   "audio": ""
+  },
+  {
+   "palavra": "maekodugodu",
+   "pt": "tristeza",
+   "emoji": "😢",
+   "audio": ""
+  }
+ ],
+ [
+  {
+   "palavra": "amarewu",
+   "pt": "bom",
+   "emoji": "👍",
+   "audio": ""
+  },
+  {
+   "palavra": "beragadurewu",
+   "pt": "ruim",
+   "emoji": "👎",
+   "audio": ""
+  }
+ ],
+ [
+  {
+   "palavra": "imedu",
+   "pt": "homem",
+   "emoji": "👨",
+   "audio": ""
+  },
+  {
+   "palavra": "aredu",
+   "pt": "mulher",
+   "emoji": "👩",
+   "audio": ""
+  }
+ ],
+ [
+  {
+   "palavra": "iparedu",
+   "pt": "menino",
+   "emoji": "👦",
+   "audio": ""
+  },
+  {
+   "palavra": "nogwaredu",
+   "pt": "menina",
+   "emoji": "👧",
+   "audio": ""
+  }
+ ],
+ [
+  {
+   "palavra": "ogwa",
+   "pt": "pai",
+   "emoji": "👨‍👧",
+   "audio": ""
+  },
+  {
+   "palavra": "muga",
+   "pt": "mãe",
+   "emoji": "👩‍👧",
+   "audio": ""
+  }
+ ],
+ [
+  {
+   "palavra": "ogwa pega",
+   "pt": "avô",
+   "emoji": "👴",
+   "audio": ""
+  },
+  {
+   "palavra": "muga pega",
+   "pt": "avó",
+   "emoji": "👵",
+   "audio": "caderno/audio/muga_pega.webm"
+  }
+ ]
+];
+window.CADERNO_SINONIMOS = [
+ {
+  "sentido": "perna, coxa",
+  "palavras": [
+   {
+    "palavra": "pogora",
+    "pt": "coxa, perna",
+    "audio": "caderno/audio/pogora.webm"
+   },
+   {
+    "palavra": "bopona",
+    "pt": "coxa, perna",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "sentido": "ombro",
+  "palavras": [
+   {
+    "palavra": "kanao",
+    "pt": "ombro; espinha do rosto",
+    "audio": ""
+   },
+   {
+    "palavra": "itowuia",
+    "pt": "ombro ver kanao kanaora;",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "sentido": "pescoço",
+  "palavras": [
+   {
+    "palavra": "itoru",
+    "pt": "pescoço",
+    "audio": "caderno/audio/itoru.webm"
+   },
+   {
+    "palavra": "koboa",
+    "pt": "pescoço",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "sentido": "fogo",
+  "palavras": [
+   {
+    "palavra": "joru",
+    "pt": "fogo",
+    "audio": ""
+   },
+   {
+    "palavra": "ru",
+    "pt": "fogo",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "sentido": "medo",
+  "palavras": [
+   {
+    "palavra": "pagudu",
+    "pt": "medo, temor, receio; ter medo, temer, recear",
+    "audio": "caderno/audio/pagudu.webm"
+   },
+   {
+    "palavra": "jokugudu",
+    "pt": "ter medo, ter receio, espanto",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "sentido": "grande",
+  "palavras": [
+   {
+    "palavra": "kurirewu",
+    "pt": "grande",
+    "audio": ""
+   },
+   {
+    "palavra": "korigiri",
+    "pt": "grande, bastante",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "sentido": "pequeno",
+  "palavras": [
+   {
+    "palavra": "pirogo",
+    "pt": "pequeno",
+    "audio": ""
+   },
+   {
+    "palavra": "biegarewu",
+    "pt": "pequeno",
+    "audio": ""
+   }
+  ]
+ },
+ {
+  "sentido": "fraco",
+  "palavras": [
+   {
+    "palavra": "kuruporewu",
+    "pt": "fraco",
+    "audio": ""
+   },
+   {
+    "palavra": "rakagirikarewu",
+    "pt": "fraco",
+    "audio": ""
+   }
+  ]
+ }
+];
+window.CADERNO_FAUNA_OPOSTOS = {
+ "grande_pequeno": [
+  [
+   {
+    "palavra": "ki",
+    "pt": "anta",
+    "img": "../images/fauna_010_ki.jpg",
+    "credito": "© Bernard DUPONT from FRANCE, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   {
+    "palavra": "kodokodo",
+    "pt": "caxinguelê",
+    "img": "../images/fauna_026_kodokodo.jpg",
+    "credito": "© Manu Alves, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  ],
+  [
+   {
+    "palavra": "buke",
+    "pt": "tamanduá-bandeira",
+    "img": "../images/fauna_012_buke.jpg",
+    "credito": "© Malene Thyssen, CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   {
+    "palavra": "apogo",
+    "pt": "tamanduá-mirim",
+    "img": "../images/fauna_024_apogo.jpg",
+    "credito": "© Bernard DUPONT from FRANCE, CC BY-SA 2.0, via Wikimedia Commons"
+   }
+  ],
+  [
+   {
+    "palavra": "pari",
+    "pt": "ema",
+    "img": "../images/fauna_092_pari.jpg",
+    "credito": "© Rufus46, CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   {
+    "palavra": "parikiogodo",
+    "pt": "perdiz",
+    "img": "../images/fauna_091_parikiogodo.jpg",
+    "credito": "© Bruno Girin, CC BY-SA 2.0, via Wikimedia Commons"
+   }
+  ],
+  [
+   {
+    "palavra": "akiwa",
+    "pt": "capivara",
+    "img": "../images/fauna_029_akiwa.jpg",
+    "credito": "© Clodomiro Esteves Junior, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
+    "palavra": "kurugo",
+    "pt": "preá",
+    "img": "../images/fauna_039_kurugo.jpg",
+    "credito": "© Petra Karstedt (= PetraK;  www.Tiermotive.de), CC BY-SA 2.0 de, via Wikimedia Commons"
+   }
+  ],
+  [
+   {
+    "palavra": "adugo",
+    "pt": "onça-pintada",
+    "img": "../images/fauna_001_adugo.jpg",
+    "credito": "© Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
+    "palavra": "aimearewu",
+    "pt": "gato-mourisco",
+    "img": "../images/fauna_003_aimearewy.jpg",
+    "credito": "© Ben Jobson, CC BY 4.0, via Wikimedia Commons"
+   }
+  ]
+ ],
+ "branco_preto": [
+  [
+   {
+    "palavra": "bace",
+    "pt": "garça",
+    "img": "../images/fauna_063_bace_kuorewy.jpg",
+    "credito": "© Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
+    "palavra": "kugu corewu",
+    "pt": "coruja preta",
+    "img": "../images/fauna_050_kugu_corewy.jpg",
+    "credito": "© Luizalves1990, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  ]
+ ]
+};
+window.CADERNO_FAUNA_DOIS_NOMES = [
+ {
+  "palavra": "akiwa",
+  "pt": "Capivara",
+  "img": "../images/fauna_029_akiwa.jpg",
+  "credito": "© Clodomiro Esteves Junior, CC BY-SA 4.0, via Wikimedia Commons",
+  "nomes": [
+   "akiwa",
+   "okiwa"
+  ],
+  "dicionario": "akiwa (okiwa) = capivara"
+ },
+ {
+  "palavra": "kudoro",
+  "pt": "Arara-azul-grande",
+  "img": "../images/fauna_056_kudoro.jpg",
+  "credito": "© Leonardo Ramos, CC BY-SA 4.0, via Wikimedia Commons",
+  "nomes": [
+   "kudoro",
+   "kudora"
+  ],
+  "dicionario": "kudora (vrt. de kudoro pl. kudoroe) = araraúna ou arara azul ou arara preta; tipo de prego ornamental; qualquer objeto o"
+ },
+ {
+  "palavra": "kadagare",
+  "pt": "Martim Pescador",
+  "img": "../images/fauna_070_kadagare.jpg",
+  "credito": "© Joao Quental, CC BY 2.0, via Wikimedia Commons",
+  "nomes": [
+   "kadagare",
+   "kadogare"
+  ],
+  "dicionario": "kadagare (ou kadogare) = variedade de pequeno martim-pescador/guarda-rios (gênero Chloroceryle)"
+ }
+];
