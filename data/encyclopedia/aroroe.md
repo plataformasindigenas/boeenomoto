@@ -22,7 +22,7 @@ see_also:
 **Aroroe** — plural de [[aroro]]. Designa as larvas da mariposa *Pseudosphinx tetrio* e os membros,
 homens e mulheres, de um clã da metade dos [[tugarege|Tugarege]] cujo principal símbolo é essa
 larva. Os membros do clã chamam-se também [[aije-are|Aije Are]] ou **Aijedoge**, porque o
-[[aije]], zunidor de madeira, lhes pertence. Para pormenores, ver [[boe-ewa]].
+[[aije]], zunidor de madeira, lhes pertence. Para pormenores, ver [[boe-ewa|boe e-wa]].
 
 ## Subclãs
 

@@ -24,7 +24,7 @@ see_also:
 
 1. das grutas onde antigamente os Bororo costumavam depositar os ossos dos seus mortos, como as
    da região de **Cibae Eiari**, cujo relevo montanhoso é cheio de grutas onde se depositavam as
-   cestas funerárias (ver [[cibae-eiari]] e [[aroe-eiao]]);
+   cestas funerárias (ver [[cibae-eiari|cibae eiari]] e [[aroe-eiao|aroe eiao]]);
 2. de um trecho do curso do **Pogubo**, rio Vermelho, entre a localidade de Jarudori e a cidade de
    Rondonópolis.
 

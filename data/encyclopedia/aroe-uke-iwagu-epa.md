@@ -18,6 +18,6 @@ see_also:
 
 **Aroe Uke Iwagu Epa** ('morto cujo alimento foi uma centopeia') — apelido dado a um morto cujo
 representante matou uma onça que tinha nas entranhas restos de centopeia. O nome ritual do morto
-depende de circunstâncias como esta. Para pormenores, ver [[adugo-biri]].
+depende de circunstâncias como esta. Para pormenores, ver [[adugo-biri|adugo biri]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 172.

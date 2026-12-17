@@ -20,7 +20,7 @@ see_also:
 invocação a eles.
 
 A cerimônia realiza-se antes de uma caçada ou pescaria coletiva, quando estão ausentes o
-[[aroe-etawara-are]], xamã das almas, e o [[bari]], xamã dos espíritos. Não se deve confundir esta
+[[aroe-etawara-are|aroe etawara are]], xamã das almas, e o [[bari]], xamã dos espíritos. Não se deve confundir esta
 invocação com a representação [[moto-bodudoge-aroe|Moto Bodudoge Aroe]].
 
 Um Bororo que conheça as tradições, num lugar qualquer fora da aldeia e perto dela, sopra com a

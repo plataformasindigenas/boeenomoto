@@ -30,7 +30,7 @@ extremidade de uma estaca, firmemente cravada no fundo da água.
 ## O antigo sistema de sepultamento
 
 Antigamente os mortos não eram afundados em lagoas, mas simplesmente enterrados, como se pode
-deduzir da tradição que narra a origem do primeiro [[aroe-etawara-are]], xamã das almas, e de
+deduzir da tradição que narra a origem do primeiro [[aroe-etawara-are|aroe etawara are]], xamã das almas, e de
 outra que fala da antiga e célebre aldeia [[arigao-bororo|Arigao Bororo]], Aldeia do Cão. Uma
 terceira tradição afirma que em outros tempos as cestas funerárias eram depositadas em grutas (ver
 **Cibae Eiari**).

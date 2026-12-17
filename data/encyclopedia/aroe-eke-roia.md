@@ -16,6 +16,6 @@ see_also:
 ---
 
 **Aroe eke roia** ('canto dedicado às almas') — designação genérica de qualquer canto do
-[[aroe-etawara-are]], xamã das almas, durante um [[itaga]], funeral.
+[[aroe-etawara-are|aroe etawara are]], xamã das almas, durante um [[itaga]], funeral.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 113.

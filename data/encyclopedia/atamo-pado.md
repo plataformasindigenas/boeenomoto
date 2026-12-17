@@ -17,7 +17,7 @@ see_also:
 ---
 
 **Atamo Pado** — antepassada, progenitora dos membros do subclã dos [[aroroe|Aroroe]]
-**Cobugiwuge**. Ver [[boe-ewa]].
+**Cobugiwuge**. Ver [[boe-ewa|boe e-wa]].
 
 Nome próprio: ver também o volume II da *Enciclopédia Bororo*.
 

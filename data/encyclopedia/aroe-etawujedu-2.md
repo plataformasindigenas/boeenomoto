@@ -26,7 +26,7 @@ Acontece às vezes que os **iadumage**, representantes de alguns mortos, ou outr
 matar uma onça que sirva de [[mori]], retribuição aos parentes de um morto, mesmo depois de muito
 tempo. Nesse caso, como para compensar a demora, os Bororo promovem, em homenagem aos mortos cujos
 parentes ainda não receberam o mori, um longo período de festejos, no qual, em certos momentos, se
-usam também longas cabeleiras postiças de fibras de tucum (ver [[aroe-etaga]]). A maior parte das
+usam também longas cabeleiras postiças de fibras de tucum (ver [[aroe-etaga|aroe etaga]]). A maior parte das
 solenidades realiza-se no **bai mana gejewu**, casa central. O ciclo abre-se no começo da
 estação das chuvas e fecha-se com o fim da estação seca. Consiste essencialmente em danças e cantos
 ao redor dos **powaridoge aroe**, instrumentos de sopro em memória de um morto.

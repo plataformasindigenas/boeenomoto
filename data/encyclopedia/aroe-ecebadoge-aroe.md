@@ -18,8 +18,8 @@ see_also:
 **Aroe Ecebadoge Aroe** — os Gaviões-Reais. Representação privativa do clã dos
 [[apiborege|Apiborege]], que convidam um **Baado Jeba Cebegiwu** para interpretar o **Aroe Eceba
 Coreu** e um **Baado Jeba Cobugiwu** para personificar o **Aroe Eceba Tororeu**. Uma
-representação semelhante realiza-se na festa em honra do matador de um [[aroe-eceba]],
-gavião-real. Ver [[aroe-etawujedu]].
+representação semelhante realiza-se na festa em honra do matador de um [[aroe-eceba|aroe eceba]],
+gavião-real. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 ## Atores
 
@@ -31,7 +31,7 @@ gavião-real. Ver [[aroe-etawujedu]].
   tabatinga.
 
 Ambos cingem na cabeça um ou mais **pariko**, grande diadema de penas, encimados pela coroa
-[[aroe-eceba]], de penas de gavião-real. Na cintura levam o **toro**, tanga de broto de palmeira
+[[aroe-eceba|aroe eceba]], de penas de gavião-real. Na cintura levam o **toro**, tanga de broto de palmeira
 babaçu.
 
 ## A representação

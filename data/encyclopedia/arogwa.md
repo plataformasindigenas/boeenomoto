@@ -23,6 +23,6 @@ see_also:
 Por ser um animal cujo simples contato pode causar gravíssimos males aos Bororo, por influência de
 uma força misteriosa que dele emana, os Bororo evitam até pronunciar o seu verdadeiro nome, que é
 [[uwai]]. Por isso usam no seu lugar a palavra arogwa. O jacaré é reservado ao [[bari]], xamã dos
-espíritos, a quem é levado quando capturado (ver também [[aroe-eke-jorubo]]).
+espíritos, a quem é levado quando capturado (ver também [[aroe-eke-jorubo|aroe eke jorubo]]).
 
 *Fonte:* Albisetti & Venturelli (1962), p. 173.

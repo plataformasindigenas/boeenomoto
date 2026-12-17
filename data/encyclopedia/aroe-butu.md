@@ -14,7 +14,7 @@ see_also:
 - aroe
 ---
 
-**Aroe butu** ('queda de uma alma') — estrondo produzido por um [[aroe-kodu]], aerólito; fenômeno
+**Aroe butu** ('queda de uma alma') — estrondo produzido por um [[aroe-kodu|aroe kodu]], aerólito; fenômeno
 atmosférico que, na crença bororo, significa a queda de uma alma.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 108.

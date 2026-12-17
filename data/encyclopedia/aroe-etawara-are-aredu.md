@@ -14,6 +14,6 @@ see_also:
 ---
 
 **Aroe etawara are aredu** ('xamã das almas mulher') — mulher que exerce as funções de
-[[aroe-etawara-are]], xamã das almas.
+[[aroe-etawara-are|aroe etawara are]], xamã das almas.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 120.

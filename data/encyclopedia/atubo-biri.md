@@ -14,7 +14,7 @@ see_also:
 - atubo-burea
 ---
 
-**Atubo biri** — pele de **atubo**, veado-galheiro (*Odocoileus* sp.); tipo de [[boe-ekudawu]],
+**Atubo biri** — pele de **atubo**, veado-galheiro (*Odocoileus* sp.); tipo de [[boe-ekudawu|boe e-kudawu]],
 esteira dos Bororo.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 180.

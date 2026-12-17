@@ -16,6 +16,6 @@ see_also:
 ---
 
 **Aroe ewari** — tipo de instrumento musical de sopro, de palheta batente. Ver [[akodo]] e
-[[aroe-eke-powari-iwo]].
+[[aroe-eke-powari-iwo|aroe eke powari iwo]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 162.

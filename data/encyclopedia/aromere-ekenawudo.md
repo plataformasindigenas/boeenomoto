@@ -17,6 +17,6 @@ see_also:
 ---
 
 **Aromere Ekenawudo** — célebre antepassada, progenitora dos membros do subclã dos
-[[bokodori-ecerae|Bokodori Ecerae]] **Cebegiwuge**. Ver [[boe-ewa]].
+[[bokodori-ecerae|Bokodori Ecerae]] **Cebegiwuge**. Ver [[boe-ewa|boe e-wa]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 175.

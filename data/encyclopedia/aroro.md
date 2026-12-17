@@ -18,7 +18,7 @@ see_also:
 
 **Aroro** — larva da mariposa esfingídea *Pseudosphinx tetrio*. Tem a cabeça vermelha e o corpo
 listrado de faixas amarelas e pretas. É o principal símbolo do clã dos [[aroroe|Aroroe]], da
-metade dos [[tugarege|Tugarege]]. Para pormenores, ver [[boe-ewa]].
+metade dos [[tugarege|Tugarege]]. Para pormenores, ver [[boe-ewa|boe e-wa]].
 
 ## Objetos com o nome aroro
 
