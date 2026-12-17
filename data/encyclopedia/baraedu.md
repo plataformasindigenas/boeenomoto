@@ -8,10 +8,11 @@ abstract: 'Civilizado (não indígena): o primeiro contato, as colônias do Pogu
 categories:
 - sociedade/contato
 - etnografia/história
-date: '2026-12-16'
+date: '2026-12-17'
 images: []
 references:
 - Albisetti1962aEnciclopedia
+- Novaes1997Play
 see_also:
 - bokodori-ecerae
 - aroe
@@ -122,3 +123,7 @@ quilômetros de distância.
 - **baraeredu**, plural **baraereme** — mulher não indígena.
 
 *Fonte:* Albisetti & Venturelli (1962), pp. 216–222.
+
+## Barae na vida bororo recente
+
+Nos anos 1980, chamar um Bororo de **barae** era uma ofensa: os moradores das aldeias consideradas mais tradicionais usavam a palavra para os parentes das aldeias missionárias que não sabiam chorar ritualmente nem cantar. Os não indígenas aparecem também no ritual: numa pantomima chamada **baraedu ku kuri**, fotografada em Tadarimana em 1975, os Bororo imitam os não indígenas.

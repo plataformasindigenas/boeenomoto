@@ -18,6 +18,7 @@ references:
 - Colbacchini1925aI
 - Crocker1985Vital
 - Fabian1992SpaceTime
+- Novaes1997Play
 see_also:
 - ecerae
 - boe-ewa
@@ -42,7 +43,7 @@ O primeiro chefe do clã em dignidade é **Kaigu**, dos Bokodori Ecerae Cobugiwu
 
 ## Totens e primazias
 
-Os principais totens do clã são o tatu-canastra (**bokodori**), a araracanga ([[cibae]]) e o dourado ([[okoge]]). Entre as espécies e coisas sobre as quais o clã tem primazia estão também o algodão ([[akigu]]), o tico-tico-rei (**aogwa**), o joão-pinto ([[bataro]]), o cancã ([[cinadatao]]), uma variedade de martim-pescador (**kadogare**), o grande caracol ([[ruwo]]), o morro [[cibae-eiari|Cibae Eiari]], a flauta **ika**, a cânula [[poiwo]], com que se serve o vinho de acuri, certos brincos ([[boaro]]), os cintos e colares **koe** e **koerewu** e os próprios não indígenas (**barae**). Outras listas acrescentam o tatu **iturawori**, o dourado pequeno (**okogearege**) e o japu pequeno (**ciwabo**). Segundo uma narrativa, foram os Bokodori que inventaram o pente ([[puduga]]). O tatu **jerego** não é celebrado por nenhuma representação funerária, mas serve para designar os membros do clã.
+Os principais totens do clã são o tatu-canastra (**bokodori**), a araracanga ([[cibae]]) e o dourado ([[okoge]]). Entre as espécies e coisas sobre as quais o clã tem primazia estão também o algodão ([[akigu]]), o tico-tico-rei (**aogwa**), o joão-pinto ([[bataro]]), o cancã ([[cinadatao]]), uma variedade de martim-pescador (**kadogare**), o grande caracol ([[ruwo]]), o morro [[cibae-eiari|Cibae Eiari]], a flauta **ika**, a cânula [[poiwo]], com que se serve o vinho de acuri, certos brincos ([[boaro]]), os cintos e colares **koe** e **koerewu** e os próprios não indígenas (**barae**). Os não indígenas são, aliás, contados como membros do clã: no funeral bororo feito em 1986 para os ossos de um missionário, foram homens da metade [[tugarege|Tugarege]] que os exumaram e lavaram, como se faz com os mortos Bokodori Ecerae. Outras listas acrescentam o tatu **iturawori**, o dourado pequeno (**okogearege**) e o japu pequeno (**ciwabo**). Segundo uma narrativa, foram os Bokodori que inventaram o pente ([[puduga]]). O tatu **jerego** não é celebrado por nenhuma representação funerária, mas serve para designar os membros do clã.
 
 A primazia sobre o **ika** liga-se, nas narrativas tradicionais, ao herói [[baitogogo|Baitogogo]]: os Bokodori Ecerae são tidos como seus "filhos", e o ika, feito de madeira de jatobá, é o instrumento que soa quando Baitogogo, depois de morto, aparece na aldeia como Bakororo. Nas mesmas narrativas, assim como Baitogogo criou os rios, os Bokodori Ecerae criaram as montanhas, e uma delas conta a viagem de exploração do clã, durante a qual foram dando nome aos lugares por onde passavam.
 
