@@ -8,10 +8,13 @@ abstract: Categoria de espíritos da cosmologia bororo, associada ao Pai dos Esp
 categories:
 - cosmologia
 - cosmologia/religião
-date: '2026-02-18'
-references: []
+date: '2026-12-17'
+references:
+- Viertler1982Aroe
 see_also:
 - bari
+- bope
+- meri-1
 - aroe
 - boe
 - aroe-kodu
@@ -153,3 +156,11 @@ Entretanto, registros posteriores demonstram que narrativas e práticas ligadas 
 - o sistema xamânico ligado aos espíritos (*maereboe*)
 
 Assim, não se trata necessariamente de uma religião “estrangeira”, mas de uma dupla organização interna da cosmologia bororo.
+
+---
+
+## Os senhores dos animais
+
+Os maereboe são também "senhores dos animais". Cada um é dono de uma espécie animal e controla os seus movimentos e o seu alimento: o espírito da onça controla tudo o que as onças comem, o da anta tudo o que as antas comem. Há entre eles uma hierarquia, e os senhores dos carnívoros estão acima dos senhores dos herbívoros, porque os primeiros comem os segundos. Muitos astros levam nomes de espécies animais e estão ligados aos maereboe, cuja presença no céu marca as estações e a época certa de caçar cada animal. Revelam-se aos xamãs em forma de animal, com assobios e falas, e o [[bari]] é o seu representante na aldeia. Antes das grandes caçadas, os senhores dos animais são invocados em cantos e esperam que a carne seja repartida em seu nome, com direito à primeira porção. Irritam-se quando os caçadores matam sem medida, recusam os animais enviados ou não repartem a carne.
+
+O [[bope|bope]] presente nos animais e nas plantas que os Bororo comem é como os olhos e os ouvidos do grande maereboe do céu, que observa o modo como a carne é esquartejada, benzida e repartida e o modo como as pessoas se tratam. Por isso a quebra das regras de conduta é a explicação mais importante para a morte de um Bororo. Segundo uma narrativa, foi [[meri-1|Meri]], o Sol, que, depois de quebrar a grande panela das aves **karawoe**, voou para o céu e tornou-se o chefe dos bope do céu.
