@@ -10,14 +10,17 @@ categories:
 - ritual/funeral
 - organização-social/clãs
 - organização-social/metades
-date: '2026-11-27'
+date: '2026-12-17'
 images: []
 references:
 - Albisetti1962aEnciclopedia
+- Viertler1982Aroe
 - Colbacchini1925aI
 - Colbacchini1942aOs
 - Colbacchini1919A
 see_also:
+- aroe-maiwu
+- bai-mana-gejewu
 - aroe
 - itaga
 - aroe-etawujedu-2
@@ -177,5 +180,13 @@ A numeração é a de Albisetti e Venturelli (1962, pp. 123–162).
 - [[tudoe-aroe|Tudoe Aroe]], os Caburés-do-Sol (clã dos Apiborege);
 - [[tugodoge-aroe|Tugodoge Aroe]], os Espíritos Tugodoge (clã dos Iwagududoge);
 - [[utobagadoge-aroe|Utobagadoge Aroe]], os Espíritos Utobagadoge (clã dos Paiwoe).
+
+## As representações, os donos e o prestígio
+
+As representações dividem as pessoas em dois grupos. De um lado ficam os atores, que representam os **aroe** e por isso têm direito a ser pintados, enfeitados e alimentados. Do outro ficam os donos das representações, em geral da outra metade. Os enfeites e as pinturas são propriedade dos donos, guardados na casa das suas irmãs e cuidados pelos maridos delas, e por isso os donos se dizem também donos dos "caminhos dos enfeites". Para serem usados, os enfeites são levados quase sempre à casa central ([[bai-mana-gejewu|bai mana gejewu]]), onde são amarrados com força no corpo e na cabeça dos dançarinos.
+
+A quantidade e a qualidade das representações de um funeral dependem sobretudo do prestígio do morto e dos seus parentes próximos, os chefes dos clãs. A morte de um grande chefe pede as representações de todos os aroe, enquanto para uma pessoa comum bastam algumas, sempre com a dos zunidores ([[aije]]) e a dos cilindros de buriti. Pesam também a vontade e a saúde do chefe da aldeia que conhece os cantos. As crianças muito pequenas, cujos ossos são moles demais para o segundo enterro, recebem um enterro só, com o canto maior. As representações dos três últimos dias, antes da lavagem dos ossos, são quase obrigatórias.
+
+As representações tinham também efeitos sobre a população das aldeias. Os funerais reuniam os moradores e muitos visitantes, parentes de clã do morto, que cantavam, dançavam, prestavam serviços e às vezes ficavam. Os grandes aroe, com os enfeites mais trabalhados, correspondiam aos momentos de maior concentração de gente, alimento e matéria-prima. Segundo a tradição, uma nova aldeia só se tornava de fato um **bororo**, e não um simples lugar de moradia, quando conseguia reter os ossos de um morto e celebrar o seu funeral.
 
 *Fonte:* Albisetti & Venturelli (1962), pp. 120–162.

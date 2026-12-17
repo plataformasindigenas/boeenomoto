@@ -2,17 +2,19 @@
 id: ari
 title: Ari
 variants: []
-abstract: 'A lua e o espírito Ari: a explicação bororo das fases da lua, o caminho de volta
-  da lua e os eclipses.'
+abstract: 'A lua e o espírito Ari: a explicação bororo das fases da lua, o caminho de volta da lua, os eclipses e Ari nas narrativas tradicionais.'
 categories:
 - cosmologia/mitologia
 - cosmologia/espírito
 - organização-social/clãs
-date: '2026-11-27'
+date: '2026-12-17'
 images: []
 references:
 - Albisetti1962aEnciclopedia
+- Viertler1982Aroe
 see_also:
+- aroe-maiwu
+- meri-1
 - maereboe
 - bari
 - aria
@@ -48,5 +50,11 @@ espírito que carrega o metal luminoso, esconde o rosto e o metal. Os eclipses s
 prenúncios de luto e de sangue e causam grande terror. Durante o eclipse, o [[bari]], xamã dos
 espíritos, realiza imediatamente seus esconjuros, invocando os espíritos e predizendo desgraças
 que, às vezes, se verificam com uma realidade assustadora.
+
+## Ari nas narrativas
+
+Ari, a Lua, é o irmão mais novo e menos poderoso de [[meri-1|Meri]], o Sol. Numa das narrativas, morreu queimado numa caçada com fogo, no alto de uma árvore, e foi comido pelo lobinho. Meri esfolou o lobinho e reconstruiu o irmão com o que restava dele: um cupinzeiro serviu de cabeça, e galhos colados com resina fizeram os braços e as pernas. Em outra, foi Ari quem matou Meri por engano, com uma flecha, e passou a vagar como um enlutado abandonado, até que o irmão voltou, transformado em peixe dourado, para alimentá-lo. Nessas narrativas, a morte e a recomposição do corpo de Ari lembram o tratamento dos ossos nos funerais, e a dupla Meri e Ari é o modelo do representante vivo que cuida do morto ([[aroe-maiwu|aroe maiwu]]).
+
+Ari perde sempre para o irmão mais velho, que fica com os enfeites mais bonitos. Por uma trapaça de Meri, Ari deve nascer, crescer e morrer de novo, e é o Sol que o apaga ao amanhecer. Os meses bororo são contados pelas aparições da Lua.
 
 *Fonte:* Albisetti & Venturelli (1962), pp. 91–92.

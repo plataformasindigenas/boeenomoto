@@ -12,10 +12,11 @@ categories:
 - cosmologia/espírito
 - saúde
 - sociedade/reciprocidade
-date: '2026-12-16'
+date: '2026-12-17'
 images: []
 references:
 - Albisetti1962aEnciclopedia
+- Viertler1982Aroe
 see_also:
 - bope
 - aroe-etawara-are
@@ -285,5 +286,13 @@ poro**, pequena janela retangular no pescoço, que serve de embocadura em instru
 **arigao bari**; **bari iku**, cordel preso ao pescoço, para carregá-lo caído nas costas; **bari
 iwo**, pequena taquara adaptada ao furo do pescoço, com uma lingueta batente que produz o som;
 **bari pera**, parte inferior esferoidal; **bari u-po poro**, orifício da parte mais dilatada.
+
+## O bari, os bope e a cura
+
+O bari é o representante dos [[bope|bope]] e dos [[maereboe|maereboe]], os "senhores dos animais", na aldeia dos vivos. Por meio do seu espírito guardião, conhece os movimentos da caça e da pesca e prevê curas, calamidades e mortes. O contraste com o [[aroe-etawara-are|aroe etawara are]], xamã das almas, aparece até no comportamento: quando recebe os seus espíritos, o bari grita, gesticula e transpira, enquanto o xamã das almas fala baixo e com calma. Os missionários salesianos viram nessa diferença a soma de dois sistemas de crenças, sendo o do bari o mais recente, mas os dois estão muito ligados: todas as almas, de pessoas comuns ou de bari, podem encarnar em animais.
+
+O bari deve levar uma vida controlada, sobretudo nas relações sexuais e no trato com os outros, e os seus excessos são punidos pelo próprio espírito guardião, muitas vezes um bari já morto. Alguns xamãs dos espíritos e alguns grandes chefes preferiam morar em casas afastadas da aldeia, para conviver melhor com os seus espíritos.
+
+A oferta dos alimentos reservados ao bope é uma forma de proteção: o espírito do animal abatido, como uma pessoa, pensa em vingança, e o bari, que controla os espíritos dos animais e das plantas oferecidos, tem o direito da primeira porção. Na cura, o bari tira a doença do corpo com baforadas de tabaco, massagens e sucções, e mostra depois o que a causava, como pedrinhas, carvão ou besouros. Nos funerais, pode imitar a voz do jacaré para pôr em marcha a representação dos zunidores. Quando morre um bari, o seu arco, as suas flechas, as redes e os objetos usados nas ofertas são amarrados a uma estaca no fundo da água, e a sua grande panela é deixada inteira ao pé de um jatobá ou de um paredão.
 
 *Fonte:* Albisetti & Venturelli (1962), pp. 239–255.

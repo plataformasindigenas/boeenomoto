@@ -10,11 +10,15 @@ categories:
 - ritual/funeral
 - ritual/representações
 - organização-social/clãs
-date: '2026-11-27'
+date: '2026-12-17'
 images: []
 references:
 - Albisetti1962aEnciclopedia
+- Viertler1982Aroe
 see_also:
+- aroe-maiwu
+- baitogogo
+- aroroe
 - aije-are
 - aijedoge-aroe
 - aije-epa
@@ -193,5 +197,13 @@ curta, que une as extremidades no sentido da largura.
   Jebage Cebegiwuge Boe Eiadadawuge**. Cada um destes zunidores pode ser denominado também aije
   aredu, zunidor fêmea, por causa dos desenhos de suas bordas, que estilizam os genitais externos
   femininos.
+
+## O zunidor no funeral
+
+O zunidor pertence aos [[aroroe|Aroroe]], o clã de [[baitogogo|Baitogogo]], e a sua representação é dada aos homens da metade [[ecerae|Ecerae]], que os Aroroe consideram seus "pais". Está associado aos animais que vivem na lama, como a ariranha, a capivara, a sucuri e os sapos. A cerimônia, os **aijedoge aroe**, começa no **aije muga**, a clareira a oeste da aldeia, ligada ao lado dos mortos, e marca o início da lavagem e da ornamentação dos ossos.
+
+Num funeral em Tadarimana, em 1978, foram distribuídos oito zunidores, pintados de modos diferentes, a oito homens Ecerae, com cantos e uma etiqueta própria. Pintados de tabatinga e enfeitados com folhas de acumã, os atores ficaram de gatinhas diante dos zunidores fincados em fila no chão da clareira. Um deles tinha nas costas o desenho do cágado. O [[bari|bari]] imitou a voz do jacaré para espantá-los, e eles entraram na aldeia rosnando como onças e jogando bolas de lama, enquanto as mulheres se fechavam em casa, protegendo os olhos e os dos filhos de colo. Segundo uma leitura antiga, a cerimônia representa uma caçada de onças e lembra a luta entre o jaguar e Boroge, que salvou a vida dando ao jaguar uma das filhas em casamento.
+
+A cerimônia termina com o fogo em que o representante do morto ([[aroe-maiwu|aroe maiwu]]) queima os objetos dele. A lama e o fogo, ligados ao cultivo e à fertilidade, fazem dela também a ocasião em que os rapazes recebem o estojo peniano e conhecem pela primeira vez o lugar da lavagem dos ossos.
 
 *Fonte:* Albisetti & Venturelli (1962), pp. 17–24.
