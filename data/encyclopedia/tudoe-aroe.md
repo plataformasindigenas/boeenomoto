@@ -17,7 +17,7 @@ see_also:
 
 **Tudoe Aroe** — os Caburés-do-Sol. Representação privativa do clã dos [[apiborege|Apiborege]],
 que convidam um número indeterminado de homens e mulheres de qualquer clã da metade dos
-[[ecerae|Ecerae]]. Ver [[aroe-etawujedu]].
+[[ecerae|Ecerae]]. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Dois dançarinos, um do clã dos **Baado Jebage Cobugiwuge** e outro dos **Baado Jebage
 Cebegiwuge**, dançam ao redor da sepultura provisória e são alegremente estorvados pelos

@@ -17,7 +17,7 @@ see_also:
 ---
 
 **Parabaradoge Aroe** — as Taquaras Fendidas. Representação privativa do clã dos
-[[apiborege|Apiborege]]. Ver [[aroe-etawujedu]].
+[[apiborege|Apiborege]]. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 A noite que precede a festa é passada em cantos no **bai mana gejewu**, casa central, e ao
 amanhecer os homens vão à floresta cortar longas taquaras, que fendem na parte de cima até certo

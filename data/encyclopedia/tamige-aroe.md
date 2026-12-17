@@ -20,7 +20,7 @@ see_also:
 **Tamige Aroe** — as Anhumas. Representação privativa do clã dos **Aroroe**, que convidam membros
 de vários clãs da metade dos [[ecerae|Ecerae]] para interpretá-la, de preferência nesta ordem:
 [[baado-jebage-cebegiwuge|Baado Jebage Cebegiwuge]], Baado Jebage Cobugiwuge, Kie e
-[[bokodori-ecerae|Bokodori Ecerae]]. Ver [[aroe-etawujedu]].
+[[bokodori-ecerae|Bokodori Ecerae]]. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Os atores levam manchas irregulares e desordenadas de carvão e de branco **noa**, tabatinga, em
 todo o corpo. Um **Baado Jeba Cebegiwu** interpreta o **Tamigi Imedu**, Anhuma Macho, e um **Baado

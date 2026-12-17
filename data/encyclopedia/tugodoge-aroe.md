@@ -18,7 +18,7 @@ see_also:
 ---
 
 **Tugodoge Aroe** — os Espíritos Tugodoge. Representação privativa do clã dos **Iwagududoge**, que
-convidam dois membros do clã dos **Baado Jebage** para interpretá-la. Ver [[aroe-etawujedu]].
+convidam dois membros do clã dos **Baado Jebage** para interpretá-la. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 - **Tugo Kujagureu**, Tugo Vermelho, interpretado por um **Baado Jeba Cobugiwu**: tem os cabelos
   recobertos de pasta vermelha de **nonogo**, urucu, e a metade esquerda do corpo, inclusive os
@@ -26,7 +26,7 @@ convidam dois membros do clã dos **Baado Jebage** para interpretá-la. Ver [[ar
   tabatinga. Na cabeça cinge um **kurugugwa**, grande coroa de penas de gavião, e um **pariko**,
   grande diadema de penas de arara.
 - **Tugo Coreu**, Tugo Preto, interpretado por um **Baado Jeba Cebegiwu**: as mesmas pinturas, mas a
-  parte direita do corpo é preta de pó de carvão. Na cabeça cinge um [[aroe-eceba]], grande coroa
+  parte direita do corpo é preta de pó de carvão. Na cabeça cinge um [[aroe-eceba|aroe eceba]], grande coroa
   de penas de gavião-real, e um pariko.
 
 Com lentos passos laterais, os dançarinos giram ao redor da sepultura provisória, perto da qual
