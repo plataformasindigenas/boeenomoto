@@ -17,7 +17,7 @@ see_also:
 ---
 
 **Bokwojebadoge Aroe** — os Espíritos **Bokwojeba** e Companheiro. É chamada também **Bure
-Ikabeodoge Aroe**. Ver [[aroe-etawujedu]].
+Ikabeodoge Aroe**. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 A representação é privativa do clã dos **Kie**, que convidam um **Aroroedu Cebegiwu** e um
 **Aroroedu Cobugiwu** para executá-la.

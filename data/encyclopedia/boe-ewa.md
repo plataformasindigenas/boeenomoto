@@ -300,7 +300,7 @@ outros nomes: Jerigi Otojiwu chama-se também Kuwororo ou Motoda Epa (ver o volu
 ### A casa central
 
 **Bai mana gejewu** ('a casa que está sobre o pátio') — casa central, normalmente reservada aos
-homens púberes (ver [[bai-mana-gejewu]]).
+homens púberes (ver [[bai-mana-gejewu|bai mana gejewu]]).
 
 #### Localização e construção
 

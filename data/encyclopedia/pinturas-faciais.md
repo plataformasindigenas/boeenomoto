@@ -371,10 +371,10 @@ see_also:
 
 Repositório das pinturas faciais Boe (Bororo), organizadas por metade → clã → subclã → pintura. Dados do projeto *Boe Ejerare*, em desenvolvimento e sujeitos a validação pela comunidade.
 
-- [[pinturas-baadojeba]] — metade Ecerae, 19 pinturas
-- [[pinturas-kie]] — metade Ecerae, 23 pinturas
-- [[pinturas-bokodori-ecerae]] — metade Ecerae, 26 pinturas
-- [[pinturas-paiwoe]] — metade Tugarege, 14 pinturas
-- [[pinturas-apiborege]] — metade Tugarege, 4 pinturas
-- [[pinturas-iwagudodoge]] — metade Tugarege, 25 pinturas
-- [[pinturas-aroroe]] — metade Tugarege, 12 pinturas
+- [[pinturas-baadojeba|pinturas faciais: Baadojeba]] — metade Ecerae, 19 pinturas
+- [[pinturas-kie|pinturas faciais: Kie]] — metade Ecerae, 23 pinturas
+- [[pinturas-bokodori-ecerae|pinturas faciais: Bokodori Ecerae]] — metade Ecerae, 26 pinturas
+- [[pinturas-paiwoe|pinturas faciais: Paiwoe]] — metade Tugarege, 14 pinturas
+- [[pinturas-apiborege|pinturas faciais: Apiborege]] — metade Tugarege, 4 pinturas
+- [[pinturas-iwagudodoge|pinturas faciais: Iwagudodoge]] — metade Tugarege, 25 pinturas
+- [[pinturas-aroroe|pinturas faciais: Aroroe]] — metade Tugarege, 12 pinturas

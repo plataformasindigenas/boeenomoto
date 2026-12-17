@@ -17,7 +17,7 @@ see_also:
 
 **Kurugugoe Aroe** — os Gaviões-Caracaraís. Representação privativa do clã dos
 [[apiborege|Apiborege]], que a fazem interpretar por um número arbitrário de membros do clã dos
-**Baado Jebage Cobugiwuge**. Ver [[aroe-etawujedu]].
+**Baado Jebage Cobugiwuge**. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 ## Atores
 

@@ -19,7 +19,7 @@ see_also:
 
 **Utobagadoge Aroe** — os Espíritos Utobagadoge. Representação privativa do clã dos **Paiwoe**,
 que convidam dois membros do clã dos **Aroroe** para interpretá-la: um representa o espírito
-**Utobaga Imedu**, o macho, e o outro o **Utobaga Aredu**, a fêmea. Ver [[aroe-etawujedu]].
+**Utobaga Imedu**, o macho, e o outro o **Utobaga Aredu**, a fêmea. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 ## Atores
 

@@ -21,7 +21,7 @@ see_also:
 
 **Toro Tawujedu Aroe** — as Tangas de Broto de Babaçu. Representação privativa do clã dos **Kie**,
 que convidam um número indeterminado de homens, mulheres e crianças de qualquer clã. É a segunda
-representação, em ordem de tempo, do ciclo fúnebre. Ver [[aroe-etawujedu]].
+representação, em ordem de tempo, do ciclo fúnebre. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Cada homem enverga um **toro**, tanga de broto de babaçu, que o reveste da cabeça aos pés. No alto
 dela cingem um **pariko**, grande diadema de penas de arara, e nos cabelos levam um **kiga**, prego

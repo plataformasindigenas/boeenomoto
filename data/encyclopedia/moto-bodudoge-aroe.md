@@ -18,11 +18,11 @@ see_also:
 ---
 
 **Moto Bodudoge Aroe** ('espíritos brotados da terra') — os Espíritos Saídos da Terra. Ver
-[[aroe-etawujedu]].
+[[aroe-etawujedu|aroe etawujedu]].
 
 Realiza-se antes de um **maguru**, caçada coletiva prolongada, ou antes de alguma caçada de certa
 importância, quando estão ausentes o xamã das almas e o dos espíritos, aos quais cabe por direito
-predizer o êxito das caçadas ou pescarias (ver [[aroe-emeru]]).
+predizer o êxito das caçadas ou pescarias (ver [[aroe-emeru|Aroe Emeru]]).
 
 A certa distância da aldeia, os caçadores fazem um **ipa**, reunião. Dispostos em círculo, um
 **Bokodori Eceraedu Cobugiwu**, segurando pela mão um **Aroroedu Cebegiwu**, leva-o ao meio do ipa,
