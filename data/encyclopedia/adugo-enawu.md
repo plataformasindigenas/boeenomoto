@@ -20,7 +20,7 @@ see_also:
 ---
 
 **Adugo enawu** ('aquilo que está na periferia da pele do jaguar') — plumas de **aro**, arara,
-que ornam alguns pontos da periferia da pele seca do jaguar ([[adugo-biri]]), quando o dono
+que ornam alguns pontos da periferia da pele seca do jaguar ([[adugo-biri|adugo biri]]), quando o dono
 dela é um membro do clã dos **Baado Jebage**.
 
 Se o possuidor da pele é membro do clã dos **Baado Jebage Cobugiwuge**, as plumas são amarelas

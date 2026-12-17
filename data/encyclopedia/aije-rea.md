@@ -20,6 +20,6 @@ see_also:
 **Aije rea** ('caminho dos atores destas representações') — caminho situado a oeste da aldeia,
 pelo qual os atores das representações [[aijedoge-aroe|Aijedoge Aroe]] e
 [[aijedoge-ipie-aroe|Aijedoge Ipie Aroe]] devem passar quando entram na praça da aldeia. É
-denominado também **aroe erea**, caminho dos espíritos. Ver [[boe-ewa]].
+denominado também **aroe erea**, caminho dos espíritos. Ver [[boe-ewa|boe e-wa]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 26.

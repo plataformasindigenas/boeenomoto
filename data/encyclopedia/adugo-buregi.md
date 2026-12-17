@@ -31,7 +31,7 @@ cabelos, com as extremidades das garras voltadas para cima.
 ## Possuidor das garras de jaguar
 
 Na reunião de parentes destinada a determinar o possuidor da pele de jaguar
-([[adugo-biri]]), marca-se também o possuidor das garras, que será um dos presentes. Este as
+([[adugo-biri|adugo biri]]), marca-se também o possuidor das garras, que será um dos presentes. Este as
 recebe e entrega logo a um outro parente, que provisoriamente as amarra à guisa de coroa e as
 passa a um membro do clã dos [[baado-jebage-cebegiwuge|Baado Jebage Cebegiwuge]], se possível,
 o qual as usará no **barege ekedodu**, banquete das feras. Terminada a festa, as garras são

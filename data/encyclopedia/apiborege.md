@@ -18,7 +18,7 @@ see_also:
 ---
 
 **Apiborege** — membros, homens e mulheres, de um clã da metade dos [[tugarege|Tugarege]], cujo
-principal símbolo é a palmeira acuri ([[apido]]). Para pormenores, ver [[boe-ewa]].
+principal símbolo é a palmeira acuri ([[apido]]). Para pormenores, ver [[boe-ewa|boe e-wa]].
 
 ## Subclãs
 

@@ -17,7 +17,7 @@ see_also:
 ---
 
 **Arigao Ridureudo** — célebre antepassada, progenitora dos membros do subclã dos **Iwagududoge
-Cebegiwuge**. Ver [[boe-ewa]].
+Cebegiwuge**. Ver [[boe-ewa|boe e-wa]].
 
 Nome próprio: ver também o volume II da *Enciclopédia Bororo*.
 

@@ -19,6 +19,6 @@ see_also:
 **Aije epa** ('indivíduo para o zunidor') — indivíduo que agita ou carrega o [[aije]], zunidor,
 durante a representação [[aijedoge-aroe|Aijedoge Aroe]], os Espíritos Terríficos, ou durante o
 préstito fúnebre de um [[itaga]], funeral. Protege-se das más influências com o
-[[aije-uiorubo]].
+[[aije-uiorubo|aije uiorubo]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 25.

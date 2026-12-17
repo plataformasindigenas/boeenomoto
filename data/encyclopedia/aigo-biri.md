@@ -17,10 +17,10 @@ see_also:
 - boe-ekudawu
 ---
 
-**Aigo biri** — pele de suçuarana (**aigo**). Designa também um tipo de [[boe-ekudawu]],
+**Aigo biri** — pele de suçuarana (**aigo**). Designa também um tipo de [[boe-ekudawu|boe e-kudawu]],
 esteira dos Bororo.
 
-Tudo o que se refere ao [[adugo-biri]], pele de jaguar, aplica-se também ao aigo biri, com a
+Tudo o que se refere ao [[adugo-biri|adugo biri]], pele de jaguar, aplica-se também ao aigo biri, com a
 diferença de que o possuidor definitivo da pele será escolhido pelos parentes do finado.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 15.

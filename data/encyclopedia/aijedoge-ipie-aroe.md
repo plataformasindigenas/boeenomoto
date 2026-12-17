@@ -18,7 +18,7 @@ see_also:
 ---
 
 **Aijedoge Ipie Aroe** — as Ariranhas (literalmente, 'as ariranhas recobertas de barro'). Ver
-[[aroe-etawujedu]].
+[[aroe-etawujedu|aroe etawujedu]].
 
 A representação é privativa do clã dos **Aroroe**, que convidam membros do clã dos **Iwagududoge
 Boe Eiadadawuge** para executá-la. Os atores têm o corpo todo, inclusive o rosto e os cabelos,

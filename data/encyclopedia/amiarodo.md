@@ -16,7 +16,7 @@ see_also:
 ---
 
 **Amiarodo** — designação de uma antepassada, progenitora dos membros do subclã dos
-**Iwagududoge Boe Eiadadawuge**. Ver [[boe-ewa]].
+**Iwagududoge Boe Eiadadawuge**. Ver [[boe-ewa|boe e-wa]].
 
 Nome próprio: ver também o volume II da *Enciclopédia Bororo*.
 

@@ -30,7 +30,7 @@ Pertence à mãe ou à parenta mais próxima do finado para a qual foi abatido o
 
 Na festa **barege ekedodu**, banquete das feras, o matador do jaguar fura os dentes do felídeo
 e forma com eles um colar provisório, que será usado durante esta cerimônia pelo mesmo indivíduo
-que cinge o [[adugo-buregi]], coroa de garras de jaguar. Depois os entrega ao marido ou ao
+que cinge o [[adugo-buregi|adugo buregi]], coroa de garras de jaguar. Depois os entrega ao marido ou ao
 cunhado da mulher destinada a possuí-los definitivamente, a fim de que termine o colar.
 
 ## Uso masculino

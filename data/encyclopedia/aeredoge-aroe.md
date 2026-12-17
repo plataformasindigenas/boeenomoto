@@ -18,7 +18,7 @@ see_also:
 
 **Aeredoge Aroe** — os Urutaus (**aere**, urutau). Representação privativa do clã dos
 **Iwagududoge**, que convidam dois membros de outros clãs para executá-la, interpretando cada uma
-das aves. Ver [[aroe-etawujedu]].
+das aves. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 ## Atores
 
