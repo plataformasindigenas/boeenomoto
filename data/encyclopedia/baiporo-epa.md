@@ -16,6 +16,6 @@ see_also:
 ---
 
 **Baiporo epa** ('objeto para o vão da porta') — grande trançado de broto de babaçu que serve de
-porta da casa. É chamado também **baiporo kejewu**. Ver [[boe-ewa]].
+porta da casa. É chamado também **baiporo kejewu**. Ver [[boe-ewa|boe e-wa]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 204.

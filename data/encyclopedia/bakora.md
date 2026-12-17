@@ -21,7 +21,7 @@ see_also:
 
 A poliginia não é generalizada no povo, mas era frequente entre os chefes de clãs, sobretudo em
 tempos passados. Também nos casos de poliginia as esposas devem ser escolhidas de acordo com as leis
-matrimoniais dos Bororo (ver [[boe-ewa]]). Os xamãs das almas e dos espíritos, pelo fato de o serem,
+matrimoniais dos Bororo (ver [[boe-ewa|boe e-wa]]). Os xamãs das almas e dos espíritos, pelo fato de o serem,
 não têm direito de praticá-la.
 
 O cargo de chefe não confere nenhum privilégio quanto à poliginia, mas apenas a possibilidade de

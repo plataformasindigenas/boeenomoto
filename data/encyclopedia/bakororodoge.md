@@ -22,7 +22,7 @@ see_also:
 
 1. dos antepassados [[bakororo|Bakororo]] e **Itubore Pijiwu**;
 2. de dois gêmeos das narrativas tradicionais (ver o volume II da *Enciclopédia Bororo*), que, quando crescidos,
-   receberam os nomes de **Eigawa Are** e **Eigawa Enawureu** (ver [[adugo-edu]]).
+   receberam os nomes de **Eigawa Are** e **Eigawa Enawureu** (ver [[adugo-edu|Adugo Edu]]).
 
 Ambos são personificados em representações: ver [[bakororodoge-aroe|Bakororodoge Aroe]] e
 [[bakororodoge-aroe-2|Bakororodoge Aroe₂]].

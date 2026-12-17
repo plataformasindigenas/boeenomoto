@@ -16,8 +16,8 @@ see_also:
 - boe-ewa
 ---
 
-**Baiporo Togiwu** — abertura setentrional do [[bai-mana-gejewu]], casa central. É chamada
-também **Tugarege Ewaiporo**, abertura dos [[tugarege|Tugarege]]. Ver [[boe-ewa]] e
-[[bai-jeke-o-iadowu]].
+**Baiporo Togiwu** — abertura setentrional do [[bai-mana-gejewu|bai mana gejewu]], casa central. É chamada
+também **Tugarege Ewaiporo**, abertura dos [[tugarege|Tugarege]]. Ver [[boe-ewa|boe e-wa]] e
+[[bai-jeke-o-iadowu|Bai Jeke o Iadowu]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 204.

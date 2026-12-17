@@ -21,6 +21,6 @@ see_also:
 **Bakaigo uiorubo** ('vegetal mágico que tem raízes semelhantes a aranhas') — designação de um
 [[erubo]], vegetal mágico. É um capim do cerrado. A sua raiz, carbonizada, pulverizada e temperada
 com resina, serve como pomada nas contusões e luxações. As folhas, esfregadas nas mãos, e o próprio
-capim amarrado aos pulsos deveriam dar agilidade ao fiandeiro e ao tecelão (ver [[akigu-enado]]).
+capim amarrado aos pulsos deveriam dar agilidade ao fiandeiro e ao tecelão (ver [[akigu-enado|akigu enado]]).
 
 *Fonte:* Albisetti & Venturelli (1962), p. 205.

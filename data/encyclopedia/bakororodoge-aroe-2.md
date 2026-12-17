@@ -19,9 +19,9 @@ see_also:
 ---
 
 **Bakororodoge Aroe₂** — os Gêmeos **Akaruio Bokodori** e **Eigawa Are**. Mais do que uma
-representação, é a personificação destes gêmeos das narrativas tradicionais (ver [[adugo-edu]] e
-[[akaruio-bokodori]]). Chamam-se Bakororodoge Aroe porque têm a pele pintada como a dos intérpretes
+representação, é a personificação destes gêmeos das narrativas tradicionais (ver [[adugo-edu|Adugo Edu]] e
+[[akaruio-bokodori|Akaruio Bokodori]]). Chamam-se Bakororodoge Aroe porque têm a pele pintada como a dos intérpretes
 da representação [[bakororodoge-aroe|Bakororodoge Aroe]], mas sem penugem. Ver
-[[aroe-etawujedu]].
+[[aroe-etawujedu|aroe etawujedu]].
 
 *Fonte:* Albisetti & Venturelli (1962), pp. 140–141.

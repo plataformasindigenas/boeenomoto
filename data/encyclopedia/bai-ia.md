@@ -23,10 +23,10 @@ see_also:
 
 1. da cerca de folhas de palmeira com que, em certas ocasiões, se veda o **bororo**, pátio da
    aldeia, por exemplo na [[aroe-ereru|Aroe Ereru]] ou na dança dos cilindros de buriti (ver
-   [[aroe-ekudu-aregodui-marido-kaedu]]);
-2. de uma espécie de tabernáculo construído dentro do [[bai-mana-gejewu]], casa central, por
+   [[aroe-ekudu-aregodui-marido-kaedu|Aroe Ekudu Aregodui Marido Kaedu]]);
+2. de uma espécie de tabernáculo construído dentro do [[bai-mana-gejewu|bai mana gejewu]], casa central, por
    pouco tempo, durante as cerimônias fúnebres.
 
-Para pormenores, ver [[boe-ewa]] e [[itaga]].
+Para pormenores, ver [[boe-ewa|boe e-wa]] e [[itaga]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 203.

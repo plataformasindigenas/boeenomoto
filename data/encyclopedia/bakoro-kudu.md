@@ -20,7 +20,7 @@ see_also:
 **Bakoro Kudu** — chefe, nas narrativas tradicionais, do subclã dos [[baado-jebage-cebegiwuge|Baado Jebage Cebegiwuge]]
 **Cebegiwuge**, chamado também **Bakoro Akaru** ou **Ipare Eceba**, o primeiro chefe em ordem de
 dignidade do clã dos Baado Jebage Cebegiwuge. Na repartição das penas do gavião-real, a primeira
-retriz cabe ao chefe com este nome (ver [[aroe-eceba]]).
+retriz cabe ao chefe com este nome (ver [[aroe-eceba|aroe eceba]]).
 
 Nome próprio: ver também o volume II da *Enciclopédia Bororo*.
 

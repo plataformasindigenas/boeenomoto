@@ -21,7 +21,7 @@ físico, na coragem etc.') — designação:
 
 1. de qualquer objeto ou animal semelhante ao herói [[bakororo|Bakororo]];
 2. de um pequeno peixe;
-3. da cobra-coral (ver [[arori-bakorororeu]]);
+3. da cobra-coral (ver [[arori-bakorororeu|arori bakorororeu]]);
 4. de certo tipo de **boe eviadawu**, brinco dos Bororo.
 
 São também tipos de **boe ekiga**, prego para os cabelos, o **bakororibo** ou **bakorororibo**.

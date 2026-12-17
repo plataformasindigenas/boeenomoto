@@ -17,7 +17,7 @@ see_also:
 ---
 
 **Baigorodo** — progenitora dos membros do subclã dos [[baado-jebage-cobugiwuge|Baado Jebage
-Cobugiwuge]] **Cebegiwuge**. Ver [[boe-ewa]].
+Cobugiwuge]] **Cebegiwuge**. Ver [[boe-ewa|boe e-wa]].
 
 Nome próprio: ver também o volume II da *Enciclopédia Bororo*.
 

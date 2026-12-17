@@ -17,9 +17,9 @@ see_also:
 - boe-ewa
 ---
 
-**Bai Jeke o Iadowu** — abertura meridional do [[bai-mana-gejewu]], casa central, reservada aos
+**Bai Jeke o Iadowu** — abertura meridional do [[bai-mana-gejewu|bai mana gejewu]], casa central, reservada aos
 membros da metade dos [[ecerae|Ecerae]]. É chamada também **Ecerae Ewaiporo**. As outras aberturas
 são a [[baiporo-togiwu|setentrional]], dos [[tugarege|Tugarege]], e a
-[[baiporo-bororo-jaogaiwu|ocidental]]. Ver [[boe-ewa]].
+[[baiporo-bororo-jaogaiwu|ocidental]]. Ver [[boe-ewa|boe e-wa]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 203.

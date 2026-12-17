@@ -17,7 +17,7 @@ see_also:
 ---
 
 **Aturua Mugu** — célebre antepassada, progenitora dos membros do subclã dos **Paiwoe Cobugiwuge**,
-da metade dos [[tugarege|Tugarege]]. Ver [[boe-ewa]].
+da metade dos [[tugarege|Tugarege]]. Ver [[boe-ewa|boe e-wa]].
 
 Nome próprio: ver também o volume II da *Enciclopédia Bororo*.
 

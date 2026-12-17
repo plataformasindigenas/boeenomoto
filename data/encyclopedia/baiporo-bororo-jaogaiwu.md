@@ -14,7 +14,7 @@ see_also:
 - bai-jeke-o-iadowu
 ---
 
-**Baiporo Bororo Jaogaiwu** — abertura do lado ocidental do [[bai-mana-gejewu]], casa central.
-Ver [[boe-ewa]] e [[bai-jeke-o-iadowu]].
+**Baiporo Bororo Jaogaiwu** — abertura do lado ocidental do [[bai-mana-gejewu|bai mana gejewu]], casa central.
+Ver [[boe-ewa|boe e-wa]] e [[bai-jeke-o-iadowu|Bai Jeke o Iadowu]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 204.

@@ -15,7 +15,7 @@ see_also:
 ---
 
 **Ba** — nome de certos tipos de **boe etao kajejewu**, coroa dos Bororo, feitos com folíolos de
-broto de babaçu (ver [[ba-4-crown]]):
+broto de babaçu (ver [[ba-4-crown|ba]]):
 
 - **ba akirireu**;
 - **ba aroia atugo**;

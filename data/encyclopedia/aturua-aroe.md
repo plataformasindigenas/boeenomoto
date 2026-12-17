@@ -16,7 +16,7 @@ see_also:
 - aroe-etawujedu
 ---
 
-**Aturua Aroe** — a personagem das narrativas tradicionais **Aturua**. Ver [[aroe-etawujedu]].
+**Aturua Aroe** — a personagem das narrativas tradicionais **Aturua**. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 O ator é um só, revestido completamente de uma enorme armação cônica de taquaras, encimada por uma
 grande meia-lua de metal (antigamente talvez de prata), com as pontas voltadas para baixo. A

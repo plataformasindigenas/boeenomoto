@@ -17,7 +17,7 @@ see_also:
 - boe-ewa
 ---
 
-**Baiporo** — designação do vão da porta da casa (ver [[boe-ewa]]) e de um chefe, nas narrativas tradicionais, do
+**Baiporo** — designação do vão da porta da casa (ver [[boe-ewa|boe e-wa]]) e de um chefe, nas narrativas tradicionais, do
 subclã dos **Paiwoe Cebegiwuge**, o primeiro em ordem de dignidade de todo o clã.
 
 Nome próprio: ver também o volume II da *Enciclopédia Bororo*.

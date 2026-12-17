@@ -17,6 +17,6 @@ see_also:
 ---
 
 **Bakoro Ekureudo** — célebre antepassada, progenitora do subclã dos
-[[baado-jebage-cobugiwuge|Baado Jebage Cobugiwuge]] **Boe Eiadadawuge**. Ver [[boe-ewa]].
+[[baado-jebage-cobugiwuge|Baado Jebage Cobugiwuge]] **Boe Eiadadawuge**. Ver [[boe-ewa|boe e-wa]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 207.

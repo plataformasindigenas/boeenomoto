@@ -25,9 +25,9 @@ see_also:
 desses clãs chama-se **Baado Jeba**, e uma mulher, **Baado Jebado**.
 
 Estes dois clãs, por direito de tradição, fornecem os chefes ao povo, os quais, entre outras
-atribuições, têm também a de estabelecer o lugar onde se deve construir uma [[boe-ewa]], aldeia
+atribuições, têm também a de estabelecer o lugar onde se deve construir uma [[boe-ewa|boe e-wa]], aldeia
 bororo. É também um chefe do clã dos Baado Jebage Cebegiwuge quem proclama cada representação (ver
-[[aroe-etawujedu]]).
+[[aroe-etawujedu|aroe etawujedu]]).
 
 Nome próprio: ver também o volume II da *Enciclopédia Bororo*.
 
