@@ -340,3 +340,6 @@ enc_gallery_prev: "Previous"
 enc_gallery_next: "Next"
 # Home page sentence (v2). Proposed 2026-11-19; the team can rewrite it.
 home_sentence: "The Bororo world in its own language, Boe Ewadaru: words with their pronunciation, names of animals and plants, texts and videos of the Boe people of Mato Grosso, for speakers, learners and researchers."
+
+# Encyclopedia page introduction (v2), by FFG on 2026-12-17.
+encyclopedia_intro: "This is the new revised and updated digital edition of the Enciclopédia Bororo by César Albisetti and Ângelo Jayme Venturelli (vol. I, 1962), edited by Fabrício Ferraz Gerardi. It includes new articles and much of the text has been rewritten in light of the literature published since the original edition, making it more current and more complete. To cite: Albisetti, Venturelli and Ferraz Gerardi (ed.), Enciclopédia Bororo, vol. I, revised and updated digital edition, DOI 10.5281/zenodo.25305039."
