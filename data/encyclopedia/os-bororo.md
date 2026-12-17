@@ -13,6 +13,7 @@ images: []
 references:
 - Albisetti1962aEnciclopedia
 - Viertler1982Aroe
+- Novaes1997Play
 see_also:
 - perigara
 - teresa-cristina
@@ -288,3 +289,24 @@ As terras bororo foram reduzidas a pequenas reservas. Para os Bororo das missõe
 Por volta de 1980, os Bororo viviam em Meruri e na aldeia do Garças (formada por dissidentes de Meruri), em Sangradouro, em Tadarimana, em Jarudori (quinze pessoas), em Córrego Grande, na Terra Indígena Teresa Cristina, e no Perigara. As aldeias de Pobore, Pobojari e Kejari tinham desaparecido. Em todas, a pesca predatória, o desmatamento, as estradas e as fazendas reduziam a caça e o peixe, e a sobrevivência dependia cada vez mais da lavoura e do trabalho assalariado. Apesar disso, a vida cerimonial, sobretudo os funerais, continuava a reunir os Bororo das diversas aldeias.
 
 *Fonte:* Albisetti & Venturelli (1962), pp. 280–294.
+
+## Os Bororo e os Xavante depois de 1950
+
+Por volta de 1957, dois grupos xavante instalaram-se junto aos Bororo das missões, um na área que hoje é a Terra Indígena São Marcos e outro em Sangradouro. Nos anos 1980, a vizinhança continuava tensa: os dois povos disputavam a caça, o peixe e as penas de arara e de papagaio de que os Bororo precisam para os enfeites, e os Bororo, muito menos numerosos (cerca de 730 pessoas em 1986, contra mais de seis mil Xavante), viam os vizinhos como mais aguerridos e mais hábeis em "falar duro" com os não indígenas e com os órgãos do governo. Em 1976, depois do massacre de [[meruri|Meruri]], os Xavante juntaram-se aos Bororo e aos missionários nos trabalhos de demarcação da reserva; terminado o conflito, a aliança desfez-se e voltaram as disputas, por exemplo quando os Bororo proibiram os Xavante de caçar no seu território com o uso do fogo. Numa dessas discussões, a um chefe xavante que lembrou que o seu povo trocara a borduna pela arma de fogo, os Bororo responderam que não precisavam de armas, porque os seus [[bari|bari]] eram mais poderosos.
+
+## A população no século XX
+
+Os recenseamentos feitos por missionários e pesquisadores mostram a queda e a lenta recuperação da população bororo oriental ao longo do século XX. Em 1910, um recenseamento de doze aldeias contou 1.143 pessoas; em 1935, outro, feito numa viagem de dois meses pelas aldeias, contou 468 pessoas em Toriparu, Aijeri, Jarudori, Pobori, Porogi e Rondonópolis. Em 1979 e 1986, os recenseamentos salesianos deram os seguintes números:
+
+| Aldeia | 1979 | 1986 |
+|---|---|---|
+| Meruri | 163 | 260 |
+| Garças | 61 | 101 |
+| Sangradouro | 24 | 25 |
+| Jarudori | 15 | — |
+| Tadarimana (com Pobori e Paulista em 1986) | 105 | 73 |
+| Córrego Grande | 152 | 162 |
+| Perigara | 102 | 86 |
+| Total | 622 | 707 |
+
+Em 1986, mais da metade dos Bororo vivia nas três aldeias ligadas à missão salesiana. Em 1994, eram 914 pessoas. Hoje são cerca de 2.300.

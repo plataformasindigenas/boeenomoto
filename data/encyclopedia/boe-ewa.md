@@ -13,10 +13,11 @@ categories:
 - sociedade/espaço-social
 - cultura-material/habitação
 - cosmologia/mitologia
-date: '2026-12-16'
+date: '2026-12-17'
 images: []
 references:
 - Albisetti1962aEnciclopedia
+- Novaes1983As
 see_also:
 - boe
 - ecerae
@@ -372,3 +373,13 @@ em esteiras ou peles; as crianças dormem com a mãe…
 <!-- Continua na p. 450. -->
 
 *Fonte:* Albisetti & Venturelli (1962), pp. 428–449.
+
+## A aldeia circular depois de 1960
+
+No começo dos anos 1980, poucas aldeias bororo tinham ainda a forma circular. Em algumas as casas estavam espalhadas, em outras alinhadas ao longo de um córrego ou ao pé de um morro; funcionários do governo construíram aldeias novas sem levar em conta o círculo, e na missão de [[meruri|Meruri]] os missionários dispuseram as casas de alvenaria em duas ruas, formando um L. Só a aldeia do Córrego Grande ([[teresa-cristina|Teresa Cristina]]) sempre manteve as casas em círculo. Quando, depois dos conflitos de terra de meados dos anos 1970, um grupo de Meruri fundou a aldeia do Garças, longe da missão, voltou a construir as casas de palha em círculo.
+
+Mesmo onde as casas não formam um círculo, a aldeia circular continua a ser o modelo pelo qual os Bororo representam a sua sociedade: os moradores de aldeias em ruas apontavam para as casas como se elas estivessem em círculo para descrever as relações entre os seus ocupantes. A disposição das casas, à mesma distância umas das outras e do centro, exprime uma sociedade de grupos complementares, e não de grupos dominantes e subordinados.
+
+A circularidade aparece em muitas outras práticas: é com um movimento circular do braço estendido que os Bororo indicam no céu a posição do sol ou de Vênus para marcar a hora; num canto que enumera os lugares do território, o cantor aponta-os com o braço, começando pelo rio São Lourenço, passando pelo nascente e pelo poente, até completar o círculo à sua volta; e são circulares as coreografias das danças fúnebres, a roda dos grandes cilindros de buriti ([[marido-aroe|Marido Aroe]]), o movimento dos zunidores e as táticas de guerra que cercavam o inimigo em círculos concêntricos.
+
+O espaço bororo pode ser visto como uma série de zonas a partir do centro: o pátio e a casa central ([[bai-mana-gejewu|bai mana gejewu]]), domínio dos homens e das representações das almas; o círculo das casas, domínio das mulheres, da vida doméstica, do nascimento e da morte; a clareira do [[aije-muga|aije muga]]; as roças, espaço cultivado onde a família encontra a privacidade que a aldeia não permite; e por fim o mato e a floresta, onde vivem os [[bope|bope]] e onde as pessoas se perdem ou têm visões. Não há uma oposição absoluta entre essas zonas, mas uma passagem gradual do espaço mais social ao mais próximo da natureza. Sobre a casa da periferia, ver também [[ba-5-house-village|ba]].
