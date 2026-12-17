@@ -18,7 +18,7 @@ see_also:
 ---
 
 **Araroe Aroe** — as Piraputangas. Representação privativa do clã dos **Iwagududoge**, que
-convidam membros da metade oposta, os [[ecerae|Ecerae]], para executá-la. Ver [[aroe-etawujedu]].
+convidam membros da metade oposta, os [[ecerae|Ecerae]], para executá-la. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 ## Atores
 

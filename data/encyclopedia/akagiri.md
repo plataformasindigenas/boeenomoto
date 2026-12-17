@@ -132,7 +132,7 @@ mingaus, líquidos, batatas, bolos e frutas.
 ## Uso das peles de animais
 
 Os Bororo, antes do contato com os não indígenas, não esfolavam os animais, exceto alguns cuja
-pele lhes servia para esteiras, como o [[adugo-biri]], pele de jaguar, e o [[aigo-biri]], pele
+pele lhes servia para esteiras, como o [[adugo-biri|adugo biri]], pele de jaguar, e o [[aigo-biri|aigo biri]], pele
 de suçuarana, ou para adornos, como o **pai biri**, pele de bugio, e o **bakure biri**, pele de
 macaco-branco. A carne era cozida e comida com a pele, previamente depilada ao fogo. Em 1962,
 já retiravam a pele quando esta tinha valor comercial entre os não indígenas, e a vendiam.

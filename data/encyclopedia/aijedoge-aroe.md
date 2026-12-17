@@ -23,7 +23,7 @@ see_also:
 ---
 
 **Aijedoge Aroe** — os Espíritos Terríficos. Designa certos [[aroe]], espíritos; a representação
-homônima; e os atores da mesma. Ver [[aroe-etawujedu]].
+homônima; e os atores da mesma. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 A representação é privativa do clã dos **Aroroe**, que convidam homens da metade oposta, os
 [[ecerae|Ecerae]], para executá-la, interpretando os animais terríficos.

@@ -97,7 +97,7 @@ morte, por sinistra influência do próprio aije. Dizem que o zunidor, se for vi
 mulheres, lhes causa a morte em consequência de um edema no ventre. Os homens são tão ciosos
 dessa interdição que, às vezes, ao saberem de alguma mulher que transgrediu o preceito, preparam
 um [[erubo]], feitiço, por força do qual a culpada deveria morrer. É o mesmo
-[[aije-uiorubo]] usado como preservativo mágico contra as influências dos maus espíritos pelo
+[[aije-uiorubo|aije uiorubo]] usado como preservativo mágico contra as influências dos maus espíritos pelo
 [[aije-epa|aije epa]], homem que agita o zunidor. Assim, o mesmo vegetal pode preservar ou
 prejudicar, segundo o uso. Nunca, porém, a mulher é morta por meios violentos.
 

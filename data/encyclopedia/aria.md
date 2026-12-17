@@ -25,7 +25,7 @@ extensão, a cerâmica.
 
 Para o fabrico da cerâmica, que é ofício exclusivamente feminino, as mulheres escolhem quase
 sempre **rotu**, argila preta, à qual, durante um prolongado amassamento manual, acrescentam
-cinza do [[aria-uiorubo]], vegetal para a cerâmica, destinado a conferir à peça maior
+cinza do [[aria-uiorubo|aria uiorubo]], vegetal para a cerâmica, destinado a conferir à peça maior
 resistência. Trabalham sentadas no chão e não conhecem outros instrumentos a não ser os próprios
 dedos e uma concha para alisar. Um recipiente com água serve para umedecer os dedos e o trabalho.
 

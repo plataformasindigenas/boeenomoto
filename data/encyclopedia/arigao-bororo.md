@@ -64,6 +64,6 @@ Na aldeia Arigao Bororo, ao contrário do costume de 1962, os mortos eram sepult
 coletivas, em cujo fundo se deitava uma espécie de estiva, na qual se colocavam as cestas
 funerárias. Sobre estas eram deitados ramos recém-cortados e depois cobertos de terra. Muitas vezes
 a germinação dos galhos verdes emprestava ao conjunto de covas o aspecto de uma singular floresta.
-Para o sistema de sepultamento posterior, ver [[itaga]] e [[aroe-eiao]].
+Para o sistema de sepultamento posterior, ver [[itaga]] e [[aroe-eiao|aroe eiao]].
 
 *Fonte:* Albisetti & Venturelli (1962), pp. 97–98.

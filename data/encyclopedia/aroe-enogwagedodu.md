@@ -20,7 +20,7 @@ see_also:
 - amireu
 ---
 
-**Aroe Enogwagedodu** ('almas alimentadas') — o Ágape das Almas. Ver [[aroe-etawujedu]].
+**Aroe Enogwagedodu** ('almas alimentadas') — o Ágape das Almas. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Mais que uma representação, é um banquete ritual organizado durante os funerais ou em qualquer
 outra ocasião, para alimentar os que representam as almas. Na véspera executa-se o canto

@@ -20,7 +20,7 @@ see_also:
 
 **Aridoge Aroe** — o Espírito [[ari|Ari]] e Companheiros. Designa certos [[aroe]], espíritos; a
 representação homônima, chamada também **Meridoge Aroe**, o Espírito Meri e Companheiros; e os
-atores da mesma. Ver [[aroe-etawujedu]].
+atores da mesma. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 A representação é privativa do clã dos [[baado-jebage-cebegiwuge|Baado Jebage Cebegiwuge]], e os
 atores são todos homens.

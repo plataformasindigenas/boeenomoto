@@ -25,7 +25,7 @@ see_also:
 
 **Aroe Ekudu Aregodui Marido Kaedu** ('grito dos atores que representam almas, ao chegarem perto do
 cilindro de pecíolos de folhas de buriti') — a Dança do Buriti. É geralmente conhecida pelo nome
-abreviado de **Marido**. Ver [[aroe-etawujedu]] e [[marido]].
+abreviado de **Marido**. Ver [[aroe-etawujedu|aroe etawujedu]] e [[marido]].
 
 A representação é privativa do clã dos **Iwagududoge**. Seus numerosos atores, divididos em dois
 grupos, são homens e rapazes de todos os clãs; não levam adorno ou pintura especiais, mas podem
@@ -62,7 +62,7 @@ outro grupo, tendo a corrente contrária, chegam depois.
 À tarde do mesmo dia, os homens que ficaram na aldeia enviam um mensageiro à casa dos **Baado
 Jebage Cobugiwuge**. Este, pondo a mão sobre a cabeça de um chefe, pede-lhe que dê providências
 para começar uma grande caçada. O chefe concorda e dá ordens, recebidas com grande alegria e altos
-gritos pelos homens da casa central, que logo convidam o [[aroe-etawara-are]], xamã das almas,
+gritos pelos homens da casa central, que logo convidam o [[aroe-etawara-are|aroe etawara are]], xamã das almas,
 a iniciar o canto de caça. É nesta altura que o grupo do oriente dá os primeiros sinais de sua
 chegada. As mulheres, espantadas, desatam em altos gritos para avisar a todos da chegada das almas.
 Os homens, fingindo que não as ouvem, aumentam a intensidade do canto. De repente todos se calam,
@@ -115,7 +115,7 @@ pecíolos de folhas de buriti, enquanto outro grupo cerca com folhas de palmeira
 à casa central. Terminada a cerca, os dois cilindros são postos em pé, um perto do outro, no
 espaço cercado. Os atores saem então do bai mana gejewu em três grupos, o último formado por
 antigos **iadumage**, representantes de falecidos. Cada grupo, em marcha acelerada, rodeia os
-cilindros, emitindo a intervalos o grito das almas, **kae, kae** (ver [[aroe-ekudu]]), e contorna
+cilindros, emitindo a intervalos o grito das almas, **kae, kae** (ver [[aroe-ekudu|aroe ekudu]]), e contorna
 o espaço cercado.
 
 Um membro do clã dos **Iwagududoge Cebegiwuge**, tomando pela mão um **iadu**, de preferência do
