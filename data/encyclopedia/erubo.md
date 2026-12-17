@@ -21,7 +21,7 @@ see_also:
 - bari
 ---
 
-**Jorubo** (na grafia de Albisetti e Viertler, **erubo**, plural **erubo-mage**) designa ao mesmo tempo remédio e veneno de origem vegetal, e as forças associadas a essas plantas. Ao lado dos [[bope|bope]] e dos [[aroe|aroe]], os jorubo estão entre as forças sobrenaturais do mundo bororo. Ao contrário dos outros dois, não se conhece narrativa tradicional sobre a sua origem.
+**Jorubo** (em grafias anteriores, **erubo**, plural **erubo-mage**) designa ao mesmo tempo remédio e veneno de origem vegetal, e as forças associadas a essas plantas. Ao lado dos [[bope|bope]] e dos [[aroe|aroe]], os jorubo estão entre as forças sobrenaturais do mundo bororo. Ao contrário dos outros dois, não se conhece narrativa tradicional sobre a sua origem.
 
 ## As plantas e o seu uso
 

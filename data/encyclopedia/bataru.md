@@ -2,8 +2,8 @@
 id: bataru
 title: Bataru
 variants:
-- i-wadaru
-- e-wadaru
+- iwadaru
+- ewadaru
 abstract: Palavra, fala, idioma; a língua bororo (Boe Ewadaru), sua família, situação, estrutura e a história do seu estudo.
 categories:
 - linguística
