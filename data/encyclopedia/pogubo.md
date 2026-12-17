@@ -13,7 +13,7 @@ images: []
 references:
 - Albisetti1962aEnciclopedia
 see_also:
-- boe-indio-bororo
+- os-bororo
 - po-compostos
 - porubi
 - oroaribo
@@ -27,7 +27,7 @@ esquerda do **Pogubo Cereu**, rio São Lourenço: rio Poguba ou rio Vermelho.
 A região do Pogubo compreende a bacia do rio São Lourenço, das nascentes até a entrada no pantanal
 mato-grossense. Os afluentes e subafluentes mais notáveis são o Pogubo, o [[porubi|Porubi]], o
 **Tadari Umana** e o **Jerigi**. É a região preferida pelos Bororo, porque nela há abundantes recursos
-de caça, pesca e coleta (ver [[boe-indio-bororo|boe — o povo bororo]]).
+de caça, pesca e coleta (ver [[os-bororo|os Bororo]]).
 
 **Pogubo Cereu** ('verão preto' ou 'São Lourenço escuro') — designação: 1. da fêmea do verão; 2. de
 um afluente da margem esquerda do rio Paraguai: rio Pogubo Xoreu ou São Lourenço. Ver também

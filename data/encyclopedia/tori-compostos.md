@@ -49,7 +49,7 @@ Lugares:
 
 - **Tori Okwa** ('serra na margem do céu', isto é, no horizonte) — serra de São Jerônimo; **Tori Okwa
   Mogoroge** — os Bororo que moram de preferência na região da serra de São Jerônimo (ver
-  [[boe-indio-bororo|boe — o povo bororo]]);
+  [[os-bororo|os Bororo]]);
 - **Tori Kurireu** ('grande morro') — designação: 1. de um maciço isolado a cerca de 50 km a oeste de
   Meruri: morro do Paredão; 2. de um morro na margem esquerda do rio das Mortes, defronte da foz do
   ribeirão São Marcos; 3. de um morro acima da aldeia de Jarudori, na margem esquerda do rio Vermelho;

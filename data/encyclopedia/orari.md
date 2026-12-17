@@ -14,7 +14,7 @@ images: []
 references:
 - Albisetti1962aEnciclopedia
 see_also:
-- boe-indio-bororo
+- os-bororo
 - mo
 ---
 
@@ -27,7 +27,7 @@ see_also:
 
 **Orari Mogo-doge** ('moradores da região dos pintados') — designação dos Bororo cujo habitat
 preferido é a região dos rios em que abundam os peixes pintados (ver
-[[boe-indio-bororo|boe — o povo bororo]] e [[mo]]).
+[[os-bororo|os Bororo]] e [[mo]]).
 
 **Orare E-iao** ('localidade dos pintados') — designação: 1. de um córrego afluente da margem direita
 do curso médio do **Jakoreuge E-iao**, rio das Garças: córrego São José; 2. de um córrego afluente

@@ -34,7 +34,7 @@ esferoidal, e de **mu**, estada, repouso.
 - **mo otoreu** ('peixe de peito saliente') — variedade de lambari (*Caracidium* sp.).
 
 **Mogo** ('estada') — morador: *Boe Boku Mogo-doge* 'bororo moradores do cerrado'; *Orari Mogo-doge*
-'bororo moradores da região do peixe pintado' (ver [[boe-indio-bororo|boe — o povo bororo]]).
+'bororo moradores da região do peixe pintado' (ver [[os-bororo|os Bororo]]).
 
 Ver também [[morora]], região da coluna e do esterno, e [[miku]].
 

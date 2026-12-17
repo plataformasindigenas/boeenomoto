@@ -11,11 +11,11 @@ images: []
 references:
 - Albisetti1962aEnciclopedia
 see_also:
-- boe-indio-bororo
+- os-bororo
 ---
 
 **Raru-doge** ('folhas', de **raru**, folha) — nome com que os Bororo se designam a si mesmos em certas
 narrativas tradicionais (vol. II). **Raru** é a folha em geral, exceto a de palmeira, que se chama **ai**. Ver também
-[[boe-indio-bororo|boe — o povo bororo]].
+[[os-bororo|os Bororo]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 895.

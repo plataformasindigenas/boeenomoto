@@ -13,14 +13,14 @@ references:
 - Albisetti1962aEnciclopedia
 see_also:
 - boe
-- boe-indio-bororo
+- os-bororo
 - ari
 - akiri
 - akiridoge-ewure-kowudu
 ---
 
 **Boe** indica também o tempo astronômico: *boe rai kimo* 'ainda há tempo'; *boe kodomai* 'ainda é
-um pouco cedo'. Ver também [[boe-indio-bororo|boe — o povo bororo]] e [[boe]].
+um pouco cedo'. Ver também [[os-bororo|os Bororo]] e [[boe]].
 
 ## Partes do dia e da noite
 

@@ -13,7 +13,7 @@ references:
 - Albisetti1962aEnciclopedia
 see_also:
 - barege
-- boe-indio-bororo
+- os-bororo
 ---
 
 **Marege**, variante de [[barege]] — animais silvestres, feras; indígenas de povo não bororo. Usada

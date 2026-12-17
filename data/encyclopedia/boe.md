@@ -12,7 +12,7 @@ date: '2026-02-18'
 images:
 - url: images/bororo1.jpg
 see_also:
-- boe-indio-bororo
+- os-bororo
 - boe-tempo
 - boe-ewa
 - boe-eke

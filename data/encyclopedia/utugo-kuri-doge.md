@@ -12,13 +12,13 @@ images: []
 references:
 - Albisetti1962aEnciclopedia
 see_also:
-- boe-indio-bororo
+- os-bororo
 - perigara
 - tugo
 ---
 
 **Utugo Kuri-doge** — designação de um grupo de Bororo que mora na região do [[perigara|Pirigara]],
-no curso inferior do rio São Lourenço (ver [[boe-indio-bororo|boe — o povo bororo]]). Segundo os
+no curso inferior do rio São Lourenço (ver [[os-bororo|os Bororo]]). Segundo os
 autores, distinguem-se dos outros Bororo justamente por fazerem e usarem flechas bem mais compridas
 (ver [[tugo]]).
 
