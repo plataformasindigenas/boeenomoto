@@ -23,7 +23,7 @@ see_also:
 
 **Bakororodoge Aroe** — os Antepassados **Bakororo** e **Itubore**, dois heróis e chefes
 das narrativas tradicionais. Pode ser chamada também **Ituboredoge Aroe**. Não se deve confundir com a homônima
-[[bakororodoge-aroe-2|Bakororodoge Aroe₂]]. Ver [[aroe-etawujedu]].
+[[bakororodoge-aroe-2|Bakororodoge Aroe₂]]. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 A personificação é privativa do clã dos **Aroroe**, que a fazem representar por um **Baado Jeba
 Cebegiwu Boe Eiadadawu**, que encarna Bakororo, e por um **Baado Jeba Cobugiwu Boe Eiadadawu**, que

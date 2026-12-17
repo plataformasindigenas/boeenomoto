@@ -101,7 +101,7 @@ Os atores usam as pinturas do rosto e do corpo próprias da representação não
 personificar os espíritos, as almas, os antepassados ou os animais que representam, mas também para
 evitar e afastar qualquer má influência deles. Com a mesma intenção usam cipós ou folhas como
 colares, braceletes, pulseiras ou tornozeleiras. Os assistentes também se protegem com práticas
-semelhantes ou com pinturas próprias para esse fim (ver [[aroe-erubo]]).
+semelhantes ou com pinturas próprias para esse fim (ver [[aroe-erubo|aroe erubo]]).
 
 ## Lista das representações
 

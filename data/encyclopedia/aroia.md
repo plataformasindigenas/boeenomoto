@@ -29,7 +29,7 @@ see_also:
 ## Os tecidos dos não indígenas
 
 Os Bororo usam esta palavra para indicar, indistintamente, qualquer pano dos não indígenas. Logo
-que conheceram os tecidos, surgiu uma proibição do [[aroe-etawara-are]], xamã das almas, que os
+que conheceram os tecidos, surgiu uma proibição do [[aroe-etawara-are|aroe etawara are]], xamã das almas, que os
 impedia de usá-los, por serem muitas vezes vermelhos ou pretos ou terem desenhos dessas cores. O
 xamã ensinava que tais cores e coisas eram próprias das moradas das almas e, por isso, proibidas.
 Além disso, eram as cores das pinturas dos [[aije|zunidores de madeira]], objetos de caráter
@@ -42,7 +42,7 @@ somente panos brancos e, às vezes, também outros, de que precisassem para reco
 almas por favores recebidos. Alguns levavam para a aldeia panos proibidos que pertenciam a alguma
 vítima, à qual atribuíam o valor de [[mori]], como se fosse uma onça. Conservavam-nos como
 lembrança de um morto, junto com o **powari aroe**, instrumento de sopro, ou usavam-nos para
-enfeitar o [[aroe-maiwu]], representante de um morto, durante os funerais. Em 1962, essa
+enfeitar o [[aroe-maiwu|aroe maiwu]], representante de um morto, durante os funerais. Em 1962, essa
 limitação já tinha perdido todo o valor, e os Bororo usavam tecidos de qualquer cor e matéria.
 
 ## Outros nomes com aroia

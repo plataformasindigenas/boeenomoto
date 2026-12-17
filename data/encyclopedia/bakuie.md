@@ -89,7 +89,7 @@ abanico um movimento rotatório ao redor de si mesma.
 palmeira tucum ou buriti. Alguns tipos:
 
 - **aroe eceba o-iaga atugo padu-re jiwu bakureu** ('ventarola com pinturas que imitam as das
-  retrizes do gavião-real', [[aroe-eceba]]) — tem manchas pretas de sumo de jenipapo verde à
+  retrizes do gavião-real', [[aroe-eceba|aroe eceba]]) — tem manchas pretas de sumo de jenipapo verde à
   imitação das retrizes do gavião-real. Privativa dos membros do subclã dos **Apiborege
   Cebegiwuge**;
 - **bakureu bu goireu** ('ventarola com plumas vermelhas de ararapiranga, arrepiadas') — tem três

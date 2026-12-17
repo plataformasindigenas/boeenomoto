@@ -18,7 +18,7 @@ see_also:
 ---
 
 **Aroe Guboro** ('almas putrefatas', isto é, 'almas burladas') — conjunto de representações
-realizadas no **bai mana gejewu**, casa central. Ver [[aroe-etawujedu]].
+realizadas no **bai mana gejewu**, casa central. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Quando o tempo impede alguma caçada oficial, os Bororo, que na ocasião são considerados almas,
 sentem-se como que enganados ou burlados pela chuva que lhes atrapalha os planos, e passam o dia em

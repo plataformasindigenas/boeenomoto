@@ -3,18 +3,21 @@ id: aroe-jaro
 title: Aroe jaro
 variants: []
 abstract: 'A cesta funerária: bolsa de broto de babaçu onde se guardam definitivamente os ossos
-  ornados de plumas, antes de mergulhá-los na água; seu conteúdo, sua costura e a nomenclatura
-  dos objetos.'
+  ornados de plumas; seu conteúdo, sua costura, a nomenclatura dos objetos, o seu lugar no ciclo funerário
+  e o enterro definitivo.'
 categories:
 - ritual/funeral
 - cosmologia/morte
 - cultura-material/artesanato
-date: '2026-12-05'
+date: '2026-12-17'
 images: []
 references:
 - Albisetti1962aEnciclopedia
+- Viertler1982Aroe
 see_also:
 - aroe-eiao
+- aroe-etawara-are
+- cibae-eiari
 - itaga
 - aroe-maiwu
 - aroe-oroe-gori
@@ -27,7 +30,7 @@ see_also:
 ## A cesta funerária
 
 É uma grande bolsa, trançada com broto de palmeira babaçu, destinada a receber definitivamente os
-ossos de um morto, antes de serem mergulhados na água (ver [[aroe-eiao]]). A parte de fora é
+ossos de um morto, antes de serem mergulhados na água (ver [[aroe-eiao|aroe eiao]]). A parte de fora é
 espalmada de pasta vermelha de **nonogo**, urucu, e leva pinturas. A cesta descrita por Albisetti
 e Venturelli, guardada no Museu Regional Dom Bosco (MRDB B53 1583, cerca de 80 cm de
 comprimento), tem no centro da face anterior uma mancha retangular preta, chamada **kodobo
@@ -42,7 +45,7 @@ cada uma destinada a receber determinados objetos.
 
 ### A parte de baixo
 
-Guarda as plumas retiradas do [[aroe-maiwu]], representante do morto, antes de ele ser homenageado
+Guarda as plumas retiradas do [[aroe-maiwu|aroe maiwu]], representante do morto, antes de ele ser homenageado
 pelos [[aijedoge-aroe|Aijedoge Aroe]]; os **barigadoge**, lascas de quartzo usadas para as
 escarificações em certas fases dos funerais; e os ossos menores do esqueleto, em geral não
 revestidos de plumas, mas apenas untados de pasta de urucu.
@@ -61,7 +64,7 @@ ao redor dele alguns pregos de penas novos, sem distintivo, preparados pelos par
 ### A parte de cima e a costura da boca da cesta
 
 Guarda um enfeite que pertenceu ao morto e que, pelo seu grande valor afetivo, não foi queimado
-(ver [[aroe-oroe-gori]]): o **pariko**, grande diadema de penas de arara.
+(ver [[aroe-oroe-gori|aroe oroe gori]]): o **pariko**, grande diadema de penas de arara.
 
 A parte do meio é separada das outras por dois **bakudoge**, bandejas de trançado de broto de
 palmeira. A de baixo, chamada **aroe ao muga**, depósito do crânio, é maior e côncava e recebe os
@@ -91,7 +94,7 @@ Na parte de baixo:
 Na parte do meio:
 
 - **aroe aipobureu o**, colar de dentes de jaguatirica que o morto possuía (ver
-  [[aipobureu-o]]);
+  [[aipobureu-o|aipobureu o]]);
 - **aroe ao**, o crânio;
 - **aroe bopona ra**, o par de fêmures;
 - **aroe itowuia ra**, o par de úmeros;
@@ -124,5 +127,19 @@ Outros objetos:
   ao morto;
 - **kodo jegoga bukigu**, o cordel e as agulhas de madeira com que se costura a boca da cesta;
 - **kodo unugia**, a embira com que se carrega a cesta até a água.
+
+## A cesta no ciclo funerário
+
+O funeral bororo tem três etapas: o enterro provisório, em que o corpo se decompõe no pátio; a reunião dos ossos com a alma do morto na cesta funerária; e o [[mori|mori]], que encerra o luto. A cesta pertence à segunda etapa, e o seu preparo marca o ritmo das representações. Quem a tece são as mulheres, irmãs do [[aroe-maiwu|aroe maiwu]], o representante do morto, junto com as bandejas trançadas que separam o crânio dos outros ossos.
+
+Pronta a cesta, ela é levada, ao som de cantos, para a casa da "mãe" ritual do morto, que a recebe agarrando-a com força. Num funeral em Tadarimana, em 1978, a cesta já enfeitada com pregos de penas foi levada até a cabeceira do túmulo e voltou à casa da mãe, onde se cantou a noite inteira, de portas fechadas, enquanto os zunidores ([[aije]]) soavam atrás das casas. De madrugada, ao som do **ika**, foi levada para a casa central ([[bai-mana-gejewu|bai mana gejewu]]). Ali o aroe maiwu dança com ela e depois a pinta com resina, carvão e urucum, ajudado pelos irmãos.
+
+A lavagem dos ossos acontece ao fim da representação dos zunidores, quando os objetos do morto já foram queimados e os seus potes quebrados. Os ossos limpos são levados à casa central. Ali o crânio é coberto de plumas e as mulheres enlutadas se ferem sobre ele, em sinal de luto. Num abrigo de cobertores ou de folhas de palmeira (**bai ia**), o [[aroe-etawara-are|aroe etawara are]] convida a alma a entrar na sua nova morada. Então, durante o grande canto final, o **roia kurireu**, os ossos, o crânio enfeitado, o sangue dos enlutados e as plumas do representante são postos na cesta, que o aroe maiwu e os irmãos costuram. A cesta fechada é envolvida na embira de carregar crianças e levada pela mãe para a sua casa, onde descansa alguns dias.
+
+## O enterro definitivo
+
+Em Meruri, a cesta era mergulhada numa lagoa, presa a uma longa vara fincada no lodo junto com um zunidor; o aroe etawara are ficava por último, pedindo às almas que recebessem bem o novo companheiro. Em Tadarimana, em 1978, as cestas de uma mãe e de um filho foram enterradas juntas, de pé, ao lado do túmulo de um morto antigo da mesma metade, com uma folha e um cigarro sobre a terra. Um informante de Córrego Grande preferia o enterro na terra, numa cova coberta de paus, para que a alma tivesse abrigo nas chuvas: jogada na lagoa, ela ficaria tremendo na margem e poderia fazer mal.
+
+Antigamente as cestas eram guardadas em grutas, como as do morro **Cibae E-iari**, na região do alto Itiquira, sobre jiraus e ao lado de potes de barro (ver [[aroe-jiari|aroe jiari]] e [[cibae-eiari|cibae e-iari]]). A profanação desses lugares por não indígenas em busca dos enfeites de ouro levou os Bororo a mudar a forma do enterro.
 
 *Fonte:* Albisetti & Venturelli (1962), pp. 163–168.

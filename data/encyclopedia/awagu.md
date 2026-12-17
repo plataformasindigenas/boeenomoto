@@ -34,7 +34,7 @@ mesma maneira que as raízes, e colocavam-no também, depois de mastigado, sobre
 - [[arogwa]], jacaré, chamado também [[uwai]] (*Caiman* sp.);
 - **aroia akadu**, variedade de teiú do cerrado (*Tupinambis* sp.);
 - **arori**, variedade de cobra-coral (*Erythrolampus* sp.);
-- [[arori-bakorororeu]], variedade de cobra-coral (*Erythrolampus* sp.);
+- [[arori-bakorororeu|arori bakorororeu]], variedade de cobra-coral (*Erythrolampus* sp.);
 - **ato**, jabuti (*Testudo tabulata*);
 - **atugorega okeadu**, caninana (*Spilote pulatus*);
 - **batagaga**, variedade de lagartixa;

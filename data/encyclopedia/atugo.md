@@ -26,7 +26,7 @@ see_also:
 ## Pinturas e desenhos
 
 Os desenhos dos Bororo são geométricos: no verso das peles de onças abatidas como [[mori]],
-retribuição a um parente de algum morto (ver [[adugo-biri]]), nos [[aije|zunidores de madeira]],
+retribuição a um parente de algum morto (ver [[adugo-biri|adugo biri]]), nos [[aije|zunidores de madeira]],
 nas bonecas, nas **badoge**, coroas de folíolo de broto de babaçu, e nos **baerareuge**, estojos
 penianos festivos, que às vezes levam figuras de animais. Segundo Albisetti e Venturelli, a
 cerâmica não tem nenhuma decoração pintada (ver [[aria]]). Os Bororo têm, porém, inclinação e gosto
