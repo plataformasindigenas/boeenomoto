@@ -20,7 +20,7 @@ see_also:
 
 **Jakomeadoge Aroe** — o Espírito [[jakomea|Jakomea]] e Companheira. Representação privativa do
 clã dos **Iwagududoge Cebegiwuge**, que convidam um homem do clã dos **Kie** e uma mulher dos
-**Bokodori Ecerae Cebegiwuge** para interpretá-la. Ver [[aroe-etawujedu]].
+**Bokodori Ecerae Cebegiwuge** para interpretá-la. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 O ator cinge um **pariko**, grande diadema de penas de arara. A atriz tem, excepcionalmente, o
 cabelo penteado em [[aipo]], birote do occipício; leva uma **ebu kejewu**, viseira de penas, e

@@ -16,7 +16,7 @@ see_also:
 ---
 
 **Buturoridoge Aroe** — as Pedras que Caem. Representação privativa do clã dos **Paiwoe**. Ver
-[[aroe-etawujedu]].
+[[aroe-etawujedu|aroe etawujedu]].
 
 Os atores são em número arbitrário e não levam enfeites e pinturas especiais. Dois Bororo, um
 interpretando o **Buturori Coreu**, Pedra que Cai Preta, e o outro o **Buturori Kujagureu**, Pedra

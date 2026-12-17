@@ -16,7 +16,7 @@ see_also:
 - akodo
 ---
 
-**Ikaiaredoge Aroe** — os Tocadores de **Ika**, instrumento de sopro. Ver [[aroe-etawujedu]] e
+**Ikaiaredoge Aroe** — os Tocadores de **Ika**, instrumento de sopro. Ver [[aroe-etawujedu|aroe etawujedu]] e
 [[akodo]].
 
 Esta breve representação é privativa do clã dos **Paiwoe**. Pode ser executada em qualquer ocasião,

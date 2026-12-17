@@ -19,7 +19,7 @@ see_also:
 [[bokodori-ecerae|Bokodori Ecerae]], que convidam um membro do clã dos **Baado Jebage Cobugiwuge**
 e outro do clã dos **Baado Jebage Cebegiwuge** para executá-la. O Baado Jeba Cobugiwu, porém,
 manda em seu lugar a própria esposa, que nesta ocasião se orna como se fosse um homem. Ver
-[[aroe-etawujedu]].
+[[aroe-etawujedu|aroe etawujedu]].
 
 Ambos cingem um **pariko**, grande diadema de penas de arara, e um **kurugugwa**, coroa de penas de
 gavião-caracaraí. O corpo é ungido de pasta vermelha de urucu, e podem levar outros enfeites, como

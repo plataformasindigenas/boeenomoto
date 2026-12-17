@@ -18,7 +18,7 @@ see_also:
 
 **Buregodureuge Aroe** — os Espíritos Buregodureuge. Representação privativa do clã dos
 [[baado-jebage-cebegiwuge|Baado Jebage Cebegiwuge]], que escolhem membros do clã dos **Aroroe**
-para interpretar os espíritos. Ver [[aroe-etawujedu]].
+para interpretar os espíritos. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Os atores, em número indeterminado, têm os cabelos, o rosto e o corpo revestidos de pasta vermelha
 de urucu. Nas costas, até a altura das omoplatas, e na frente, até o peito, uma grande mancha

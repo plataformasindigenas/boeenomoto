@@ -18,7 +18,7 @@ see_also:
 
 **Boku Mogodoge Aroe** — os Espíritos Boku Mogodoge. Representação privativa do clã dos
 [[baado-jebage-cebegiwuge|Baado Jebage Cebegiwuge]], que convidam os **Aroroe** para
-interpretá-la. Ver [[aroe-etawujedu]].
+interpretá-la. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Os atores têm o corpo todo revestido de pasta vermelha de **nonogo**, urucu, cingem um **pariko**,
 grande diadema de penas de arara, e empunham arco e flechas. Saindo da casa central,
