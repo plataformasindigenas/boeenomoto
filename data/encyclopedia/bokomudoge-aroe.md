@@ -18,7 +18,7 @@ see_also:
 
 **Bokomudoge Aroe** — os Espíritos Bokomudoge. Representação privativa do clã dos **Baado Jebage
 Cobugiwuge**, que convidam dois membros do clã dos **Aroroe** para personificar os espíritos. Ver
-[[aroe-etawujedu]].
+[[aroe-etawujedu|aroe etawujedu]].
 
 Os atores não levam enfeite ou pintura especial. Empunhando uma longa vara com um pauzinho
 amarrado na ponta à guisa de gancho, saem da casa central e, correndo pela aldeia, procuram pôr

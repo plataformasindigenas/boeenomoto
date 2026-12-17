@@ -18,7 +18,7 @@ see_also:
 
 **Bokodore Aroe** — os Tatus-Canastra (**bokodori**). Representação privativa do clã dos
 [[bokodori-ecerae|Bokodori Ecerae]], que escolhem dois membros do subclã dos **Iwagududoge
-Cebegiwuge** para interpretá-la. Ver [[aroe-etawujedu]].
+Cebegiwuge** para interpretá-la. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 ## Atores
 

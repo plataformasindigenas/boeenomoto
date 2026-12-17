@@ -15,7 +15,7 @@ see_also:
 - aroe-etawujedu
 ---
 
-**Baparu Kado Jebage Aroe** — os Espíritos Baparu Kado Jebage. Ver [[aroe-etawujedu]].
+**Baparu Kado Jebage Aroe** — os Espíritos Baparu Kado Jebage. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 A representação é privativa do clã dos **Kie**, que a mandam executar por membros do clã dos
 **Aroroe**. Estes levam fartas amarraduras de folíolos de broto de babaçu espalhadas pelo corpo

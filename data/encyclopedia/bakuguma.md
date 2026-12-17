@@ -19,6 +19,6 @@ see_also:
 **Bakuguma** — plural **bakugumoe**. Gavião-requinta. É muito apreciado pelas suas penas, usadas em
 adornos, como os pregos para os cabelos (**boe ekiga**) **bakuguma ikawa biagareu**, **bakuguma
 ikawa kurireu** e **bakuguma o-iaga**. Os Gaviões-Requinta são também tema de uma representação,
-**Bakugumoe Aroe** (ver [[aroe-etawujedu]]).
+**Bakugumoe Aroe** (ver [[aroe-etawujedu|aroe etawujedu]]).
 
 *Fonte:* Albisetti & Venturelli (1962), p. 208.

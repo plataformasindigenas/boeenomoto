@@ -20,7 +20,7 @@ me separarei de minha mulher'.
 
 A locução para a separação conjugal é **ere pu barigu**, 'separaram-se'. Qualquer pretexto basta
 para o divórcio, que pode partir do homem ou da mulher; não há Bororo que durante a vida não tenha
-feito ao menos uma separação. Ver [[boe-ewa]].
+feito ao menos uma separação. Ver [[boe-ewa|boe e-wa]].
 
 - **barigudu** — lançamento, afastamento, arremesso;
 - **barigudureu** — aquele ou aquilo que foi afastado, atirado; o divorciado.

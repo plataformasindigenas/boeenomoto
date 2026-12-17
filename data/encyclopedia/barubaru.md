@@ -22,7 +22,7 @@ see_also:
 1. do horizonte (ver [[baru]]);
 2. de certo [[aroe]], espírito.
 
-**Barubaru Aroe** — designação de uma **aroe e-tawujedu**, representação (ver [[aroe-etawujedu]]),
+**Barubaru Aroe** — designação de uma **aroe e-tawujedu**, representação (ver [[aroe-etawujedu|aroe etawujedu]]),
 e do seu ator.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 258.

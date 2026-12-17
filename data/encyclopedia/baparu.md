@@ -18,6 +18,6 @@ see_also:
 Também nome próprio (ver o volume II da *Enciclopédia Bororo*).
 
 - **Baparu Kadoda Jebage** — uma constelação dos Bororo (ver [[ikuieje]], astro).
-- **Baparu Kado Jebage** — ver [[baparu-kado-jebage]].
+- **Baparu Kado Jebage** — ver [[baparu-kado-jebage|Baparu Kado Jebage]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 215.

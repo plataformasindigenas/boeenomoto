@@ -17,6 +17,6 @@ see_also:
 
 **Baparu Kado Jebage** — designação de certos [[aroe]], espíritos. **Baparu Kado Jebage Aroe**
 designa a representação (**aroe e-tawujedu**) que os figura e os seus atores (ver
-[[baparu-kado-jebage-aroe]]).
+[[baparu-kado-jebage-aroe|Baparu Kado Jebage Aroe]]).
 
 *Fonte:* Albisetti & Venturelli (1962), p. 215.

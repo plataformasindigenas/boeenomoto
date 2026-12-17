@@ -14,6 +14,6 @@ see_also:
 ---
 
 **Boe enu pa** ('lugar do sono dos Bororo') — lugar da casa onde os Bororo se deitam para dormir;
-lugar onde ocasionalmente um Bororo dorme; dormitório (neologismo). Ver [[boe-ewa]], aldeia bororo.
+lugar onde ocasionalmente um Bororo dorme; dormitório (neologismo). Ver [[boe-ewa|boe e-wa]], aldeia bororo.
 
 *Fonte:* Albisetti & Venturelli (1962), p. 380.
