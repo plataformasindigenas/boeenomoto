@@ -4,44 +4,56 @@ title: Bataru
 variants:
 - i-wadaru
 - e-wadaru
-abstract: Palavra, fala, idioma; a língua bororo, sua classificação e a história do seu estudo.
+abstract: Palavra, fala, idioma; a língua bororo (Boe Ewadaru), sua família, situação, estrutura e a história do seu estudo.
 categories:
 - linguística
-date: '2026-12-16'
+date: '2026-12-17'
 url: ''
 images: []
 examples: []
 entry_type: ''
 infobox: {}
 references:
-- Albisetti1962aEnciclopedia
+- FerrazGerardiEmPrepGrammar
 see_also:
 - boe-ewadaru
 - bari
 - barege-e-kedodu
 ---
 
-Com base em semelhanças lexicais sistemáticas e em correspondências fonológicas regulares, a família Bororo é tradicionalmente composta por cinco línguas: Bororo, Umutina, Otuke, Kovareka e Kuruminaka. Com exceção do Bororo, o conhecimento disponível sobre os demais membros da família permanece bastante limitado. A classificação da língua bororo passou por diversas interpretações ao longo do tempo.
+**Bataru** significa 'palavra, fala, idioma'. A língua dos Bororo é chamada pelos próprios falantes **boe ewadaru**, 'a língua do povo Bororo' (de **boe** 'gente, os Bororo' e **ewadaru** 'a fala deles'). Na literatura, é conhecida como Bororo (código ISO 639-3 *bor*).
 
-Já no final do século XIX, Karl von den Steinen (1894: 516–517) argumentava que o Bororo não pertencia nem à família Tupí nem à família Jê, contrariando posições posteriormente defendidas por Albisetti e Colbacchini (1942). No início do século XX, Créqui-Montfort e Rivet (1912, 1913), com base em comparações lexicais, propuseram uma relação genética entre o Bororo e o grupo Otuké, incluindo as línguas Kovareka e Kuruminaka.
+## Falantes e território
 
-Essa proposta foi posteriormente aceita por Loukotka (1968: 84–85). A relação entre Bororo e Umutina foi formalmente estabelecida por Rodrigues (1962), a partir do vocabulário coletado por Schultz entre 1943 e 1945 (Schultz 1952). Apesar das evidências linguísticas, não há indícios claros de proximidade cultural entre Bororo e Umutina, especialmente no que diz respeito à cultura material (cf. Schmit 1941; Schultz 1953, 1961). O próprio Schultz, que visitou os Umutina em três ocasiões entre 1943 e 1945, observa que, embora as línguas apresentem semelhanças estruturais, não se identificam paralelos culturais significativos (Schultz 1952). Curiosamente, Camargos (2013) argumenta que Otuké, Kovareka e Kuruminaka seriam linguisticamente mais próximos do Bororo do que do Umutina.
+Os Bororo vivem em Mato Grosso, no Cerrado, em cinco terras indígenas descontínuas: Meruri, Tadarimana, Tereza Cristina, Perigara e Jarudori; nesta última já não há falantes. A população bororo é de cerca de 2.300 pessoas, das quais por volta de 600 falam a língua. As variedades ocidentais, documentadas no século XIX entre os Bororo da Campanha e do Cabaçal, estão extintas; o que se fala hoje corresponde ao antigo Bororo Oriental, ou de São Lourenço. Ao longo da história, a língua esteve em contato sobretudo com o Guató e com o Xavante.
 
-## Trabalhos linguísticos
+A língua é classificada pela UNESCO como severamente ameaçada: é falada pelas gerações mais velhas, e as crianças, em geral, já não a adquirem em casa.
 
-### Período da coleta inicial (1826–1942)
+## Família e classificação
 
-O primeiro grande período de documentação da língua bororo estende-se de 1826 a 1942, abrangendo tanto publicações quanto materiais inéditos, alguns dos quais só vieram a público muito mais tarde. A esse período pertencem também formas lexicais incorporadas à presente enciclopédia a partir de diferentes fontes históricas. O primeiro registro conhecido da língua bororo deve-se a Johann Natterer, integrante de uma expedição austríaca que chegou ao Brasil em 1817. <!-- ano reconstituído: perdido na conversão do texto; confirmar --> O material coletado por Natterer inclui listas de palavras dos Bororo da Campanha e do Cabaçal (variedades do Bororo Ocidental), bem como dos Bororo de São Lourenço ou Coroados (Bororo Oriental). Essas listas, acompanhadas de breves notas etnográficas, constituem fontes fundamentais para o estudo dos estágios mais antigos da língua e da cultura bororo, além de representarem os únicos registros disponíveis de algumas variedades ocidentais, embora devam ser interpretadas com cautela. A obra de Karl von den Steinen conserva ainda hoje valor científico pela seriedade e fidelidade de suas observações, apesar das críticas severas feitas por Cruz.
+O Bororo dá nome a uma pequena família linguística, a família **Bororo**, que reúne o Bororo, o Umutina, o Otuke, o Kovareka e o Kuruminaka. O Bororo é hoje o único membro falado; os demais são conhecidos apenas por registros históricos, muitas vezes breves listas de palavras.
 
-Em contraste, os apontamentos publicados por A. Ximeno de Villeroy em 1891 são breves e carecem de valor científico. José Augusto Caldas publicou em 1899 um vocabulário modesto, mas historicamente relevante.
+A história dessa classificação começa com Karl von den Steinen, que no fim do século XIX já argumentava que o Bororo não pertencia nem ao Tupi nem ao Jê. Créqui-Montfort e Rivet (1912, 1913), comparando 62 itens lexicais, relacionaram o Bororo ao Otuke, ao Kovareka e ao Kuruminaka, conhecidos pelas listas de d'Orbigny; a proposta foi aceita por Loukotka. A ligação com o Umutina foi estabelecida por Rodrigues (1962), a partir do vocabulário coletado por Harald Schultz entre 1943 e 1945. Schultz, comparando 132 itens, encontrou cerca de 52% de cognatos entre Bororo e Umutina, mas os cálculos glotocronológicos derivados desse número não são aceitos hoje. Camargos (2013) consolidou a família com 176 etimologias e um conjunto de correspondências sonoras regulares. Segundo esse estudo, o Umutina separou-se mais cedo, e o Bororo é mais próximo do grupo Otuke–Kovareka–Kuruminaka.
 
-Guido Boggiani forneceu um breve vocabulário com cerca de duzentas formas, geralmente bem registradas e traduzidas, apesar de alguns problemas decorrentes de interpretações equivocadas do manuscrito original. Um marco importante foi o início dos trabalhos dos missionários salesianos, com destaque para o Pe. Giuseppe Pessina, responsável pela primeira gramática com dicionário da língua bororo, publicada anonimamente em Cuiabá em 1908. Outros contributos relevantes incluem o vocabulário coletado por Henry A. Savage-Landor, o extenso vocabulário publicado por Basílio de Magalhães, os trabalhos de Colbacchini e Albisetti, e o esboço gramatical e vocabular de Cândido Mariano da Silva Rondon, todos fundamentais para a documentação histórica da língua.
+Rodrigues incluiu a família Bororo no tronco Macro-Jê, e essa classificação aparece com frequência em obras de referência. A relação, no entanto, nunca foi demonstrada pelo método comparativo: a revisão de Nikulin (2020) exclui o Bororo do Macro-Jê, e as comparações mais amplas, como as de Jolkesky, permanecem hipóteses. A classificação mais prudente é, portanto, tratar a família Bororo como independente, sem parentesco comprovado com outras famílias. Convém também não confundir a genealogia da língua com a etnogênese do povo: semelhanças culturais com povos jê, ou a ausência delas entre Bororo e Umutina, não decidem questões de parentesco linguístico.
 
-### Estudos modernos
+## Características da língua
 
-Entre os estudos contemporâneos, destaca-se a gramática de T. Crowell (1979), considerada a primeira descrição linguística moderna do Bororo.
+O Bororo tem sílabas simples, do tipo V ou CV, e um inventário de sete vogais (**i**, **ɯ**, **u**, **e**, **ʌ**, **o**, **a**). Na morfologia, é uma língua aglutinante e predominantemente sufixal. Os índices de pessoa são prefixos e marcam, com a mesma série de formas, o sujeito ou objeto de predicados, o possuidor de nomes e o complemento de posposições, como em **iwadaru** 'minha fala' e **ewadaru** 'a fala deles'. Esses índices não distinguem gênero.
 
-Outros trabalhos relevantes incluem Nonato (2008), Camargos (2010) e Ochoa (2014). Atualmente, uma nova gramática da língua bororo está sendo preparada por Fabrício Ferraz Gerardi, com base em extenso trabalho de campo realizado nos últimos anos, com previsão de conclusão para o final de 2026.
+Muitas raízes são pré-categoriais, isto é, não são de antemão nomes ou verbos; a predicação é marcada explicitamente, sobretudo pelo sufixo **-re**. O alinhamento dos argumentos agrupa o argumento único dos verbos intransitivos com o objeto dos transitivos, em oposição ao agente. A ordem básica é sujeito–objeto–verbo, e as relações espaciais e gramaticais são expressas por cerca de duas dezenas de posposições. Não há verbo de ligação equivalente a 'ser'. O causativo é formado com **-do**, como em **batarudo** 'fazer falar, ensinar a falar', e o sufixo **-wu** forma nominalizações e orações relativas, que têm o núcleo dentro da própria oração.
+
+## Escrita
+
+A ortografia tradicional, estabelecida pelos missionários salesianos e usada nesta enciclopédia, escreve com a mesma letra **u** três vogais distintas: /u/, /ɯ/ e /ʌ/. Para distingui-las, Ferraz Gerardi (em preparação) propõe as letras **y** para /ɯ/ e **ä** para /ʌ/. Esta é a ortografia usada nas seções acima; a seção seguinte, que resume o texto de 1962, conserva a grafia original.
+
+## História dos estudos
+
+Os primeiros registros da língua são as listas de palavras de Johann Natterer, da década de 1820, que incluem os Bororo da Campanha, do Cabaçal e de São Lourenço; nelas, a variedade da Campanha aparece mais próxima do Bororo Oriental. Francis de Castelnau registrou, na década de 1840, cerca de cem palavras do Cabaçal. Karl von den Steinen, que esteve na colônia Teresa Cristina em 1888, deixou vocabulário e notas gramaticais de grande fidelidade; parte dos paradigmas de pessoa foi obtida com crianças, e ele contou com a ajuda do mestre-escola Caldas.
+
+Com a chegada dos salesianos, a documentação ganhou outra escala: a gramática e o dicionário publicados anonimamente em Cuiabá em 1908, preparados pelo Pe. Giuseppe Pessina; os estudos e textos de Antonio Colbacchini (1925, 1942); e, por fim, a *Enciclopédia Bororo* de Albisetti e Venturelli (1962, 1967), feita em colaboração com **Akirio Bororo Kejewu** (Tiago Aipobureu). Sobre o Umutina, as fontes principais são Max Schmidt, Harald Schultz (1952) e Lima (1995).
+
+A primeira gramática moderna é a de Thomas H. Crowell (1979). Seguiram-se o material pedagógico de J. I. Crowell (2013), a dissertação de Nonato (2008) sobre a sintaxe, os estudos histórico-comparativos de Camargos (2010, 2013), os trabalhos lexicográficos de Ochoa e a análise fonológica de Nikulin (2020). A gramática descritiva de Ferraz Gerardi (em preparação), baseada em trabalho de campo e no corpus anotado CorBo, é a descrição mais recente da língua.
 
 ## Na Enciclopédia Bororo (1962)
 
