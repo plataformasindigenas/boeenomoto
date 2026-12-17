@@ -42,7 +42,7 @@ considerados mamíferos por excelência.
 - **arigao**, cão;
 - **atubo**, veado-galheiro (*Dorcelaphus dichotomus*);
 - **bacieje**, guaçuti-macho (*Dorcelaphus bezoarcticus*); a fêmea chama-se **orogu**;
-- **bakure**, variedade de macaco branco (*Aotes* sp.; ver [[bakure-1]]);
+- **bakure**, variedade de macaco branco (*Aotes* sp.; ver [[bakure-1|bakure]]);
 - **bokodori**, tatu-canastra (*Priodontes giganteus*);
 - **bokodorireu**, tatu-peludo (*Dasypus sexcinctus*);
 - **bokwari**, variedade de lontra;
@@ -99,7 +99,7 @@ considerados mamíferos por excelência.
   entrelaçar nas mãos um cordel de modo a dar-lhe o aspecto da armação de varas em que os Bororo
   esticam uma pele para secar;
 - **barogo ra** ('ossos dos mamíferos') — esqueleto de mamífero;
-- **barogo o** — ver [[barogo-o]]; **barogo peguru** — ver [[barogo-peguru]].
+- **barogo o** — ver [[barogo-o|barogo o]]; **barogo peguru** — ver [[barogo-peguru|barogo peguru]].
 
 **Barogododu** — gema de ovo.
 

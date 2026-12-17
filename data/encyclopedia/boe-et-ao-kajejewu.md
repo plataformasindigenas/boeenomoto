@@ -87,7 +87,7 @@ extremidades. Privativa do clã dos **Bokodori Ecerae**. Ver [[akigu]].
 ## Coroas de folíolos de broto de babaçu
 
 Simples folíolos de broto de babaçu com as pontas unidas em círculo, em geral com motivos geométricos
-na face externa ou penugem colada, ou ao menos untados de urucum (ver também [[ba-coroas]]):
+na face externa ou penugem colada, ou ao menos untados de urucum (ver também [[ba-coroas|ba, tipos de coroa]]):
 
 - **ba akirireu** ('com penugem branca') — folíolo coberto de penugem branca. Privativo do clã dos
   **Baado Jebage Cobugiwuge**;
@@ -135,7 +135,7 @@ Cordéis revestidos de pelos de macaco, às vezes com plumas de arara, enrolados
 
 ## Coroas de penas de gavião
 
-- **aroe eceba** ('de penas de gavião-real', ver [[aroe-eceba]]) — grande coroa, uma das mais vistosas
+- **aroe eceba** ('de penas de gavião-real', ver [[aroe-eceba|aroe eceba]]) — grande coroa, uma das mais vistosas
   dos Bororo: peça de 35 cm de comprimento, de lasquinhas de taquara de 30 cm justapostas, cada uma
   encimada por uma rêmige de gavião-real, exceto as duas do meio, com as duas retrizes centrais. Na
   base das penas, tufos de tectrizes abdominais da ave e, por 10 cm, um mosaico de plumas vermelhas
@@ -217,7 +217,7 @@ o subclã (um exemplar do subclã dos **Kie Cebegiwuge**).
 
 São os adornos mais característicos dos Bororo (ver também [[pariko]]). Amarram-se no occipício e
 erguem-se na frente da cabeça, inclinados uns 45°. Não são insígnias de chefe: podem ser usados por
-todos e, em certas circunstâncias, também por mulheres (ver [[aroe-etawujedu]]). Cada clã tem um certo
+todos e, em certas circunstâncias, também por mulheres (ver [[aroe-etawujedu|aroe etawujedu]]). Cada clã tem um certo
 número de diademas privativos.
 
 A técnica é simples: entre duas varas fincadas no chão, às vezes dois arcos, estica-se um cordel e
@@ -298,7 +298,7 @@ Principais exemplares (o que se indica é sobretudo o segundo cordel):
 - **ipare e-woadae** ('coroa para o passatempo dos moços') — como as coroas de folíolo de babaçu, mas
   de uma tira de entrecasca de 5 cm, enegrecida na lama, com riscos de urucum e listras de penugem
   branca. Comum a todos os clãs; usada só pelos homens na festa **Aroe E-kudu Aregodu-i Marido Kaedu**,
-  Dança dos Cilindros de Buriti (ver [[aroe-ekudu-aregodui-marido-kaedu]]), quando feita fora dos
+  Dança dos Cilindros de Buriti (ver [[aroe-ekudu-aregodui-marido-kaedu|Aroe Ekudu Aregodui Marido Kaedu]]), quando feita fora dos
   funerais, e queimada no fim;
 - **juireu kudora** ('pele de abotoado, azul como a araraúna') — faixa da pele aculeada do peixe
   abotoado, coberta de plumas azuis de araraúna e salpicada de penugem branca. Privativa do clã dos

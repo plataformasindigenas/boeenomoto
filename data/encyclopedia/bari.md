@@ -42,7 +42,7 @@ see_also:
 O **bari**, que chamamos "xamã dos espíritos", é o indivíduo do povo que mais se destaca aos olhos
 dos de fora; por isso viajantes e exploradores não deixam de mencioná-lo. Não leva nenhum sinal
 externo do seu cargo, nem na vida cotidiana nem no exercício das funções. É, em regra, um homem,
-mas em tempos bastante recentes houve mulheres com a mesma honra (ver [[bari-aredu]]). Uma aldeia
+mas em tempos bastante recentes houve mulheres com a mesma honra (ver [[bari-aredu|bari aredu]]). Uma aldeia
 pode ter mais de um **bari**, e é quase indispensável que tenha pelo menos um, pela obrigação de
 lhe apresentar certos animais e frutas.
 
@@ -238,7 +238,7 @@ As diferenças principais:
 - o xamã das almas age de noite, com cerimônias e gestos comedidos; o **bari**, a qualquer hora, com
   cerimonial clamoroso e dramático;
 - depois da morte, o xamã das almas vai para junto das almas, **aroe**; o **bari** torna-se **bope**
-  (ver [[bari-bope]]), embora os seus funerais sejam quase iguais aos dos outros Bororo. Há assim
+  (ver [[bari-bope|bari bope]]), embora os seus funerais sejam quase iguais aos dos outros Bororo. Há assim
   dois tipos de **bope**: os que nunca viveram na terra e os que foram **bari**. A alma de um **bari**
   morto é sempre evocada por outro **bari**, mesmo nos funerais.
 

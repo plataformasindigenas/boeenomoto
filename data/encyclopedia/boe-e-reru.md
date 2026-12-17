@@ -33,7 +33,7 @@ mesmo fim os instrumentos de sopro **pana** e **ika**. Os cantos são estudados 
 ## Tipos de danças
 
 Os principais tipos, em geral acompanhados de canto e instrumentos, estão descritos nas
-representações (ver [[aroe-etawujedu]]) e em outras cerimônias, como a **ipare e-reru**, dança dos
+representações (ver [[aroe-etawujedu|aroe etawujedu]]) e em outras cerimônias, como a **ipare e-reru**, dança dos
 moços. As danças são numerosíssimas e quase sempre coletivas: em regra, em movimento circular, com os
 dançarinos em fila indiana; se as mulheres participam, alternam-se com os homens. Há também, em
 pequeno número, danças individuais de um indígena que toca o **bapo**, maracá, ou o **ika** ou o
@@ -45,7 +45,7 @@ e-kedodu]].
 Conforme a ocasião, dança-se na aldeia, dentro ou fora do **bororo**, pátio diante do **bai mana
 gejewu**, casa central, ou em qualquer lugar preparado fora da aldeia, sobretudo nas caçadas.
 Quando a dança é vedada a mulheres e crianças, o **bororo** é fechado por uma cerca de folhas de
-palmeira (ver [[boe-ewa]], aldeia bororo).
+palmeira (ver [[boe-ewa|boe e-wa]], aldeia bororo).
 
 **Boe e-reruia** — lugar onde os Bororo executam alguma dança.
 

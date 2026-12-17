@@ -34,7 +34,7 @@ recipientes. De certos carás e tubérculos, sobretudo o **tadari**, e de alguns
 **pogodori**, têm cuidados elementares: limpam as plantas e encaminham-nas para que trepem com
 facilidade. Até o contato com os não indígenas não conheciam a mandioca, o arroz, a banana e a
 cana-de-açúcar, que agora apreciam muito. O pouco caso pela agricultura explica-se pela generosidade
-do ambiente, que lhes fornece os mais variados produtos. Ver também [[boe-eke]], alimento dos
+do ambiente, que lhes fornece os mais variados produtos. Ver também [[boe-eke|boe e-ke]], alimento dos
 Bororo.
 
 - **boe epa todu** ('roça velha') — capoeira;
