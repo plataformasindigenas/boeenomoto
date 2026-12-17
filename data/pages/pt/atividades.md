@@ -15,7 +15,7 @@ Cinco atividades para **começar a escrever** em Bororo, todas com folha A4 para
 - **Desenhe e escreva**: para cada letra, desenhar uma coisa cujo nome tem a letra e escrever o nome.
 - **Pinte e escreva**: 26 desenhos da plataforma para pintar, com a primeira letra do nome em Bororo.
 
-[**Baixar o caderno completo da pasta (PDF)**](../atividades/5-6-anos/caderno-bororo-5-6-anos.pdf) · [**Abrir a pasta Crianças de 5 e 6 anos** →](../atividades/5-6-anos/index.html)
+[**Abrir a pasta Crianças de 5 e 6 anos** →](../atividades/5-6-anos/index.html)
 
 ## Crianças de 7 a 8 anos
 
@@ -33,7 +33,7 @@ Doze atividades com o **alfabeto Bororo** (a b c d e g i j k m n o p r t u w):
 - **Caderno de palavras**: cerca de 140 palavras em Bororo por tema, para consultar ou imprimir.
 - **Palavras cruzadas** e **caça-palavras**: natureza e animais, corpo humano e cores.
 
-[**Baixar o caderno completo da pasta (PDF)**](../atividades/7-8-anos/caderno-bororo-7-8-anos.pdf) · [**Abrir a pasta Crianças de 7 a 8 anos** →](../atividades/7-8-anos/index.html)
+[**Abrir a pasta Crianças de 7 a 8 anos** →](../atividades/7-8-anos/index.html)
 
 ## Crianças de 9 e 10 anos
 

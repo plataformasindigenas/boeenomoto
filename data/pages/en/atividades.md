@@ -15,7 +15,7 @@ Five activities to **start writing** in Bororo, each with an A4 sheet to print:
 - **Draw and write**: for each letter, draw something whose name has that letter and write the name.
 - **Colour and write**: 26 pictures from the platform to colour in, with the first letter of the Bororo name.
 
-[**Download the whole workbook (PDF)**](../atividades/5-6-anos/caderno-bororo-5-6-anos.pdf) · [**Open the folder Children aged 5 and 6** →](../atividades/5-6-anos/index.html)
+[**Open the folder Children aged 5 and 6** →](../atividades/5-6-anos/index.html)
 
 ## Children aged 7 to 8
 
@@ -33,7 +33,7 @@ Twelve activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u 
 - **Word book**: about 140 Bororo words by theme, to look up or print.
 - **Crossword** and **word search**: nature and animals, the human body and colours.
 
-[**Download the whole workbook (PDF)**](../atividades/7-8-anos/caderno-bororo-7-8-anos.pdf) · [**Open the folder Children aged 7 to 8** →](../atividades/7-8-anos/index.html)
+[**Open the folder Children aged 7 to 8** →](../atividades/7-8-anos/index.html)
 
 ## Children aged 9 and 10
 

@@ -9,6 +9,9 @@ Saídas:
   static/atividades/5-6-anos/caderno-bororo-5-6-anos.pdf
   static/atividades/7-8-anos/caderno-bororo-7-8-anos.pdf
 
+Situação (17/12/2026): os PDFs ainda NÃO vão para o site (pedido da Josiane). Rode o script só
+quando for decidido publicar, e acrescente então os botões de baixar nas pastas.
+
 Uso:  python3 scripts/atividades/gerar_ebooks.py [--chrome /caminho/do/chrome]
 Precisa de: playwright (pip install playwright) e um Chrome ou Chromium.
 """
