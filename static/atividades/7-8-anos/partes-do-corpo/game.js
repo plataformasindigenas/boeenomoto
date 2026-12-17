@@ -1,5 +1,5 @@
 // Partes do corpo em Bororo: a imagem da menina (nogwaredu.webp) já traz os números 1 a 10 e as linhas.
-import {parts} from './quiz.js';
+import {parts} from './quiz.js?v=3';
 const $ = s => document.querySelector(s);
 const fields = $('#fields');
 parts.forEach((part,i)=>{

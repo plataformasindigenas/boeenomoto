@@ -12,8 +12,7 @@ Saídas:
 
 Cada palavra do glossário é conferida em data/dictionary.tsv (primeira palavra da entrada + uma
 palavra-chave do significado). Quem não passa fica de fora e aparece no relatório.
-As partes do corpo vêm da atividade "Partes do corpo" (formas possuídas com i-, fontes: Coqueiro e NT
-Bororo) e não são entradas do dicionário.
+As partes do corpo também seguem o dicionário (mesmas palavras do caça-palavras e de Partes do corpo).
 
 Uso:  python3 scripts/atividades/gerar_caderno.py [--sem-contornos]
 Precisa de: opencv-python, numpy, rsvg-convert (só para os contornos).
@@ -101,10 +100,10 @@ GLOSSARIO = [
         ("barogwato", "amanhã", "amanhã"),
     ]),
 ]
-CORPO = [  # da atividade Partes do corpo (validação em atividades/partes-do-corpo-fontes.md)
-    ("itaora", "minha cabeça"), ("ieri", "minha testa"), ("ioku", "meu olho"), ("ikeno", "meu nariz"),
-    ("ikanaora", "meu ombro"), ("ikana", "meu braço"), ("ikera", "minha mão"), ("ikuri", "minha barriga"),
-    ("ipogora", "minha perna"), ("iwure", "meu pé"),
+CORPO = [  # forma do Dicionário (revisão de 16/12/2026; antes: formas com i- dos textos de Coqueiro)
+    ("aora", "cabeça", "cabeça"), ("jeri", "testa", "testa"), ("joku", "olho", "olho"), ("eno", "nariz", "nariz"),
+    ("kanao", "ombro", "ombro"), ("kana", "braço", "braço"), ("iera", "mão", "mão"), ("kubaru", "barriga", "barriga"),
+    ("pogora", "perna", "perna"), ("bure", "pé", "pé"),
 ]
 
 
@@ -175,8 +174,15 @@ def main():
             else:
                 faltas.append((nome, p))
         glossario.append({"grupo": nome, "palavras": ok})
-    glossario.append({"grupo": "Meu corpo", "nota": "Partes do corpo são ditas com dono: i- = meu, minha.",
-                      "palavras": [{"palavra": p, "pt": pt} for p, pt in CORPO]})
+    GLOSSARIO_CORPO = [("Corpo", CORPO)]
+    for nome, itens in GLOSSARIO_CORPO:
+        ok = []
+        for p, pt, chave in itens:
+            if any(chave in d for d in D.get(p, [])):
+                ok.append({"palavra": p, "pt": pt})
+            else:
+                faltas.append((nome, p))
+        glossario.append({"grupo": nome, "palavras": ok})
 
     with open(os.path.join(SAIDA, "caderno-dados.js"), "w", encoding="utf-8") as f:
         f.write("// Caderno de atividades Bororo: palavras com desenho, alfabeto para cobrir e glossário.\n")
