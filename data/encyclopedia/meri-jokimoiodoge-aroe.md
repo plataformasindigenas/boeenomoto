@@ -19,7 +19,7 @@ see_also:
 
 **Meri Jokimoiodoge Aroe** — os Espíritos Meri Jokimoiodoge. Representação privativa do clã dos
 **Kie**, que convidam um membro do clã dos [[apiborege|Apiborege]] e outro do clã dos
-**Iwagududoge** para interpretá-la. Ver [[aroe-etawujedu]].
+**Iwagududoge** para interpretá-la. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Os atores, tendo à guisa de colar peles de **ipocereuge**, iraras, soltam espaçadamente gritos
 altos e lúgubres, que se vão apagando pouco a pouco, enquanto dão, com passo muito lento, duas

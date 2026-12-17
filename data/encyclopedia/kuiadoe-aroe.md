@@ -16,7 +16,7 @@ see_also:
 ---
 
 **Kuiadoe Aroe** — os **Kuiadoe**, aves do pantanal. Representação privativa do clã dos
-**Iwagududoge Cobugiwuge**. Ver [[aroe-etawujedu]].
+**Iwagududoge Cobugiwuge**. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Os atores, que não usam adorno especial, são guiados por dois mestres de canto, que cingem um
 **pariko**, grande diadema de penas de arara, e usam, respectivamente, um par de **bapodoge

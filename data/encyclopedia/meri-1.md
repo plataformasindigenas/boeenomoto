@@ -22,7 +22,7 @@ see_also:
 companheiros.
 
 - **meri bi** ('morte do sol') — eclipse solar. Causa grande terror aos Bororo, que o consideram
-  prenúncio de desgraças e mortes. O [[bari]], xamã dos espíritos, logo exerce o seu ofício, com
+  presságio de desgraças e mortes. O [[bari]], xamã dos espíritos, logo exerce o seu ofício, com
   cerimônias análogas às do **ari bi**, eclipse lunar, e do **aroe kodu**, aerólito;
 - **meri bope** ('o espírito Meri') — expressão de insulto, às vezes jocosa, que alude às más ações
   praticadas por Meri;
@@ -36,6 +36,6 @@ do rio Araguaia. **Meribo Po** — o rio das Garças, chamado também, e mais co
 E-iao**. **Meribo Bororo** — antiga aldeia na foz do rio das Garças.
 
 Para **meri jokimoio** e a representação dos espíritos Meri Jokimoio-doge, ver
-[[meri-jokimoiodoge-aroe]]; para o metal, [[meriri]]; para **meri**, tié-fogo, [[mereaku]].
+[[meri-jokimoiodoge-aroe|Meri Jokimoiodoge Aroe]]; para o metal, [[meriri]]; para **meri**, tié-fogo, [[mereaku]].
 
 *Fonte:* Albisetti & Venturelli (1962), pp. 791–793.

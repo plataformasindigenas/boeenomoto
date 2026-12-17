@@ -17,7 +17,7 @@ see_also:
 
 **Moribodoge Aroe** — os Cães Silvestres. Os intérpretes são homens da metade dos
 [[ecerae|Ecerae]], chefiados por um membro do clã dos
-[[baado-jebage-cebegiwuge|Baado Jebage Cebegiwuge]]. Ver [[aroe-etawujedu]].
+[[baado-jebage-cebegiwuge|Baado Jebage Cebegiwuge]]. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Saindo da casa dos **Aroroe**, percorrem o pátio da aldeia fingindo cavar o chão com as mãos,
 à imitação dos animais que representam. Chegando perto da sepultura provisória, param e

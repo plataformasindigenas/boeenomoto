@@ -17,7 +17,7 @@ see_also:
 **Moribo** — plural **moriboe**. Variedade de cachorro-do-mato.
 
 **Moribo-doge Aroe** — designação: 1. de uma representação; 2. dos seus atores. Ver
-[[moribodoge-aroe]].
+[[moribodoge-aroe|Moribodoge Aroe]].
 
 **Moribo J'ao** ('córrego do cachorro-do-mato') — córrego afluente da margem direita do curso
 superior do Porubi, ribeirão Porube Aidjau: córrego Moribojau.

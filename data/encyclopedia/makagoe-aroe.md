@@ -19,6 +19,6 @@ see_also:
 **Makagoe Aroe** — os Espíritos Makagoe. Representação privativa do clã dos **Iwagududoge**. Os
 atores, em número indeterminado, são recobertos de tabatinga da cabeça aos pés e acompanham os
 [[aijedoge-aroe|Aijedoge Aroe]], Espíritos Terríficos, na representação destes. Ver
-[[aroe-etawujedu]].
+[[aroe-etawujedu|aroe etawujedu]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 151.

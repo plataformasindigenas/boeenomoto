@@ -18,7 +18,7 @@ see_also:
 
 **Joru Tawujedu Aroe** — o Fogo. Representação privativa do clã dos **Iwagududoge**, que convidam
 membros de qualquer clã da metade dos [[ecerae|Ecerae]] para interpretá-la. Ver
-[[aroe-etawujedu]].
+[[aroe-etawujedu|aroe etawujedu]].
 
 Os atores, sem adorno especial e sem acompanhamento de maracás, seguram em cada mão um
 **apidorogodu**, espata seca de acuri, com as pontas acesas. Dançando ao redor do pátio, batem as

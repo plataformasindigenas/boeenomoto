@@ -16,6 +16,6 @@ see_also:
 
 **Marido Rere Jigujigu Aroe** ('o cilindro de pecíolos de buriti que, rodando, faz *jigujigu*') —
 passatempo do cilindro de pecíolos de folhas de buriti, privativo do clã dos **Iwagududoge**.
-Consiste em fazer rodar um pequeno cilindro de pecíolos de buriti. Ver [[aroe-etawujedu]].
+Consiste em fazer rodar um pequeno cilindro de pecíolos de buriti. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 155.

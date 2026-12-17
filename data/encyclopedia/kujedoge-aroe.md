@@ -15,7 +15,7 @@ see_also:
 ---
 
 **Kujedoge Aroe** — os Mutuns. Representação privativa do clã dos **Iwagududoge Cobugiwuge**. Os
-atores não levam adorno especial. Ver [[aroe-etawujedu]].
+atores não levam adorno especial. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Consiste em algumas voltas ao redor da sepultura provisória, com passos curtos. Movimentos do
 pescoço e pequenos gritos espaçados querem imitar o mutum.

@@ -16,7 +16,7 @@ see_also:
 
 **Kuridogedu Aroe** — o Ancião. Representação privativa do clã dos **Aroroe**, que convidam um
 **Baado Jeba Cobugiwu Cebegiwu** e um **Baado Jeba Cobugiwu Cobugiwu** para interpretá-la. Ver
-[[aroe-etawujedu]].
+[[aroe-etawujedu|aroe etawujedu]].
 
 O primeiro representa um **kuridogedu**, ancião, e o outro o seu **bakedu**, neto. O ancião,
 desleixado e sujo, armado de **parotori**, machado de pedra, finge procurar mel numa árvore fincada

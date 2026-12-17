@@ -15,7 +15,7 @@ see_also:
 ---
 
 **Kugoe Aroe** — os Quiriquiris. Representação privativa do clã dos **Paiwoe**. Ver
-[[aroe-etawujedu]].
+[[aroe-etawujedu|aroe etawujedu]].
 
 Os atores não levam adorno de penas. No rosto apresentam alguns riscos pretos, imitando os do
 quiriquiri. Na cabeça cingem brotos de **kaido**, palmeira acumã, partidos ao meio. A representação

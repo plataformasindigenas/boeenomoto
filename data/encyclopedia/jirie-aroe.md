@@ -17,7 +17,7 @@ see_also:
 ---
 
 **Jirie Aroe** — as Abelhas Iraxins. Representação privativa do clã dos **Iwagududoge**,
-interpretada por membros de qualquer clã e de qualquer sexo. Ver [[aroe-etawujedu]].
+interpretada por membros de qualquer clã e de qualquer sexo. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Os atores não representam espíritos ou almas, mas invocam o auxílio e a proteção das abelhas.
 Quando alguma epidemia, como resfriados e gripes, assola a aldeia, alguém que conheça o canto e a

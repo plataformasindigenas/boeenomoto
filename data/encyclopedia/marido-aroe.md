@@ -19,7 +19,7 @@ see_also:
 ---
 
 **Marido Aroe** — a Dança do Buriti (**marido**, cilindro de pecíolos de folhas de buriti).
-Representação privativa do clã dos **Iwagududoge**. Ver [[aroe-etawujedu]] e [[marido]].
+Representação privativa do clã dos **Iwagududoge**. Ver [[aroe-etawujedu|aroe etawujedu]] e [[marido]].
 
 É essencialmente igual à [[aroe-ekudu-aregodui-marido-kaedu|Aroe Ekudu Aregodui Marido Kaedu]],
 mas um pouco menos solene, sobretudo nos preparativos. Além disso, as várias fases têm como centro

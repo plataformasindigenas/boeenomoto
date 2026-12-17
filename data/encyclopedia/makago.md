@@ -18,6 +18,6 @@ see_also:
 **Makago** — plural **Makagoe**. Designação de certo **aroe**, espírito.
 
 **Makagoe Aroe** — designação: 1. de certa [[aroe-etawujedu|representação]]; 2. dos seus atores. Ver
-[[makagoe-aroe]].
+[[makagoe-aroe|Makagoe Aroe]].
 
 *Fonte:* Albisetti & Venturelli (1962), p. 779.

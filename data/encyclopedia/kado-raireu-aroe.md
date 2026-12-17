@@ -17,7 +17,7 @@ see_also:
 ---
 
 **Kado Raireu Aroe** — a Taquara Comprida. Representação privativa do clã dos
-[[bokodori-ecerae|Bokodori Ecerae]]. Ver [[aroe-etawujedu]].
+[[bokodori-ecerae|Bokodori Ecerae]]. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Consiste numa dança ao redor da sepultura provisória, feita por dançarinos que levam na palma da
 mão aberta uma longa taquara enfeitada, que devem manter em pé, em equilíbrio. Se por acaso cair,

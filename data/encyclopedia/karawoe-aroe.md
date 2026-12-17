@@ -15,7 +15,7 @@ see_also:
 ---
 
 **Karawoe Aroe** — os **Karawoe**, certas aves. Representação privativa do clã dos
-**Iwagududoge**. Ver [[aroe-etawujedu]].
+**Iwagududoge**. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 - **Karao Coreu**, Ave Karao Preta, interpretado por um membro do clã dos
   [[baado-jebage-cebegiwuge|Baado Jebage Cebegiwuge]]. Tem o corpo todo e os cabelos recobertos de

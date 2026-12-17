@@ -17,7 +17,7 @@ see_also:
 ---
 
 **Ka Iwo Aroe** — as Taquaras Enfeitadas de Folhas de Acumã. Representação privativa do clã dos
-**Paiwoe**. Ver [[aroe-etawujedu]].
+**Paiwoe**. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Consiste numa breve dança ao redor da sepultura provisória, levando cada dançarino na palma das
 mãos dois pauzinhos enfeitados com **kaidaga**, folhas de palmeira acumã. Os paus devem ser
