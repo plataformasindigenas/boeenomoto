@@ -49,5 +49,3 @@ Antes das grandes caçadas, os senhores dos animais são invocados em cantos de 
 ## Doença e morte
 
 Os bope são muito temidos porque mandam a doença e a morte. Algumas doenças vêm de pequenos objetos e substâncias que eles introduzem no corpo, como pus, lascas de pedra, uma substância viscosa, pedrinhas, carvão e certos besouros. A irritação maior dos bope volta-se contra quem comeu ou feriu um animal ou planta reservados a eles sem a intervenção do bari. O ataque acontece durante o sono, quando a alma sai do corpo. A pessoa morre, e a sua alma transforma-se num animal, como a onça, o acauã, a lontra ou o gavião. Sob essa forma ela pode comer impunemente a comida dos bope e assim se vingar. Esse é um dos fundamentos do [[mori|mori]], a retribuição: a onça abatida pelo caçador que vinga um morto é, em parte, a própria alma do finado.
-
-*Fonte:* Viertler (1982), pp. 307–313, 320–327.

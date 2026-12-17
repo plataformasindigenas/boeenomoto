@@ -44,5 +44,3 @@ Na casa central os rapazes (**ipare**) viviam longe das casas das mães, sob a t
 ## A casa central e as missões
 
 A casa central foi um dos alvos principais da ação missionária. Os salesianos a viam como o centro da vida tradicional que queriam transformar e fizeram campanha pela sua destruição; um relato missionário de 1925 descreve como se propôs aos indígenas a derrubada da casa central de uma missão. Com ela atacava-se o lugar de reunião do conselho dos homens, as práticas cerimoniais e sexuais ligadas a ela (como a instituição das **aredo baito**, mulheres associadas à casa central) e os cantos e cerimônias que se faziam dentro e fora dela. Nas aldeias das missões, as casas passaram a ser dispostas em ruas. Em Meruri, em 1934, elas já não formavam um círculo em volta da casa central, mas três lados de um retângulo, e a casa central era uma construção modesta.
-
-*Fonte:* Viertler (1982), pp. 69–70, 141, 150, 163, 234, 264–268, 294–302.

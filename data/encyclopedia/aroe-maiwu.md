@@ -44,5 +44,3 @@ Antes do mori, o representante dança e prepara o corpo do seu morto recebendo a
 Para um morto comum basta um representante com arco, flechas e alguns enfeites. A morte de um grande chefe exige mais: a substituição do próprio chefe, que recebe todas as insígnias da chefia da aldeia, e a busca das penas do gavião-real ([[aroe-eceba|aroe eceba]]).
 
 Em Tadarimana, nos anos 1970, um bebê ainda não batizado foi representado num funeral por um aroe maiwu ricamente enfeitado. O que pesa na celebração é menos o nome da criança do que a posição dos seus parentes adultos próximos.
-
-*Fonte:* Viertler (1982), pp. 284–290, 501–503.

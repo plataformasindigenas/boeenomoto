@@ -39,4 +39,4 @@ O akiro liga assim a vida cerimonial, o acesso às insígnias de prestígio e o 
 
 Ao lado do akiro há duas outras formas de prestação cerimonial: o **boro** ou **muga kae**, ligado à substituição de um chefe morto e às penas do gavião-real, e o [[mori]], a retribuição pela vingança de um morto.
 
-*Fonte:* Albisetti & Venturelli (1962), p. 46; Viertler (1982), pp. 274–278, 283–284.
+*Fonte:* Albisetti & Venturelli (1962), p. 46.

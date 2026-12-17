@@ -34,5 +34,3 @@ Na caça, os jorubo são passados no corpo e nas armas antes das expedições, s
 ## Remédio e feitiço
 
 Em Córrego Grande, o conhecimento dos jorubo foi associado à linha paterna. O **erubododu epa**, "senhor dos remédios", age em segredo, aproximando uma substância vegetal do corpo de alguém, seja por ingestão, pintura ou banho. O mesmo poder pode fazer mal: o jorubo como feitiço pode ser posto sob a esteira em que a vítima dorme ou no caminho por onde ela passa. Por isso as suspeitas recaem sobre quem está próximo e conhece os hábitos da vítima.
-
-*Fonte:* Viertler (1982), pp. 309, 319, 326–327, 341–342, 463, 475.

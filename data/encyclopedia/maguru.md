@@ -94,5 +94,3 @@ O maguru também abastecia a vida cerimonial. Nas viagens obtinham-se as aves, o
 ## O fim do maguru
 
 As fontes de 1907 e 1910 mostram o número de localidades bororo fora das missões aumentando na estação seca, quando as aldeias se dividiam para o maguru. Em 1964–1965, os Bororo do rio Vermelho ainda faziam maguru, mas só com parte da aldeia: os velhos e os doentes ficavam aos cuidados de alguns casais mais jovens, e grupos de aldeias diferentes combinavam encontrar-se para a viagem, visitando as aldeias ao longo do caminho. Com o avanço das fazendas, dos garimpos e das estradas, a caça e o peixe diminuíram. Em Córrego Grande, em meados dos anos 1960, as caçadas já duravam um só dia, e no fim dos anos 1970 em Tadarimana quase só se faziam as caçadas rituais, para abater os predadores oferecidos aos mortos.
-
-*Fonte das duas últimas seções:* Viertler (1982), pp. 140–141, 372, 422, 491.

@@ -282,4 +282,4 @@ As terras bororo foram reduzidas a pequenas reservas. Para os Bororo das missõe
 
 Por volta de 1980, os Bororo viviam em Meruri e na aldeia do Garças (formada por dissidentes de Meruri), em Sangradouro, em Tadarimana, em Jarudori (quinze pessoas), em Córrego Grande, na Terra Indígena Teresa Cristina, e no Perigara. As aldeias de Pobore, Pobojari e Kejari tinham desaparecido. Em todas, a pesca predatória, o desmatamento, as estradas e as fazendas reduziam a caça e o peixe, e a sobrevivência dependia cada vez mais da lavoura e do trabalho assalariado. Apesar disso, a vida cerimonial, sobretudo os funerais, continuava a reunir os Bororo das diversas aldeias.
 
-*Fonte:* Albisetti & Venturelli (1962), pp. 280–294; seção «História do contato»: Viertler (1982), pp. 21–119.
+*Fonte:* Albisetti & Venturelli (1962), pp. 280–294.
