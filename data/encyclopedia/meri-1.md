@@ -22,7 +22,7 @@ see_also:
 companheiros.
 
 - **meri bi** ('morte do sol') — eclipse solar. Causa grande terror aos Bororo, que o consideram
-  presságio de desgraças e mortes. O [[bari]], xamã dos espíritos, logo exerce o seu ofício, com
+  prenúncio de desgraças e mortes. O [[bari]], xamã dos espíritos, logo exerce o seu ofício, com
   cerimônias análogas às do **ari bi**, eclipse lunar, e do **aroe kodu**, aerólito;
 - **meri bope** ('o espírito Meri') — expressão de insulto, às vezes jocosa, que alude às más ações
   praticadas por Meri;

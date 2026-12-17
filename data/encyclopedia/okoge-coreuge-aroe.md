@@ -19,7 +19,7 @@ see_also:
 
 **Okoge Coreuge Aroe** — os Peixes Dourados Escuros. Representação privativa do clã dos **Kie**,
 que convidam um **Aroroedu Cobugiwu** e um **Iwagududogedu Cebegiwu** para interpretá-la. Ver
-[[aroe-etawujedu]].
+[[aroe-etawujedu|aroe etawujedu]].
 
 Os atores levam os mesmos enfeites e pinturas da [[okoge-cibae-eiari-aroe|Okoge Cibae Eiari
 Aroe]]. Preparam-se na casa dos Kie, de onde saem para executar uma dança como a da

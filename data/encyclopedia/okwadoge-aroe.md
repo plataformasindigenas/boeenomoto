@@ -18,11 +18,11 @@ see_also:
 
 **Okwadoge Aroe** — os Lobinhos. Representação privativa do clã dos **Aroroe**, que convidam
 membros da metade dos [[ecerae|Ecerae]] para interpretá-la; se há poucos homens, também mulheres
-podem tomar parte. Ver [[aroe-etawujedu]].
+podem tomar parte. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Os atores têm a cabeça, o rosto e o corpo revestidos de pasta vermelha de **nonogo**, urucu, e o
 corpo semeado de pintas pretas de carvão que imitam pegadas de lobinhos, feitas com a metade de um
-coco de acuri usada como carimbo (ver [[apeadu-okwa-burea-epa]]). As mãos, até a metade do
+coco de acuri usada como carimbo (ver [[apeadu-okwa-burea-epa|apeadu okwa burea epa]]). As mãos, até a metade do
 antebraço, os pés, até a barriga da perna, e o rosto, desde a base do nariz até o peito na frente
 e até as omoplatas atrás, são pintados de preto com pó de carvão.
 

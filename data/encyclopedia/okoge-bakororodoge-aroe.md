@@ -20,7 +20,7 @@ see_also:
 **Okoge Bakororodoge Aroe** ('os peixes dourados listrados como o corpo do herói Bakororo') — os
 Peixes Dourados Listrados. Representação privativa do clã dos [[bokodori-ecerae|Bokodori
 Ecerae]], que escolhem um membro do clã dos **Aroroe** e um dos **Iwagududoge** para
-interpretá-la. Ver [[aroe-etawujedu]].
+interpretá-la. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Ambos cingem na cabeça um **pariko**, grande diadema de penas de arara, e na cintura um **toro**,
 tanga de broto de palmeira babaçu. No corpo ostentam listras pretas e vermelhas, ornadas de

@@ -18,7 +18,7 @@ see_also:
 ---
 
 **Okoge Cibae Eiari Aroe** ('os peixes dourados da cor da laterita onde fazem ninho as
-araracangas', isto é, vermelhos) — os Peixes Dourados Vermelhos. Ver [[aroe-etawujedu]].
+araracangas', isto é, vermelhos) — os Peixes Dourados Vermelhos. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Os atores têm o corpo, o rosto e os cabelos recobertos de pasta vermelha de **nonogo**, urucu; as
 mãos, até os antebraços, e os pés, até a barriga da perna, pretos de pó de carvão. No peito e nas

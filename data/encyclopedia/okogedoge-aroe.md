@@ -19,7 +19,7 @@ see_also:
 
 **Okogedoge Aroe** — os Peixes Dourados. Representação privativa do clã dos
 [[bokodori-ecerae|Bokodori Ecerae]] e interpretada por eles mesmos, acompanhados por mulheres,
-uma das quais do clã dos **Iwagududoge**. Ver [[aroe-etawujedu]].
+uma das quais do clã dos **Iwagududoge**. Ver [[aroe-etawujedu|aroe etawujedu]].
 
 Todos têm o corpo, o rosto e os cabelos recobertos de pasta vermelha de **nonogo**, urucu. Alguns
 homens apresentam também traçozinhos pretos, como os da [[okoge-cibae-eiari-aroe|Okoge Cibae
