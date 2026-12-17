@@ -14,6 +14,11 @@ references:
 - Albisetti1962aEnciclopedia
 - Viertler1982Aroe
 see_also:
+- perigara
+- teresa-cristina
+- jarudori
+- tadarimana
+- meruri
 - boe
 - boe-tempo
 - boe-ewa
@@ -278,7 +283,7 @@ Os **Bororo independentes** do alto São Lourenço e do rio Vermelho mantiveram 
 
 Em 1910 foi criado o Serviço de Proteção aos Índios, dirigido por Rondon, com o princípio de proteger os indígenas nos seus territórios, sem catequese. Na prática, o órgão foi enfraquecido pela falta de recursos e pela pressão dos poderes locais, e a partir dos anos 1950 passou a servir a interesses políticos e econômicos. Em 1967 foi substituído pela FUNAI, cuja política, nos anos 1970, se alinhou aos projetos de desenvolvimento e à exploração da mão de obra indígena.
 
-As terras bororo foram reduzidas a pequenas reservas. Para os Bororo das missões, o Estado reservou em 1918 dois lotes; a reserva de **Meruri**, com 82.301 ha, foi demarcada só em 1976, depois de conflitos graves com fazendeiros em que morreu o padre diretor da missão. Os Bororo de **Sangradouro** passaram a viver, a partir de 1957, dentro da área reservada aos Xavante. Dos lotes destinados por Rondon aos Bororo do rio Vermelho, o de **Jarudori**, com cerca de 100.000 ha, foi reduzido a 4.706 ha e depois invadido, a ponto de abrigar uma cidade; o de **Tadarimana**, com 9.785 ha, recebeu em 1978 um projeto agrícola da FUNAI que dividiu a aldeia. O de **Teresa Cristina**, com 65.000 ha na confluência do Vermelho com o São Lourenço, considerado o principal centro dos Bororo Orientais, foi reduzido em 1969 a 26.257 ha, e fazendeiros chegaram a proibir os Bororo de caçar nas terras perdidas. Também em 1969 a FUNAI criou a área do **Perigara**, com cerca de 10.000 ha.
+As terras bororo foram reduzidas a pequenas reservas. Para os Bororo das missões, o Estado reservou em 1918 dois lotes; a reserva de [[meruri|Meruri]], com 82.301 ha, foi demarcada só em 1976, depois de conflitos graves com fazendeiros em que morreu o padre diretor da missão. Os Bororo de **Sangradouro** passaram a viver, a partir de 1957, dentro da área reservada aos Xavante. Dos lotes destinados por Rondon aos Bororo do rio Vermelho, o de [[jarudori|Jarudori]], com cerca de 100.000 ha, foi reduzido a 4.706 ha e depois invadido, a ponto de abrigar uma cidade; o de [[tadarimana|Tadarimana]], com 9.785 ha, recebeu em 1978 um projeto agrícola da FUNAI que dividiu a aldeia. O de [[teresa-cristina|Teresa Cristina]], com 65.000 ha na confluência do Vermelho com o São Lourenço, considerado o principal centro dos Bororo Orientais, foi reduzido em 1969 a 26.257 ha, e fazendeiros chegaram a proibir os Bororo de caçar nas terras perdidas. Também em 1969 a FUNAI criou a área do [[perigara|Perigara]], com cerca de 10.000 ha.
 
 Por volta de 1980, os Bororo viviam em Meruri e na aldeia do Garças (formada por dissidentes de Meruri), em Sangradouro, em Tadarimana, em Jarudori (quinze pessoas), em Córrego Grande, na Terra Indígena Teresa Cristina, e no Perigara. As aldeias de Pobore, Pobojari e Kejari tinham desaparecido. Em todas, a pesca predatória, o desmatamento, as estradas e as fazendas reduziam a caça e o peixe, e a sobrevivência dependia cada vez mais da lavoura e do trabalho assalariado. Apesar disso, a vida cerimonial, sobretudo os funerais, continuava a reunir os Bororo das diversas aldeias.
 

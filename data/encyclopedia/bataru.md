@@ -25,7 +25,7 @@ see_also:
 
 ## Falantes e território
 
-Os Bororo vivem em Mato Grosso, no Cerrado, em cinco terras indígenas descontínuas: Meruri, Tadarimana, Tereza Cristina, Perigara e Jarudori; nesta última já não há falantes. A população bororo é de cerca de 2.300 pessoas, das quais por volta de 600 falam a língua. As variedades ocidentais, documentadas no século XIX entre os Bororo da Campanha e do Cabaçal, estão extintas; o que se fala hoje corresponde ao antigo Bororo Oriental, ou de São Lourenço. Ao longo da história, a língua esteve em contato sobretudo com o Guató e com o Xavante.
+Os Bororo vivem em Mato Grosso, no Cerrado, em cinco terras indígenas descontínuas: [[meruri|Meruri]], [[tadarimana|Tadarimana]], [[teresa-cristina|Tereza Cristina]], [[perigara|Perigara]] e [[jarudori|Jarudori]]; nesta última já não há falantes. A população bororo é de cerca de 2.300 pessoas, das quais por volta de 600 falam a língua. As variedades ocidentais, documentadas no século XIX entre os Bororo da Campanha e do Cabaçal, estão extintas; o que se fala hoje corresponde ao antigo Bororo Oriental, ou de São Lourenço. Ao longo da história, a língua esteve em contato sobretudo com o Guató e com o Xavante.
 
 A língua é classificada pela UNESCO como severamente ameaçada: é falada pelas gerações mais velhas, e as crianças, em geral, já não a adquirem em casa.
 
