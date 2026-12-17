@@ -213,7 +213,7 @@ pura".
 
 As narrativas tradicionais pouco dizem desses contatos, mas a das façanhas de **Jerigi Otojiwu** narra como esse
 herói aprisionou e repartiu entre vários clãs quatro casais de indígenas **Koroge**. Os povos amigos não
-bororo são chamados **Marege** ou **Barege**, 'animais'; os inimigos, **Kaiamo-doge**, nome que ficou
+bororo são chamados **Marege** ou **Barege**, 'animais'; os inimigos, [[kaiamo|Kaiamo-doge]], nome que ficou
 reservado aos Xavante (Xavante, na grafia da fonte), único povo com o qual havia, em 1962, provas
 de inimizade e lutas. Os autores presenciaram vários encontros durante a missão salesiana e
 registram num mapa as incursões xavante na região do morro **Kaiamori** entre 1908 e 1935. Segundo
