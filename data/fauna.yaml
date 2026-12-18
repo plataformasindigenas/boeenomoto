@@ -25,8 +25,8 @@
   pic_link: images/fauna_065_bace_ao_kororogodyrewy.jpg
   pic_credit: "© Gordon Leggett, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:2019-02-15_074_Roseate_spoonbill_(Platalea_ajaja)_at_Sian_Ka%27an_Biosphere_Reserve,_Mexico.jpg"
-  name_indigenous: Bace ao kororogodyrewy
-  classification_indigenous: Kiege pobo pobo tadawyge
+  name_indigenous: Bace ao kororogodurewu
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 71
   name_portuguese: Anhuma
   scientific_name: Anhima cornuta
@@ -35,7 +35,7 @@
   pic_credit: "© Bill Bouton from San Luis Obispo, CA, USA, CC BY-SA 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Anhima_cornuta_-near_Manu_Wildlife_Center,_Manu_National_Park,_Peru_-three-8.jpg"
   name_indigenous: Tamigi
-  classification_indigenous: Kiege pobo pobo tadawyge
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 10
   name_portuguese: Anta
   scientific_name: Tapirus terrestris
@@ -44,7 +44,7 @@
   pic_credit: "© Bernard DUPONT from FRANCE, CC BY-SA 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Lowland_Tapir_(Tapirus_terrestris)_male_out_of_the_forest_..._-_Flickr_-_berniedup.jpg"
   name_indigenous: Ki
-  classification_indigenous: Barege Kurirewyge
+  classification_indigenous: Barege Kurirewuge
 - id: 56
   name_portuguese: Arara-azul-grande
   scientific_name: Anodorhynchus hyacinthinus
@@ -53,7 +53,7 @@
   pic_credit: "© Leonardo Ramos, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Arara_Azul_no_Pantanal.jpg"
   name_indigenous: Kudoro
-  classification_indigenous: Kiege oto toiborewyge
+  classification_indigenous: Kiege oto toiborewuge
 - id: 57
   name_portuguese: Araracanga (arara vermelha)
   scientific_name: Ara macao
@@ -62,7 +62,7 @@
   pic_credit: "© Travis Isaacs from Grapevine, TX, USA, CC BY 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Ara_macao_-Fort_Worth_Zoo-8.jpg"
   name_indigenous: Nabure
-  classification_indigenous: Kiege oto toiborewyge
+  classification_indigenous: Kiege oto toiborewuge
 - id: 58
   name_portuguese: Arara-canindé
   scientific_name: Ara ararauna
@@ -71,7 +71,7 @@
   pic_credit: "© Luc Viatour, CC BY 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Ara_ararauna_Luc_Viatour.jpg"
   name_indigenous: Kuido
-  classification_indigenous: Kiege oto toiborewyge
+  classification_indigenous: Kiege oto toiborewuge
 - id: 4
   name_portuguese: Barege boemoriae
   scientific_name: Leopardus pardalis
@@ -79,7 +79,7 @@
   pic_link: images/fauna_004_aipoburewy.jpg
   pic_credit: "© João Carlos Medau, CC BY 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Ocelot_(Jaguatirica)_Zoo_Itatiba.jpg"
-  name_indigenous: Aipoburewy
+  name_indigenous: Aipoburewu
   classification_indigenous: Barege boemoriae
 - id: 34
   name_portuguese: Boto
@@ -88,8 +88,8 @@
   pic_link: images/fauna_034_jakorewy.jpg
   pic_credit: "© Archilider, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:DELFIN_DEL_ORINOCO2.JPG"
-  name_indigenous: Jakorewy
-  classification_indigenous: Barege pobo tadawyge
+  name_indigenous: Jakorewu
+  classification_indigenous: Barege pobo tadawuge
 - id: 22
   name_portuguese: Bugio preto / Guariba-preto
   scientific_name: Alouatta caraya
@@ -97,8 +97,8 @@
   pic_link: images/fauna_022_pai_corewy.jpg
   pic_credit: "© Miguelrangeljr, CC BY-SA 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Alouatta_caraya_male.JPG"
-  name_indigenous: Pai Corewy
-  classification_indigenous: Barege Akururewyge
+  name_indigenous: Pai Corewu
+  classification_indigenous: Barege Akururewuge
 - id: 66
   name_portuguese: Cabeça-seca
   scientific_name: Cabeça-seca
@@ -106,8 +106,8 @@
   pic_link: images/fauna_066_bace_auragodyrewy.jpg
   pic_credit: "© Googie man, CC BY-SA 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:WoodStorkWhole.JPG"
-  name_indigenous: Bace auragodyrewy
-  classification_indigenous: Kiege pobo pobo tadawyge
+  name_indigenous: Bace auragodurewu
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 13
   name_portuguese: Caititu
   scientific_name: Dicotyles tajacu
@@ -116,7 +116,7 @@
   pic_credit: "© Chrumps, CC BY-SA 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Tayassu_tajacu.jpg"
   name_indigenous: Jui
-  classification_indigenous: Barege Kurirewyge
+  classification_indigenous: Barege Kurirewuge
 - id: 29
   name_portuguese: Capivara
   scientific_name: Hydrochoerus hydrochaeris
@@ -125,7 +125,7 @@
   pic_credit: "© Clodomiro Esteves Junior, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Capivara(Hydrochoerus_hydrochaeris).jpg"
   name_indigenous: Akiwa
-  classification_indigenous: Barege pobo tadawyge
+  classification_indigenous: Barege pobo tadawuge
 - id: 72
   name_portuguese: Carão
   scientific_name: Aramus guarauna
@@ -134,7 +134,7 @@
   pic_credit: "© gary_leavens, CC BY-SA 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Aramus_guarauna_(Limpkin)_25.jpg"
   name_indigenous: Karao
-  classification_indigenous: Kiege pobo pobo tadawyge
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 9
   name_portuguese: Cariacu / Veado Galheiro
   scientific_name: Odocoileus virginianus
@@ -142,7 +142,7 @@
   pic_credit: "© Raul654., CC BY-SA 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:White-tailed_deer_(Odocoileus_virginianus)_grazing_-_20050809.jpg"
   name_indigenous: Atubo
-  classification_indigenous: Barege Kurirewyge
+  classification_indigenous: Barege Kurirewuge
 - id: 69
   name_portuguese: Cegonha (?)
   category: Ciconiidae
@@ -150,7 +150,7 @@
   pic_credit: "© Luiz Lapa from Oeiras, Portugal, CC BY 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Cegonha-branca,_White_Stork_(50904788362).jpg"
   name_indigenous: Parira
-  classification_indigenous: Kiege pobo pobo tadawyge
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 40
   name_portuguese: Coruja do campo / Coruja-buraqueira
   scientific_name: Athene cunicularia
@@ -168,7 +168,7 @@
   pic_credit: "© Greg Hume, CC BY-SA 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Bubo_virginianus_06.jpg"
   name_indigenous: Kaikai
-  classification_indigenous: Kiege buregi toiburewyge
+  classification_indigenous: Kiege buregi toiburewuge
 - id: 50
   name_portuguese: Coruja preta
   scientific_name: Strix huhula
@@ -176,8 +176,8 @@
   pic_link: images/fauna_050_kugu_corewy.jpg
   pic_credit: "© Luizalves1990, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:%C3%81rea_de_Prote%C3%A7%C3%A3o_Ambiental_Serra_Dona_Francisca_-_Luiz_Alves_(07).jpg"
-  name_indigenous: Kugu corewy
-  classification_indigenous: Kiege buregi toiburewyge
+  name_indigenous: Kugu corewu
+  classification_indigenous: Kiege buregi toiburewuge
 - id: 59
   name_portuguese: Curica (papagaio)
   scientific_name: Amazona amazonica
@@ -186,7 +186,7 @@
   pic_credit: "© Philipp Weigell, CC BY 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Amazona_amazonica_(1).jpg"
   name_indigenous: Korao
-  classification_indigenous: Kiege oto toiborewyge
+  classification_indigenous: Kiege oto toiborewuge
 - id: 38
   name_portuguese: Cutía
   scientific_name: Dasyprocta punctata
@@ -204,12 +204,12 @@
   pic_credit: "© Rufus46, CC BY-SA 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Nandu_Rhea_americana_Tierpark_Hellabrunn-1.jpg"
   name_indigenous: Pari
-  classification_indigenous: Kiege moto kejewyge
+  classification_indigenous: Kiege moto kejewuge
 - id: 82
   name_portuguese: Gaivota do pantanal (?)
   category: Laridae
   name_indigenous: Tawie
-  classification_indigenous: Kiege kugary kejewyge
+  classification_indigenous: Kiege kugaru kejewuge
 - id: 25
   name_portuguese: Gambá
   scientific_name: Didelphis marsupialis
@@ -218,7 +218,7 @@
   pic_credit: "© Alex Popovkin, Bahia, Brazil, CC BY 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Didelphis_albiventris,_Bahia,_Brazil.jpg"
   name_indigenous: Aka
-  classification_indigenous: Barege Akururewyge
+  classification_indigenous: Barege Akururewuge
 - id: 64
   name_portuguese: Garça-azul
   scientific_name: Egretta caerulea
@@ -226,8 +226,8 @@
   pic_link: images/fauna_064_bace_kaworyrewy.jpg
   pic_credit: "© Dario Sanches from São Paulo, Brazil, CC BY-SA 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Egretta_caerulea_-Cananeia,_Sao_Paulo,_Brasil-8.jpg"
-  name_indigenous: Bace kaworyrewy
-  classification_indigenous: Kiege pobo pobo tadawyge
+  name_indigenous: Bace kaworurewu
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 63
   name_portuguese: Garça-branca-pequena
   scientific_name: Egretta thula
@@ -235,15 +235,15 @@
   pic_link: images/fauna_063_bace_kuorewy.jpg
   pic_credit: "© Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Snowy_egret_in_JBWR_(30217).jpg"
-  name_indigenous: Bace kuorewy
-  classification_indigenous: Kiege pobo pobo tadawyge
+  name_indigenous: Bace kuorewu
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 77
   name_portuguese: Garça-da-mata
   pic_link: images/fauna_077_o_kaworurewy.jpg
   pic_credit: "© Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Agami_heron_(Agamia_agami)_juvenile.jpg"
-  name_indigenous: O kaworurewy
-  classification_indigenous: Kiege pobo pobo tadawyge
+  name_indigenous: O kaworurewu
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 62
   name_portuguese: Garça real
   scientific_name: Ardea alba
@@ -251,8 +251,8 @@
   pic_link: images/fauna_062_bace_agarewy.jpg
   pic_credit: "© Martin Thurnherr, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Silberreiher_01_CH.jpg"
-  name_indigenous: Bace agarewy
-  classification_indigenous: Kiege pobo pobo tadawyge
+  name_indigenous: Bace agarewu
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 3
   name_portuguese: Gato mourisco / Jaguarundi
   scientific_name: Herpailurus yagouaroundi
@@ -260,7 +260,7 @@
   pic_link: images/fauna_003_aimearewy.jpg
   pic_credit: "© Ben Jobson, CC BY 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Herpailurus_yagouaroundi_310267736.jpg"
-  name_indigenous: Aimearewy
+  name_indigenous: Aimearewu
   classification_indigenous: Barege boemoriae
 - id: 47
   name_portuguese: Gavião Caracará / Pinhé
@@ -270,7 +270,7 @@
   pic_credit: "© Andreas Trepte, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Schopfkarakara.jpg"
   name_indigenous: Kaga
-  classification_indigenous: Kiege buregi toiburewyge
+  classification_indigenous: Kiege buregi toiburewuge
 - id: 44
   name_portuguese: Gavião carcaraí / Carrapateiro
   scientific_name: Milvago chimachima
@@ -283,7 +283,7 @@
 - id: 48
   name_portuguese: Gavião Claro
   name_indigenous: Torowa
-  classification_indigenous: Kiege buregi toiburewyge
+  classification_indigenous: Kiege buregi toiburewuge
 - id: 46
   name_portuguese: Gavião-do-pé-amarelo / Gavião-carijó
   scientific_name: Rupornis magnirostris
@@ -291,8 +291,8 @@
   pic_link: images/fauna_046_kuruga_bure_paru_ekurewy.jpg
   pic_credit: "© Enrique González, CC BY 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Taguato_(Rupornis_magnirostris),_Uruguay,_2020.jpg"
-  name_indigenous: Kuruga bure paru ekurewy
-  classification_indigenous: Kiege buregi toiburewyge
+  name_indigenous: Kuruga bure paru ekurewu
+  classification_indigenous: Kiege buregi toiburewuge
 - id: 42
   name_portuguese: Gavião real / Harpia
   scientific_name: Harpia harpyja
@@ -309,8 +309,8 @@
   pic_link: images/fauna_049_kuruga_bewerewy.jpg
   pic_credit: "© hozdiamant, CC BY 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Milvago_chimango_temucoensis.jpg"
-  name_indigenous: Kuruga bewerewy
-  classification_indigenous: Kiege buregi toiburewyge
+  name_indigenous: Kuruga bewerewu
+  classification_indigenous: Kiege buregi toiburewuge
 - id: 7
   name_portuguese: Graxaim-do-mato / Cachorro-do-mato / Lobinho
   scientific_name: Cerdocyon thous
@@ -328,7 +328,7 @@
   pic_credit: "© Rjcastillo, CC BY-SA 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Iguana_V.jpg"
   name_indigenous: Irui
-  classification_indigenous: Barege pobo tadawyge
+  classification_indigenous: Barege pobo tadawuge
 - id: 90
   name_portuguese: Inhmabu-Xororó
   scientific_name: Crypturellus parvirostris
@@ -337,7 +337,7 @@
   pic_credit: "© Dario Sanches, CC BY-SA 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Crypturellus_parvirostris_2.jpg"
   name_indigenous: Riwodo
-  classification_indigenous: Kiege moto kejewyge
+  classification_indigenous: Kiege moto kejewuge
 - id: 6
   name_portuguese: Irara / Papa mel
   scientific_name: Eira barbara
@@ -345,7 +345,7 @@
   pic_link: images/fauna_006_ipocerewy.jpg
   pic_credit: "© Jairmoreirafotografia, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Irara_(Papa-mel).jpg"
-  name_indigenous: Ipocerewy
+  name_indigenous: Ipocerewu
   classification_indigenous: Barege boemoriae
 - id: 67
   name_portuguese: Jaburu (Tuiuiu)
@@ -354,8 +354,8 @@
   pic_link: images/fauna_067_bace_kogyio.jpg
   pic_credit: "© Andreas Trepte, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Jabiru_Mato_Grosso_Pantanal_Brazil-3.jpg"
-  name_indigenous: Bace kogyio
-  classification_indigenous: Kiege pobo pobo tadawyge
+  name_indigenous: Bace koguio
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 18
   name_portuguese: Jabuti
   scientific_name: Chelonoidis carbonarius
@@ -364,7 +364,7 @@
   pic_credit: "© Mike Brady, CC BY 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Chelonoidis_carbonarius_386013561.jpg"
   name_indigenous: Jerigigi
-  classification_indigenous: Barege Borewyge
+  classification_indigenous: Barege Borewuge
 - id: 73
   name_portuguese: Jaçanã
   scientific_name: Jacana jacana
@@ -373,7 +373,7 @@
   pic_credit: "© Geoff Gallice from Gainesville, CC BY 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Acana_jacana_-near_Yarina_Lodge,_Napo_Province,_Ecuador_-adult-8_cropped.jpg"
   name_indigenous: Pegepege
-  classification_indigenous: Kiege pobo pobo tadawyge
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 31
   name_portuguese: Jacaré
   scientific_name: Caiman yacare
@@ -382,7 +382,7 @@
   pic_credit: "© Lea Maimone, CC BY-SA 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Caiman_yacare.jpg"
   name_indigenous: Uwai
-  classification_indigenous: Barege pobo tadawyge
+  classification_indigenous: Barege pobo tadawuge
 - id: 61
   name_portuguese: Jandaia-coquinho (periquito-rei / periquito-estrela)
   scientific_name: Eupsittula aurea
@@ -391,7 +391,7 @@
   pic_credit: "© Bernard DUPONT from FRANCE, CC BY-SA 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Peach-fronted_Parakeet_(Aratinga_aurea)_(30809763703).jpg"
   name_indigenous: Ore
-  classification_indigenous: Kiege oto toiborewyge
+  classification_indigenous: Kiege oto toiborewuge
 - id: 93
   name_portuguese: João-Bobo
   scientific_name: Nystalus chacuru
@@ -399,7 +399,7 @@
   pic_credit: "© Hector Bottai, CC BY-SA 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Nystalus_chacuru_White-eared_Puffbird.JPG"
   name_indigenous: Jokorogo
-  classification_indigenous: Kiege moto kejewyge
+  classification_indigenous: Kiege moto kejewuge
 - id: 32
   name_portuguese: Lambari
   category: Astyanax (gen.)
@@ -428,7 +428,7 @@
   name_portuguese: Macaco
   category: Cebídeos
   name_indigenous: Juko
-  classification_indigenous: Barege Akururewyge
+  classification_indigenous: Barege Akururewuge
 - id: 68
   name_portuguese: Maguari
   scientific_name: Ciconia maguari
@@ -436,8 +436,8 @@
   pic_link: images/fauna_068_bace_mikurewy.jpg
   pic_credit: "© © 2006 Carla Antonini, CC BY-SA 2.5 ar, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Ciconia_maguari.jpeg"
-  name_indigenous: Bace mikurewy
-  classification_indigenous: Kiege pobo pobo tadawyge
+  name_indigenous: Bace mikurewu
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 94
   name_portuguese: Mamangaba
   scientific_name: Bombus
@@ -461,7 +461,7 @@
   pic_credit: "© Alan D. Wilson (edited by olegivvit), CC BY 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Whistling_duck_flight02_-_natures_pics-edit1.jpg"
   name_indigenous: Parabara
-  classification_indigenous: Kiege pobo pobo tadawyge
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 70
   name_portuguese: Martim Pescador
   category: Alcedinidae
@@ -469,7 +469,7 @@
   pic_credit: "© Joao Quental, CC BY 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Megaceryle_torquata-Ringed_Kingfisher.jpg"
   name_indigenous: Kadagare
-  classification_indigenous: Kiege pobo pobo tadawyge
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 83
   name_portuguese: Mexeriqueira
   scientific_name: Vanellus cayanus
@@ -478,7 +478,7 @@
   pic_credit: "© Andreas Trepte, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:BK3U7978.jpg"
   name_indigenous: Ra porepore
-  classification_indigenous: Kiege kugary kejewyge
+  classification_indigenous: Kiege kugaru kejewuge
 - id: 43
   name_portuguese: Murucututu-de-barriga-amarela
   scientific_name: Pulsatrix koeniswaldiana
@@ -514,7 +514,7 @@
   pic_credit: "© Eric Kilby from Somerville, MA, USA, CC BY-SA 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Prehensile_Tail_Porcupine_Curled_and_Relaxed_(18144690005).jpg"
   name_indigenous: Iwe
-  classification_indigenous: Barege Akururewyge
+  classification_indigenous: Barege Akururewuge
 - id: 35
   name_portuguese: Paca
   scientific_name: Cuniculus paca
@@ -531,8 +531,8 @@
   pic_link: images/fauna_081_turubare_corewy.jpg
   pic_credit: "© Dario Sanches from SÃO PAULO, BRASIL, CC BY-SA 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Flickr_-_Dario_Sanches_-_PATO-DO-MATO_(Cairina_moschata).jpg"
-  name_indigenous: Turubare corewy
-  classification_indigenous: Kiege pobo pobo tadawyge
+  name_indigenous: Turubare corewu
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 91
   name_portuguese: Perdiz
   scientific_name: Rhynchotus rufescens
@@ -541,7 +541,7 @@
   pic_credit: "© Bruno Girin, CC BY-SA 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Rhynchotus_rufescens_-Parque_das_Aves-8a.jpg"
   name_indigenous: Parikiogodo
-  classification_indigenous: Kiege moto kejewyge
+  classification_indigenous: Kiege moto kejewuge
 - id: 96
   name_portuguese: Periquito-d'asa-azul / tuim-de-asa-azul / periquito vassourinha
   scientific_name: Forpus xanthopterygius
@@ -557,7 +557,7 @@
   pic_credit: "© Dario Sanches from SÃO PAULO, BRASIL, CC BY-SA 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:PERIQUITO-RICO_(_Brotogeris_tirica)_(2087239475).jpg"
   name_indigenous: Kido
-  classification_indigenous: Kiege oto toiborewyge
+  classification_indigenous: Kiege oto toiborewuge
 - id: 78
   name_portuguese: Picaparra (ipequi)
   scientific_name: Heliornis fulica
@@ -566,11 +566,11 @@
   pic_credit: "© L. Catchick, CC BY 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Sungrebe2.jpeg"
   name_indigenous: Bure puduga
-  classification_indigenous: Kiege pobo pobo tadawyge
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 45
   name_portuguese: Pinhé
   name_indigenous: Pia
-  classification_indigenous: Kiege buregi toiburewyge
+  classification_indigenous: Kiege buregi toiburewuge
 - id: 39
   name_portuguese: Preá
   scientific_name: Cavia aperea
@@ -588,7 +588,7 @@
   pic_credit: "© Liz Roy, CC BY-SA 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Coati.jpg"
   name_indigenous: Kudobo
-  classification_indigenous: Barege Akururewyge
+  classification_indigenous: Barege Akururewuge
 - id: 14
   name_portuguese: Queixada
   scientific_name: Tayassu pecari
@@ -597,7 +597,7 @@
   pic_credit: "© Ana_Cotta, CC BY 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Tayassu_pecari_-Brazil-8.jpg"
   name_indigenous: Jugo
-  classification_indigenous: Barege Kurirewyge
+  classification_indigenous: Barege Kurirewuge
 - id: 74
   name_portuguese: Saracura
   category: Rallidae
@@ -605,7 +605,7 @@
   pic_credit: "Public domain, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Gallinula_galeata_NBII.jpg"
   name_indigenous: Kuocaga
-  classification_indigenous: Kiege pobo pobo tadawyge
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 26
   name_portuguese: Serelepe / Caxinguelê
   category: Sciuridae
@@ -613,14 +613,14 @@
   pic_credit: "© Manu Alves, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Esquilo-1.jpg"
   name_indigenous: Kodokodo
-  classification_indigenous: Barege Akururewyge
+  classification_indigenous: Barege Akururewuge
 - id: 87
   name_portuguese: Siriema
   pic_link: images/fauna_087_beo.jpg
   pic_credit: "© Milermachado, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Seriema_(Cariama_cristata).jpg"
   name_indigenous: Beo
-  classification_indigenous: Kiege moto kejewyge
+  classification_indigenous: Kiege moto kejewuge
 - id: 79
   name_portuguese: Socó-boi
   scientific_name: Tigrisoma lineatum
@@ -629,7 +629,7 @@
   pic_credit: "© Klatto80, CC BY-SA 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Soco_boi.jpg"
   name_indigenous: Cu
-  classification_indigenous: Kiege pobo pobo tadawyge
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 75
   name_portuguese: Socó-dorminhoco
   scientific_name: Nycticorax nycticorax
@@ -638,7 +638,7 @@
   pic_credit: "© Calibas, CC BY-SA 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Nycticorax_nycticorax12.jpg"
   name_indigenous: Kudo
-  classification_indigenous: Kiege pobo pobo tadawyge
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 12
   name_portuguese: Tamanduá-bandeira
   scientific_name: Myrmecophaga tridactyla
@@ -647,7 +647,7 @@
   pic_credit: "© Malene Thyssen, CC BY-SA 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Myresluger2.jpg"
   name_indigenous: Buke
-  classification_indigenous: Barege Kurirewyge
+  classification_indigenous: Barege Kurirewuge
 - id: 24
   name_portuguese: Tamanduá-mirim / Mixila
   scientific_name: Tamandua tetradactyla
@@ -656,7 +656,7 @@
   pic_credit: "© Bernard DUPONT from FRANCE, CC BY-SA 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Southern_Tamandua_(Tamandua_tetradactyla)_-_Flickr_-_berniedup.jpg"
   name_indigenous: Apogo
-  classification_indigenous: Barege Akururewyge
+  classification_indigenous: Barege Akururewuge
 - id: 17
   name_portuguese: Tatu-bola
   scientific_name: Tolypeutes matacus
@@ -665,7 +665,7 @@
   pic_credit: "© Ltshears (derivative work: MAURILBERT), CC BY-SA 3.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Southern_Three_Banded_Armadillo_001-2.jpg"
   name_indigenous: Enokuri
-  classification_indigenous: Barege Borewyge
+  classification_indigenous: Barege Borewuge
 - id: 16
   name_portuguese: Tatu-canastra
   scientific_name: Priodontes maximus
@@ -674,12 +674,12 @@
   pic_credit: "© Guillaume Delaitre, CC BY 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Priodontes_maximus_at_R%C3%A9gina.jpg"
   name_indigenous: Bokodori
-  classification_indigenous: Barege Borewyge
+  classification_indigenous: Barege Borewuge
 - id: 20
   name_portuguese: Tatu-galinha
   scientific_name: Dasypus novemcinctus
   name_indigenous: Reá
-  classification_indigenous: Barege Borewyge
+  classification_indigenous: Barege Borewuge
 - id: 19
   name_portuguese: Tatu-liso
   scientific_name: Dasypus novemcinctus
@@ -688,7 +688,7 @@
   pic_credit: "© Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Nine-banded_armadillo_(13578).jpg"
   name_indigenous: Jerego
-  classification_indigenous: Barege Borewyge
+  classification_indigenous: Barege Borewuge
 - id: 15
   name_portuguese: Tatupeba
   scientific_name: Euphractus sexcinctus
@@ -696,8 +696,8 @@
   pic_link: images/fauna_015_bakodorirewy.jpg
   pic_credit: "© Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Six-banded_armadillo_(Euphractus_sexcinctus).JPG"
-  name_indigenous: Bakodorirewy
-  classification_indigenous: Barege Borewyge
+  name_indigenous: Bakodorirewu
+  classification_indigenous: Barege Borewuge
 - id: 36
   name_portuguese: Teiú
   scientific_name: Salvator merianae
@@ -705,7 +705,7 @@
   pic_link: images/fauna_036_tuwogy.jpg
   pic_credit: "© Leonardo Palermo Gentile, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Trilha_Betari,_por_Leonardo_Palermo_Gentile_03.jpg"
-  name_indigenous: Tuwogy
+  name_indigenous: Tuwogu
   classification_indigenous: Barege kugure
 - id: 54
   name_portuguese: Urubu cabeça preta
@@ -714,8 +714,8 @@
   pic_link: images/fauna_054_poburewy.jpg
   pic_credit: "© Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Black_vulture_(Coragyps_atratus_brasiliensis)_Peten.jpg"
-  name_indigenous: Poburewy
-  classification_indigenous: Kiege buregi toiburewyge
+  name_indigenous: Poburewu
+  classification_indigenous: Kiege buregi toiburewuge
 - id: 55
   name_portuguese: Urubu da cabeça vermelha
   scientific_name: Cathartes aura
@@ -724,7 +724,7 @@
   pic_credit: "© Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Turkey_vultures_(01731).jpg"
   name_indigenous: Ciwaje
-  classification_indigenous: Kiege buregi toiburewyge
+  classification_indigenous: Kiege buregi toiburewuge
 - id: 52
   name_portuguese: Urubu rei
   scientific_name: Sarcoramphus papa
@@ -733,7 +733,7 @@
   pic_credit: "© Renato Augusto Martins, CC BY-SA 4.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Urubu_rei_-_Sarcoramphus_papa.jpg"
   name_indigenous: Bai
-  classification_indigenous: Kiege buregi toiburewyge
+  classification_indigenous: Kiege buregi toiburewuge
 - id: 11
   name_portuguese: Veado-mão-curta  / Veado Bororó
   scientific_name: Mazama nana
@@ -742,7 +742,7 @@
   pic_credit: "© Luiz Carlos Marques Rocha, CC BY 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Mazama_nana_2.jpg"
   name_indigenous: Pobogo
-  classification_indigenous: Barege Kurirewyge
+  classification_indigenous: Barege Kurirewuge
 - id: 76
   category: Anatidae
   info: Amazonetta brasiliensis
@@ -750,28 +750,28 @@
   pic_credit: "© Dario Sanches from SÃO PAULO, BRASIL, CC BY-SA 2.0, via Wikimedia Commons"
   pic_source: "https://commons.wikimedia.org/wiki/File:Amazonetta_brasiliensis.jpg"
   name_indigenous: Merire
-  classification_indigenous: Kiege pobo pobo tadawyge
+  classification_indigenous: Kiege pobo pobo tadawuge
 - id: 86
-  name_indigenous: Tawie baragadyxrewy
-  classification_indigenous: Kiege kugary kejewyge
+  name_indigenous: Tawie baragaduxrewu
+  classification_indigenous: Kiege kugaru kejewuge
 - id: 85
   name_indigenous: Kugarure
-  classification_indigenous: Kiege kugary kejewyge
+  classification_indigenous: Kiege kugaru kejewuge
 - id: 84
   name_indigenous: Tano
-  classification_indigenous: Kiege kugary kejewyge
+  classification_indigenous: Kiege kugaru kejewuge
 - id: 88
   name_indigenous: Parigogo
-  classification_indigenous: Kiege moto kejewyge
+  classification_indigenous: Kiege moto kejewuge
 - id: 89
   name_indigenous: Monoko
-  classification_indigenous: Kiege moto kejewyge
+  classification_indigenous: Kiege moto kejewuge
 - id: 53
-  name_indigenous: Kuruga je paru kujagurewy
-  classification_indigenous: Kiege buregi toiburewyge
+  name_indigenous: Kuruga je paru kujagurewu
+  classification_indigenous: Kiege buregi toiburewuge
 - id: 33
   name_indigenous: Baigabe
-  classification_indigenous: Barege pobo tadawyge
+  classification_indigenous: Barege pobo tadawuge
 - id: 30
   name_indigenous: Atomoio
-  classification_indigenous: Barege pobo tadawyge
+  classification_indigenous: Barege pobo tadawuge
