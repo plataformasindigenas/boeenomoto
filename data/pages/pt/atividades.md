@@ -20,7 +20,7 @@ Seis atividades para **começar a escrever** em Bororo, todas com folha A4 para 
 
 ## Crianças de 7 a 8 anos
 
-Treze atividades com o **alfabeto Bororo** (a b c d e g i j k m n o p r t u w):
+Catorze atividades com o **alfabeto Bororo** (a b c d e g i j k m n o p r t u w):
 
 - **Alfabeto Bororo**: vídeo com música e uma palavra ilustrada para cada letra.
 - **Vogais e consoantes**: a palavra aparece só com as vogais ou só com as consoantes.
@@ -34,6 +34,7 @@ Treze atividades com o **alfabeto Bororo** (a b c d e g i j k m n o p r t u w):
 - **Palavras opostas**: 11 pares do Dicionário (grande × pequeno, dia × noite, pai × mãe…), com fotos de bichos da Fauna e jogo da memória.
 - **Caderno de palavras**: cerca de 140 palavras em Bororo por tema, para consultar ou imprimir.
 - **Palavras cruzadas** e **caça-palavras**: natureza e animais, corpo humano e cores.
+- **Livro de pintar**: foto de 13 bichos da Fauna com o nome em Bororo e o desenho para pintar (o mesmo da pasta de 5 e 6 anos).
 
 [**Abrir a pasta Crianças de 7 a 8 anos** →](../atividades/7-8-anos/index.html)
 
