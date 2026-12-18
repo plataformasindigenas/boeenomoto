@@ -60,6 +60,8 @@ see_also:
 
 *Fabrício Ferraz Gerardi e Aivone Brandão*
 
+DOI: [10.5281/zenodo.25396652](https://doi.org/10.5281/zenodo.25396652) · versão 1.0 (PDF no Zenodo)
+
 ## Resumo
 
 Este artigo examina a relação entre classificação animal e primazia clânica entre os Bororo.
