@@ -1,0 +1,125 @@
+/* Caderno de atividades Bororo (pastas 5-6 e 7-8 anos).
+   Usa as cores de ../vogais-consoantes/atividades.css (CULTURA.md do boeenomoto).
+   Formato das atividades inspirado no caderno de palavras Terena; palavras e desenhos só do Boe Eno Moto. */
+[hidden] { display: none !important; }
+.olho { margin: 0; color: var(--urucum); font-size: 13px; font-weight: 800; letter-spacing: .12em; }
+header.topo .olho { margin-top: 10px; }
+
+/* barra de abas e ações */
+.barra { position: sticky; top: 0; z-index: 5; background: var(--fundo); padding: 10px 0; display: flex; flex-wrap: wrap;
+  gap: 10px; align-items: center; justify-content: space-between; border-bottom: 2px solid #E4DDCB; margin-bottom: 16px; }
+.abas, .acoes { display: flex; flex-wrap: wrap; gap: 8px; }
+.abas button { font: inherit; font-weight: 800; border: 0; border-radius: 999px; padding: 8px 16px; cursor: pointer; font-size: 16px;
+  background: var(--papel); color: var(--texto); box-shadow: 0 2px 0 rgba(0,0,0,.12); }
+.abas button[aria-pressed="true"] { background: var(--urucum); color: #fff; }
+.acoes .btn { padding: 8px 16px; font-size: 16px; }
+.acoes label { font-size: 15px; color: var(--cinza); display: inline-flex; gap: 6px; align-items: center; }
+
+.cartao-ativ { background: var(--papel); border-radius: var(--raio); padding: 20px 22px 24px; box-shadow: 0 2px 0 rgba(0,0,0,.08); }
+.cartao-ativ h2 { margin: 2px 0 4px; font-size: 26px; }
+.cartao-ativ .instr { margin: 0 0 16px; color: var(--cinza); }
+.retorno { min-height: 1.6em; font-weight: 800; margin: 14px 0 0; }
+.retorno.bom { color: var(--verde); }
+
+/* figuras */
+.fig { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; border-radius: 12px; border: 2px solid #E4DDCB; display: block; }
+.grade-itens { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+.item-ativ { display: grid; gap: 8px; align-content: start; }
+.item-ativ .num { font-weight: 900; color: var(--urucum); }
+.palavra-grande { font: 800 28px/1.1 Georgia, serif; letter-spacing: .03em; }
+.pt { color: var(--cinza); font-size: 15px; }
+
+/* campos de escrever */
+input.escreve { font: 800 22px/1.2 inherit; font-family: inherit; width: 100%; border: 0; border-bottom: 3px solid #CFC8B6; background: transparent;
+  padding: 4px 2px; color: var(--texto); text-transform: lowercase; }
+input.escreve:focus { outline: none; border-bottom-color: var(--pena); }
+input.certo { border-bottom-color: var(--verde) !important; color: var(--verde); }
+input.errado { border-bottom-color: var(--urucum) !important; }
+input.letra-falta { width: 1.5em; text-align: center; font: 800 26px/1 Georgia, serif; border: 0; border-bottom: 3px solid #CFC8B6; background: #fff;
+  border-radius: 6px 6px 0 0; padding: 2px 0; margin: 0 1px; text-transform: lowercase; }
+.letras-palavra { font: 800 26px/1.4 Georgia, serif; display: flex; flex-wrap: wrap; align-items: end; gap: 2px; }
+input.num-caixa { width: 2.6em; text-align: center; font: 800 20px inherit; font-family: inherit; border: 2px solid #CFC8B6; border-radius: 8px; padding: 3px; }
+
+/* opções */
+.opcoes-linha { display: flex; flex-wrap: wrap; gap: 8px; }
+.opcoes-linha button { font: inherit; font-weight: 800; border: 2px solid #E2D7BC; background: #fff; border-radius: 999px; padding: 6px 14px; cursor: pointer; font-size: 18px; }
+.opcoes-linha button:hover { border-color: var(--pena); }
+.opcoes-linha button.certa { background: var(--verde); border-color: var(--verde); color: #fff; }
+.opcoes-linha button.errada { background: #FBEDEA; border-color: var(--urucum); color: var(--urucum); text-decoration: line-through; }
+
+/* ligue */
+.ligue { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 90px; }
+.ligue button { font: inherit; font-weight: 800; font-size: 20px; border: 2px solid #E2D7BC; background: #fff; border-radius: 12px; padding: 10px; cursor: pointer; position: relative; z-index: 1; }
+.ligue button.esq { text-align: left; } .ligue button.dir { text-align: right; font-weight: 700; }
+.ligue button.escolhido { border-color: var(--pena); background: #FFF6DF; }
+.ligue button.feito { border-color: var(--verde); color: var(--verde); }
+.ligue svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+
+/* tabela de contar letras */
+table.conte { border-collapse: collapse; width: 100%; font-size: 17px; }
+table.conte th, table.conte td { border: 2px solid #E4DDCB; padding: 6px; text-align: center; }
+table.conte th { background: #F7F1E2; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--cinza); }
+table.conte td:first-child { font: 800 22px Georgia, serif; text-align: left; }
+table.conte input { width: 3em; text-align: center; font: 800 18px inherit; font-family: inherit; border: 0; border-bottom: 2px solid #CFC8B6; background: transparent; }
+
+/* quadro de desenho na tela */
+.quadro-desenho { position: relative; background: #fff; border-radius: 12px; border: 2.5px dashed #CFC8B6; touch-action: none; }
+.quadro-desenho canvas { width: 100%; height: 100%; display: block; border-radius: 10px; }
+.paleta { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; align-items: center; }
+.paleta button.cor { width: 38px; height: 38px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 2px #CFC8B6; cursor: pointer; }
+.paleta button.cor[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--texto); }
+
+/* banco de palavras */
+.banco { background: #F7F1E2; border-radius: 14px; padding: 10px 14px; margin: 0 0 16px; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 17px; }
+.banco b { color: var(--urucum); }
+
+/* ouvir, festa, dica */
+button.ouvir { font: inherit; font-size: 18px; border: 0; background: #FFF1D6; border-radius: 999px; padding: 2px 10px; cursor: pointer; vertical-align: middle; }
+button.ouvir:hover { background: var(--pena); }
+.item-ativ button.ouvir { justify-self: start; }
+.festa { position: fixed; inset: 0; pointer-events: none; z-index: 50; overflow: hidden; }
+.festa span { position: absolute; top: -40px; animation: cair 1.8s ease-in forwards; }
+@keyframes cair { to { transform: translateY(105vh) rotate(300deg); opacity: .2; } }
+@media (prefers-reduced-motion: reduce) { .festa { display: none; } }
+@media print { .festa { display: none !important; } }
+.abas button .estrela { margin-left: 4px; }
+button.dica { font: inherit; font-size: 14px; border: 0; background: none; color: var(--cinza); text-decoration: underline; cursor: pointer; padding: 0; justify-self: start; }
+.avaliacao { display: none; }
+
+/* ------------- folhas A4 (impressão) ------------- */
+@media print {
+  .ficha .folha { font-size: 12pt; }
+  .ficha .campos { grid-template-columns: 3fr 2.4fr 1.2fr; }
+  .ficha .banco-p { border: 1.5px solid #bbb; border-radius: 3mm; padding: 2mm 3mm; margin: 0 0 4mm; display: flex; flex-wrap: wrap; gap: 1mm 5mm; font: 700 12pt "Courier New", monospace; }
+  .ficha .banco-p b { color: var(--urucum); }
+  .ficha .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm 8mm; }
+  .ficha .g3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm 6mm; }
+  .ficha .g4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9mm 5mm; }
+  .ficha .cel { break-inside: avoid; page-break-inside: avoid; }
+  .ficha .cel img { width: 100%; height: 52mm; object-fit: contain; display: block; }
+  .ficha .cel .n { font-weight: 800; color: var(--urucum); font-size: 11pt; }
+  .ficha .linha-p { border-bottom: 1.5px solid #888; height: 12mm; }
+  .ficha .lacunas { font: 800 20pt "Courier New", monospace; letter-spacing: .12em; }
+  .ficha .opcoes-p { display: flex; gap: 3mm; flex-wrap: wrap; }
+  .ficha .opcoes-p span { border: 1.5px solid #999; border-radius: 99px; padding: .5mm 3mm; font: 700 12pt "Courier New", monospace; }
+  .ficha .opcoes-p span::before { content: "○ "; }
+  .ficha .opcoes-p span.certa { border: 2.5px solid var(--urucum); }
+  .ficha .palavra-p { font: 800 16pt "Courier New", monospace; }
+  .ficha .lig { display: grid; grid-template-columns: 1fr 30mm 1fr; gap: 13mm 0; align-items: center; font-size: 16pt; margin-top: 8mm; }
+  .ficha .lig .a { font: 800 17pt "Courier New", monospace; }
+  .ficha .lig .a::after { content: " ●"; color: #555; }
+  .ficha .lig .b { text-align: left; } .ficha .lig .b::before { content: "● "; color: #555; }
+  .ficha .lista-num { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 12mm; font-size: 15pt; margin-top: 6mm; }
+  .ficha .lista-num .q { display: inline-block; width: 11mm; height: 8mm; border: 1.5px solid #888; border-radius: 2mm; vertical-align: middle; margin-right: 3mm; text-align: center; font-weight: 800; color: var(--urucum); }
+  .ficha table.conte-p { border-collapse: collapse; width: 100%; font-size: 12pt; }
+  .ficha table.conte-p th, .ficha table.conte-p td { border: 1.2px solid #999; padding: 5mm 2mm; text-align: center; }
+  .ficha table.conte-p th { font-size: 9pt; text-transform: uppercase; }
+  .ficha table.conte-p td:first-child { text-align: left; font: 800 14pt "Courier New", monospace; }
+  .ficha table.conte-p td.r { color: var(--urucum); font-weight: 800; }
+  .ficha .caixa-p { border: 2px solid #999; border-radius: 3mm; height: 52mm; }
+  .ficha .resp { color: var(--urucum); font: 800 13pt "Courier New", monospace; }
+  .ficha .nota-p { font-size: 8pt; color: #666; margin-top: 4mm; }
+  .ficha .avaliacao { display: flex; align-items: center; gap: 4mm; flex-wrap: wrap; margin-top: 5mm; padding-top: 3mm; border-top: 1.5px dashed #bbb; font-size: 10pt; color: #444; }
+  .ficha .avaliacao .cara { display: inline-flex; align-items: center; gap: 1.5mm; }
+}
+@media (max-width: 640px) { .ligue { gap: 10px 40px; } .ligue button { font-size: 17px; } }

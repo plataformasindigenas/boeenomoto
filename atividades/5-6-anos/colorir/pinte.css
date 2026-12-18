@@ -1,0 +1,95 @@
+/* Livro de pintar: página dupla (foto de referência + desenho para colorir). */
+:root{color-scheme:light dark;
+  --fundo:light-dark(#F6F0E2,#1a1915);--tinta:light-dark(#1B1D24,#EDE7DA);--cinza:light-dark(#675D4E,#B9AF9E);
+  --urucum:light-dark(#A3311F,#E0765F);--mesa:light-dark(#2E2B25,#0f0e0c);--papel:#FFFDF8;--papel-t:#1B1D24;--linha:#E4DDCB}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:17px/1.5 "Nunito","Trebuchet MS",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--urucum);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.topo{max-width:1240px;margin:0 auto;padding:18px 20px 18px}
+.topo .volta{color:var(--urucum);text-decoration:none;font-weight:700;font-size:15px}
+.topo h1{font-family:"Literata",Georgia,serif;font-weight:700;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:8px 0 6px}
+.topo p{margin:0;color:var(--cinza);max-width:62ch}
+
+/* mesa escura com o livro aberto */
+.mesa{background:var(--mesa);padding:clamp(16px,3vw,36px) 16px 20px}
+.livro{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  background:var(--papel);color:var(--papel-t);border-radius:6px;box-shadow:0 24px 50px rgba(0,0,0,.45);position:relative}
+.livro::after{content:"";position:absolute;inset:0 auto 0 50%;width:60px;transform:translateX(-50%);pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(0,0,0,.10) 45%,rgba(0,0,0,.18) 50%,rgba(0,0,0,.10) 55%,transparent)}
+.pag{position:relative;padding:clamp(18px,3vw,40px);padding-bottom:48px;display:flex;flex-direction:column;gap:16px}
+.folio{position:absolute;bottom:16px;font-size:13px;color:#8a8170;font-variant-numeric:tabular-nums}
+.pag-foto .folio{left:clamp(18px,3vw,40px)}.pag-pintar .folio{right:clamp(18px,3vw,40px)}
+
+.foto{margin:0;aspect-ratio:4/3;overflow:hidden;border-radius:3px;background:#e9e3d6}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.nome{font-family:"Literata",Georgia,serif;font-weight:700;font-size:clamp(34px,4.6vw,52px);line-height:1.05;margin:0;color:var(--nome,#7E2414)}
+.pt{margin:-6px 0 0;color:#675D4E;font-size:17px}
+.pt[hidden]{display:none}
+.rot{margin:6px 0 0;font-size:13px;font-weight:800;color:#675D4E}
+.natureza{display:flex;gap:8px;flex-wrap:wrap}
+.natureza button{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px #cfc6b3;cursor:pointer}
+.natureza button[aria-pressed=true]{box-shadow:0 0 0 3px #7E2414}
+.credito{margin:auto 0 0;font-size:13px;color:#8a8170}
+
+.quadro{background:#fff;border:1px solid var(--linha);border-radius:3px;display:flex;align-items:center;justify-content:center;aspect-ratio:4/3}
+#tela{max-width:100%;max-height:100%;cursor:crosshair;touch-action:manipulation;display:block}
+.escreve{display:flex;flex-direction:column;gap:4px}
+.letras{display:flex;gap:6px;flex-wrap:wrap;font-family:"Literata",Georgia,serif;font-size:30px}
+.letras span,.letras input{width:1.25em;height:1.55em;text-align:center;font:inherit;color:#1B1D24}
+.letras span.fixo{border-bottom-color:transparent;width:auto;min-width:.4em}
+.letras span{display:inline-flex;align-items:center;justify-content:center;border-bottom:3px solid #7E2414}
+.letras input{border:0;border-bottom:3px dashed #b9ae98;background:transparent;padding:0;text-transform:lowercase}
+.letras input.certo{border-bottom:3px solid #2F7D4F;color:#2F7D4F}
+.ret{margin:0;min-height:1.5em;color:#2F7D4F;font-weight:800}
+
+.ferramentas{max-width:1240px;margin:18px auto 0;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.cores{display:flex;flex-wrap:wrap;gap:8px}
+.cores button{width:40px;height:40px;border-radius:50%;border:2px solid rgba(255,255,255,.85);cursor:pointer}
+.cores button[aria-pressed=true]{outline:3px solid #fff;outline-offset:2px}
+.cores .sep{width:1px;background:rgba(255,255,255,.3);margin:0 4px}
+.acoes{display:flex;flex-wrap:wrap;gap:8px}
+.ic{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#F6F0E2;font-weight:700;cursor:pointer}
+.ic[aria-pressed=true]{background:#F6F0E2;color:#2E2B25}
+.ic.forte{background:#C8452E;border-color:#C8452E;color:#fff}
+
+.sumario{max-width:1240px;margin:0 auto;padding:28px 20px 10px}
+.sum-topo{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sum-topo h2{font-family:"Literata",Georgia,serif;font-size:26px;margin:0}
+.nav{display:flex;gap:8px}
+.nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--linha);background:transparent;color:var(--tinta);font-size:24px;cursor:pointer}
+.trilho{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 2px 10px}
+.trilho button{flex:none;scroll-snap-align:start;width:150px;background:var(--papel);color:#1B1D24;border:2px solid transparent;border-radius:6px;padding:8px;cursor:pointer;text-align:left}
+.trilho button[aria-current=true]{border-color:var(--urucum)}
+.trilho img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block}
+.trilho b{display:block;font-family:"Literata",Georgia,serif;font-size:17px;margin-top:4px}
+.nota{color:var(--cinza);font-size:15px;max-width:75ch}
+.rodape{max-width:1240px;margin:0 auto;padding:16px 20px 32px;color:var(--cinza);font-size:14px}
+
+@media (max-width:820px){
+  .livro{grid-template-columns:minmax(0,1fr)}
+  .livro::after{display:none}
+  .pag-foto{border-bottom:1px dashed var(--linha)}
+  .foto{aspect-ratio:16/10}
+}
+
+/* folha A4 para imprimir */
+.folha{display:none}
+@media print{
+  @page{size:A4 portrait;margin:12mm}
+  body{background:#fff}
+  body>*:not(.folha){display:none!important}
+  .folha{display:block;color:#000;font-family:"Nunito",sans-serif}
+  .folha .fl{break-after:page}
+  .folha .cab{display:flex;justify-content:space-between;font-size:11pt;border-bottom:1px solid #000;padding-bottom:2mm}
+  .folha h1{font-family:"Literata",Georgia,serif;font-size:34pt;margin:6mm 0 2mm}
+  .folha .des{width:100%;height:150mm;object-fit:contain;display:block;margin:2mm 0 4mm}
+  .folha .base{display:grid;grid-template-columns:55mm 1fr;gap:6mm;align-items:start}
+  .folha .base img{width:55mm;height:41mm;object-fit:cover}
+  .folha .cor{display:inline-block;width:8mm;height:8mm;border-radius:50%;margin-right:2mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .folha .lac{font-family:"Literata",Georgia,serif;font-size:28pt;letter-spacing:.2em;margin:0 0 3mm}
+  .folha small{font-size:8pt;color:#444}
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Livro de pintar</title>
+<meta name="claude:search" content="Livro de pintar em página dupla: à esquerda a foto real do animal ou da planta com o nome na língua indígena e as cores tiradas da foto; à direita o desenho em traço natural, feito a partir da foto, para pintar tocando na tela ou imprimir em A4. A criança completa o nome na língua.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Nunito:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="pinte.css?v=1">
+</head>
+<body>
+<header class="topo">
+  <a class="volta" id="volta" href="../index.html">← Voltar</a>
+  <h1>Livro de pintar</h1>
+  <p id="intro">Olhe a foto, escolha uma cor e toque no desenho para pintar. Depois complete o nome.</p>
+</header>
+
+<section class="mesa">
+  <div class="livro" id="livro">
+    <article class="pag pag-foto">
+      <figure class="foto"><img id="foto" alt=""></figure>
+      <div class="legenda">
+        <h2 id="nome" class="nome"></h2>
+        <p id="pt" class="pt"></p>
+        <p class="rot">Cores da foto</p>
+        <div id="natureza" class="natureza"></div>
+        <p id="credito" class="credito"></p>
+      </div>
+      <span class="folio" id="folioE"></span>
+    </article>
+    <article class="pag pag-pintar">
+      <div class="quadro"><canvas id="tela" aria-label="desenho para pintar"></canvas></div>
+      <div class="escreve">
+        <div id="letras" class="letras"></div>
+        <p id="ret" class="ret" aria-live="polite"></p>
+      </div>
+      <span class="folio" id="folioD"></span>
+    </article>
+  </div>
+
+  <div class="ferramentas">
+    <div class="cores" id="cores" role="group" aria-label="cores"></div>
+    <div class="acoes">
+      <button type="button" id="borracha" class="ic" aria-pressed="false">Borracha</button>
+      <button type="button" id="desfaz" class="ic">Desfazer</button>
+      <button type="button" id="limpa" class="ic">Limpar</button>
+      <button type="button" id="guarda" class="ic">Guardar</button>
+      <button type="button" id="imprime" class="ic forte">Imprimir este</button>
+      <button type="button" id="impTudo" class="ic forte">Imprimir todos</button>
+      <button type="button" id="prof" class="ic" aria-pressed="false">Professor</button>
+    </div>
+  </div>
+</section>
+
+<section class="sumario">
+  <div class="sum-topo">
+    <h2>Desenhos do livro</h2>
+    <div class="nav"><button type="button" id="ant" aria-label="desenho anterior">‹</button><button type="button" id="prox" aria-label="próximo desenho">›</button></div>
+  </div>
+  <div class="trilho" id="trilho"></div>
+  <p class="nota">Os desenhos foram traçados a partir das fotos do acervo, uma por uma, com o contorno mais grosso por fora e o detalhe fino por dentro.
+  São a versão para tela: antes do livro impresso, cada um passa por ilustrador e pela revisão da comunidade (nomes, espécies e grafia).</p>
+</section>
+
+<section id="folha" class="folha" aria-hidden="true"></section>
+
+<footer class="rodape" id="rodape"></footer>
+<script src="dados.js?v=1"></script>
+<script src="pinte.js?v=1"></script>
+</body>
+</html>

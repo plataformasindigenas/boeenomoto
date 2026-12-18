@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linhas para cobrir · Atividades Bororo · Boe Eno Moto</title>
+<meta name="description" content="Cubra as linhas contínuas com o dedo ou com o lápis e repita o caminho na linha de baixo: preparação para escrever as letras do alfabeto Bororo. Na tela e em folha A4.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../../caderno/caderno.css?v=4">
+<style>
+  .linhas-tela { display: grid; gap: 14px; }
+  .linha-tela { background: #fff; border-radius: 12px; border: 2px solid #E4DDCB; height: 104px; touch-action: none; position: relative; }
+  .linha-tela img { position: absolute; top: 8px; width: 74px; height: 88px; object-fit: contain; pointer-events: none; }
+  .linha-tela img.ini { left: 6px; } .linha-tela img.fim { right: 6px; }
+  .linha-tela.livre { margin-top: 6px; }
+  .rotulo-linha { font-size: 16px; margin: 0 0 4px; } .rotulo-linha b { font-family: Georgia, serif; color: var(--urucum); }
+  .linha-tela canvas { width: 100%; height: 100%; display: block; }
+  @media print { .ficha .lp svg { width: 100%; height: 19.5mm; display: block; } .ficha .lp { margin-bottom: 1mm; } .ficha .lp.livre { margin-bottom: 3mm; } }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../">← Crianças de 5 e 6 anos</a>
+  <p class="olho">COORDENAÇÃO · ANTES DAS LETRAS</p>
+  <h1>Linhas para cobrir</h1>
+  <p>Leve cada bicho até o que ele procura: cubra o caminho cinza, começando no ponto verde. Depois faça o mesmo caminho sozinho no espaço de baixo, em cima da linha.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="barra">
+    <div class="acoes"><button class="btn" id="apaga" type="button">Apagar tudo</button></div>
+    <div class="acoes"><button class="btn principal" id="imprimir" type="button">🖨 Imprimir 2 folhas (A4)</button></div>
+  </div>
+  <div class="cartao-ativ"><div class="linhas-tela" id="linhas"></div></div>
+</main>
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
+<script src="../../caderno/caderno-dados.js?v=6"></script>
+<script src="../../caderno/caderno.js?v=3"></script>
+<script>
+(function () {
+  const C = CADERNO;
+  // cada padrão devolve o caminho SVG para uma faixa de largura W e altura H
+  const PADROES = [
+    (W, H) => { let d = `M 10 ${H * .5}`; for (let x = 10; x < W - 10; x += 28) d += ` L ${x + 14} ${H * .22} L ${x + 28} ${H * .78}`; return d; },     // ziguezague
+    (W, H) => { let d = `M 10 ${H * .5}`; for (let x = 10; x < W - 10; x += 40) d += ` Q ${x + 10} ${H * .1} ${x + 20} ${H * .5} T ${x + 40} ${H * .5}`; return d; }, // ondas
+    (W, H) => { let d = ''; for (let x = 16; x < W - 16; x += 22) d += ` M ${x} ${H * .82} L ${x + 14} ${H * .18}`; return d; },                    // inclinadas
+    (W, H) => { let d = ''; for (let x = 16; x < W - 16; x += 24) d += ` M ${x} ${H * .18} L ${x} ${H * .82}`; return d; },                         // em pé
+    (W, H) => `M 10 ${H * .5} L ${W - 10} ${H * .5}`,                                                                                                // deitada
+    (W, H) => { let d = ''; for (let x = 16; x < W - 30; x += 40) d += ` M ${x} ${H * .2} L ${x + 26} ${H * .8} M ${x + 26} ${H * .2} L ${x} ${H * .8}`; return d; }, // xis
+    (W, H) => { let d = `M 10 ${H * .3}`; for (let x = 10; x < W - 10; x += 34) d += ` Q ${x + 17} ${H * 1.15} ${x + 34} ${H * .3}`; return d; },    // ondas em u
+    (W, H) => { let d = `M 10 ${H * .75}`; for (let x = 10; x < W - 40; x += 34) d += ` C ${x + 40} ${H * .75} ${x + 40} ${H * .05} ${x + 22} ${H * .05} C ${x + 4} ${H * .05} ${x + 4} ${H * .75} ${x + 34} ${H * .75}`; return d; }, // laçadas
+  ];
+  // caminhos com história: cada linha leva um bicho até alguma coisa (desenhos da plataforma)
+  const D = Object.fromEntries(CADERNO_DESENHOS.map(x => [x.palavra, x]));
+  const CAMINHOS = [['kiwarewu', 'kuiada'], ['apodo', 'bako'], ['kawaru', 'raru'], ['pari', 'kuiada'], ['arigao', 'aria'], ['buke', 'kodorabo'], ['ke', 'bako'], ['jugorewu', 'aria']];
+  const artigo = pt => /a$|ema$|garça$/.test(pt.split(' ')[0]) && !/^(tamanduá)/.test(pt) ? 'a' : 'o';
+  const nome = x => x.pt.split(',')[0];
+  const frase = ([a, b]) => `Leve ${artigo(D[a].pt)} ${nome(D[a])} (<b>${D[a].palavra}</b>) até ${artigo(D[b].pt)} ${nome(D[b])} (<b>${D[b].palavra}</b>).`;
+  const M = 86; // espaço dos desenhos nas pontas
+  const caixa = C.$('#linhas'); const quadros = [];
+  const tela = (i, livre) => `<div class="linha-tela${livre ? ' livre' : ''}"><canvas data-i="${i}"${livre ? ' data-livre="1"' : ''}></canvas><img class="ini" src="${C.img(D[CAMINHOS[i][0]].contorno)}" alt=""><img class="fim" src="${C.img(D[CAMINHOS[i][1]].contorno)}" alt=""></div>`;
+  caixa.innerHTML = PADROES.map((_, i) => `<div><p class="rotulo-linha">${frase(CAMINHOS[i])}</p>${tela(i)}${tela(i, true)}</div>`).join('');
+  const inicio = (i, H) => i === 2 ? H * .82 : i === 3 || i === 5 ? H * .2 : i === 6 ? H * .3 : i === 7 ? H * .75 : H * .5;
+  C.$$('canvas', caixa).forEach(cv => {
+    const i = +cv.dataset.i, livre = !!cv.dataset.livre;
+    quadros.push(C.quadro(cv, { cor: '#C81F2D', largura: 7, fundo: (ctx, W, H) => {
+      ctx.clearRect(0, 0, W, H);
+      // modelo: linha contínua cinza clara para cobrir; no espaço livre, só a linha de base
+      if (!livre) { ctx.save(); ctx.lineWidth = 5; ctx.strokeStyle = '#C9C5B5'; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+        ctx.translate(M, 0); ctx.stroke(new Path2D(PADROES[i](W - 2 * M, H))); ctx.restore(); }
+      ctx.strokeStyle = '#C81F2D'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(M, H - 4); ctx.lineTo(W - M, H - 4); ctx.stroke();
+      ctx.fillStyle = '#2F7D4F'; ctx.beginPath(); ctx.arc(M + 10, inicio(i, H), 6, 0, 7); ctx.fill();
+    } }));
+  });
+  C.$('#apaga').onclick = () => quadros.forEach(q => q.limpa());
+  const W = 700, H = 70, P = 70; // P: espaço dos desenhos
+  const caminho = i => `<path transform="translate(${P},0)" d="${PADROES[i](W - 2 * P, H)}" fill="none" stroke="#9A9A9A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const comeco = i => `<circle cx="${P + 8}" cy="${inicio(i, H)}" r="4.5" fill="#2F7D4F"/>`;
+  const faixa = (i, guia) => `<div class="lp${guia ? '' : ' livre'}">${guia ? `<p style="margin:0;font-size:10.5pt">${frase(CAMINHOS[i])}</p>` : ''}<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet">
+      <image href="${C.img(D[CAMINHOS[i][0]].contorno)}" x="0" y="2" width="${P - 6}" height="${H - 4}" preserveAspectRatio="xMidYMid meet"/>
+      <image href="${C.img(D[CAMINHOS[i][1]].contorno)}" x="${W - P + 6}" y="2" width="${P - 6}" height="${H - 4}" preserveAspectRatio="xMidYMid meet"/>
+      ${guia ? caminho(i) : ''}${comeco(i)}
+      <line x1="${P}" y1="${H - 1}" x2="${W - P}" y2="${H - 1}" stroke="#C81F2D" stroke-width="1.2"/></svg></div>`;
+  const pagina = idx => idx.map(i => faixa(i, true) + faixa(i, false)).join('');
+  C.$('#imprimir').onclick = () => C.imprimir([
+    C.folha('Linhas para cobrir', 'Leve cada bicho até o que ele procura: cubra a linha cinza com o lápis, começando no ponto verde. Na linha de baixo, faça o mesmo caminho sozinho.', pagina([0, 1, 2, 3])),
+    C.folha('Linhas para cobrir', 'Leve cada bicho até o que ele procura: cubra a linha cinza com o lápis, começando no ponto verde. Na linha de baixo, faça o mesmo caminho sozinho.', pagina([4, 5, 6, 7])),
+  ]);
+})();
+</script>
+</body>
+</html>

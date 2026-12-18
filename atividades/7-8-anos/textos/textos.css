@@ -1,0 +1,33 @@
+/* Ler, interpretar e traduzir — usa ../vogais-consoantes/atividades.css */
+.etapas { display: flex; gap: 8px; list-style: none; padding: 0; margin: 0 0 16px; flex-wrap: wrap; }
+.etapas li { padding: 6px 14px; border-radius: 999px; background: #e9e4d6; font-weight: 800; font-size: 15px; color: var(--cinza); }
+.etapas li.agora { background: var(--urucum); color: #fff; }
+.etapas li.feita { background: #E3F1E8; color: var(--verde); }
+.cartao-texto { background: var(--papel); border-radius: var(--raio); padding: 22px 26px; box-shadow: 0 1px 0 #e6e0d2; }
+.cartao-texto h2 { margin: 0 0 12px; color: var(--texto); font-family: Georgia, "Times New Roman", serif; }
+.frase { font-size: 22px; line-height: 1.6; margin: 0 0 10px; }
+.frase.titulo { font-weight: 900; color: var(--texto); letter-spacing: .03em; }
+.frase .n { display: inline-block; min-width: 1.6em; color: var(--urucum); font-weight: 900; font-size: .8em; }
+.pergunta-box { margin-top: 6px; }
+.pergunta-box .pergunta { font-size: 21px; font-weight: 800; margin: 0 0 12px; }
+.escolhas { display: grid; gap: 10px; }
+.escolha { font: inherit; text-align: left; font-size: 19px; line-height: 1.45; background: var(--fundo); border: 3px solid transparent;
+  border-radius: 14px; padding: 10px 14px; cursor: pointer; }
+.escolha:hover:not(:disabled), .escolha:focus-visible { border-color: var(--pena); }
+.escolha.certa { border-color: var(--verde); background: #E3F1E8; }
+.escolha.errada { opacity: .45; animation: treme .3s; }
+.escolha:disabled { cursor: default; }
+.escolhas.palavras { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.escolhas.palavras .escolha { text-align: center; font-size: 24px; font-weight: 900; color: var(--texto); }
+.traduzir { display: grid; gap: 16px; }
+.traduzir label { display: grid; gap: 6px; }
+.traduzir .bor { font-size: 20px; line-height: 1.5; }
+.traduzir textarea { font: inherit; font-size: 17px; min-height: 64px; border: 2px solid #d8d2c2; border-radius: 12px; padding: 10px; resize: vertical; background: #fff; }
+.traduzir textarea:focus { outline: 3px solid var(--pena); outline-offset: 1px; }
+.comparar { display: grid; gap: 14px; }
+.comparar .bloco { background: var(--fundo); border-radius: 14px; padding: 12px 14px; }
+.comparar .bor { font-size: 19px; font-weight: 700; color: var(--texto); }
+.comparar .sua { margin: 6px 0 0; color: var(--cinza); }
+.comparar .pt { margin: 6px 0 0; font-weight: 700; }
+.fonte { font-size: 13px; color: var(--cinza); margin-top: 14px; }
+@media (max-width: 680px) { .frase { font-size: 19px; } .cartao-texto { padding: 16px; } }

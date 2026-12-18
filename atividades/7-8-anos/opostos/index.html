@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palavras opostas · Atividades Bororo · Boe Eno Moto</title>
+<meta name="description" content="Palavras de sentido contrário em Bororo: ligar os opostos, escolher o oposto, bichos grandes e pequenos com fotos da Fauna, escrever o oposto e jogo da memória. Na tela e em folha A4.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../../caderno/caderno.css?v=4">
+<style>
+  .emo { font-size: 34px; line-height: 1; }
+  .par-fotos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .par-fotos button { padding: 0; border: 4px solid transparent; border-radius: 14px; background: #fff; cursor: pointer; overflow: hidden; }
+  .par-fotos button img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+  .par-fotos button.certa { border-color: var(--verde); } .par-fotos button.errada { border-color: var(--urucum); opacity: .6; }
+  .par-fotos small { display: block; font-size: 11px; color: var(--cinza); padding: 4px 6px; text-align: left; }
+  .pergunta-foto { font-size: 24px; font-weight: 800; margin: 0 0 12px; }
+  .pergunta-foto b { font-family: Georgia, serif; color: var(--urucum); }
+  .memoria { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
+  .memoria button { aspect-ratio: 3/4; border-radius: 14px; border: 0; cursor: pointer; font: 800 20px Georgia, serif; background: var(--urucum); color: #fff; display: grid; place-items: center; padding: 6px; }
+  .memoria button .frente { display: none; } .memoria button.aberta, .memoria button.par { background: #fff; color: var(--texto); box-shadow: inset 0 0 0 3px var(--pena); }
+  .memoria button.aberta .frente, .memoria button.par .frente { display: grid; gap: 6px; } .memoria button.aberta .verso, .memoria button.par .verso { display: none; }
+  .memoria button.par { box-shadow: inset 0 0 0 3px var(--verde); }
+  .memoria .frente small { font: 600 13px sans-serif; color: var(--cinza); }
+  .ligue button .emo { font-size: 22px; margin-right: 6px; }
+  @media print {
+    .ficha .fp { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 6mm; break-inside: avoid; margin-bottom: 4mm; }
+    .ficha .fp img { width: 100%; height: 40mm; object-fit: cover; border-radius: 3mm; display: block; }
+    .ficha .fp .cr { font-size: 6.5pt; color: #666; }
+    .ficha .cartoes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
+    .ficha .cartoes div { border: 1.5px dashed #999; height: 33mm; display: grid; place-items: center; text-align: center; font: 800 15pt "Courier New", monospace; }
+    .ficha .cartoes div span { display: block; font-size: 22pt; } .ficha .cartoes div small { display: block; font: 400 9pt sans-serif; color: #555; }
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../">← Crianças de 7 a 8 anos</a>
+  <p class="olho">SENTIDO CONTRÁRIO</p>
+  <h1>Palavras opostas</h1>
+  <p>Grande e pequeno, dia e noite, pai e mãe: palavras em Bororo que querem dizer o contrário uma da outra. Com fotos de bichos da Fauna Boe.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="barra">
+    <div class="abas" id="abas"></div>
+    <div class="acoes">
+      <button class="btn" id="nova" type="button">↻ Outra rodada</button>
+      <label><input type="checkbox" id="gab"> com gabarito</label>
+      <button class="btn principal" id="imprimir" type="button">🖨 Imprimir folha</button>
+    </div>
+  </div>
+  <section class="cartao-ativ" id="ativ" aria-live="polite"></section>
+  <p class="nota">Os 11 pares de opostos foram conferidos no Dicionário Boe Eno Moto (as duas palavras de cada par).
+  Fotos dos bichos: página Fauna da plataforma, com autor e licença em cada foto. As grafias ainda serão conferidas por professoras e professores Boe.</p>
+</main>
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
+<script src="../../caderno/caderno-dados.js?v=6"></script>
+<script src="../../caderno/caderno.js?v=3"></script>
+<script src="opostos.js?v=2"></script>
+</body>
+</html>

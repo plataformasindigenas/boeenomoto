@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palavras e frases das plantas · Crianças de 9 e 10 anos · Boe Eno Moto</title>
+<meta name="description" content="Nomes de plantas em Bororo e frases do Dicionário para completar, reconhecer pela foto, montar e escrever. Na tela ou impresso.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../comum/folha.css?v=2">
+<style>
+  .cuidado { display: flex; gap: 12px; align-items: flex-start; background: #FBEDEA; border: 2px solid var(--urucum); border-radius: 14px;
+    padding: 10px 16px; margin: 0 0 16px; font-size: 15px; break-inside: avoid; }
+  .cuidado b { color: var(--urucum); }
+  .jogo { background: #fff; border: 1.5px solid #E2D7BC; border-radius: 14px; padding: 16px 18px; margin-bottom: 14px; }
+  .placar { display: flex; justify-content: space-between; font-weight: 800; color: var(--cinza); margin-bottom: 8px; flex-wrap: wrap; gap: 8px; }
+  .placar b { color: var(--pena); }
+  .frase { font-size: 21px; line-height: 1.5; margin: 0 0 14px; }
+  .frase .lacuna { display: inline-block; min-width: 5em; border-bottom: 3px solid var(--urucum); text-align: center; color: var(--urucum); font-weight: 900; }
+  .frase .sentido { color: var(--cinza); font-size: 18px; }
+  .frase mark { background: #FFE9A8; border-radius: 4px; padding: 0 3px; }
+  .opcoes-frase { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .opcoes-frase .opcao { justify-content: center; text-align: center; font-size: 18px; flex-direction: column; gap: 0; }
+  .opcoes-frase .opcao small { font-size: 14px; color: var(--cinza); font-weight: 600; }
+  .opcoes-frase .opcao:disabled { opacity: .5; color: var(--texto); }
+  .opcoes-frase .opcao.certa { opacity: 1; color: var(--texto); font-weight: 800; }
+  .opcoes-frase .opcao.certa, .opcoes-frase .opcao.errada { opacity: 1; }
+  .retorno { min-height: 2.6em; margin: 12px 0 0; font-size: 17px; }
+  .retorno .de { display: block; font-size: 13px; color: var(--cinza); margin-top: 4px; }
+  .linha-acoes { display: flex; justify-content: space-between; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
+  .fim-jogo { text-align: center; padding: 18px; }
+  .fim-jogo .estrelas { font-size: 40px; color: var(--pena); }
+  .montar-alvo { min-height: 58px; border: 2.5px dashed #CFC8B6; border-radius: 12px; padding: 8px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+  .montar-alvo.certo { border-color: #2E7D32; border-style: solid; background: #EEF7EE; }
+  .pecas { display: flex; flex-wrap: wrap; gap: 8px; min-height: 48px; }
+  .peca { font: inherit; font-size: 20px; font-weight: 800; border: 2px solid var(--pena); color: var(--pena); background: #fff; border-radius: 10px; padding: 6px 14px; cursor: pointer; }
+  .peca:hover { background: #F1F5FB; }
+  .traducao { font-size: 18px; margin: 0 0 10px; }
+  .traducao b { color: var(--urucum); }
+  .foto-quiz { display: block; width: 100%; max-width: 420px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; margin: 0 auto 6px; }
+  .credito-quiz { display: block; text-align: center; font-size: 11px; color: var(--cinza); margin-bottom: 12px; }
+  .no-livro { display: flex; gap: 12px; align-items: center; margin-top: 10px; background: var(--papel); border-radius: 10px; padding: 8px; }
+  .no-livro img { width: 96px; height: 72px; object-fit: cover; border-radius: 6px; }
+  .no-livro a { font-weight: 800; color: var(--pena); }
+  .grade-fotos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+  .grade-fotos figure { margin: 0; break-inside: avoid; }
+  .grade-fotos img { width: 100%; height: 34mm; object-fit: cover; border-radius: 2mm; }
+  .grade-fotos figcaption { font-size: 6pt; color: #666; margin-top: .5mm; }
+  .grade-fotos .linha-papel { display: block; min-width: 0; margin-top: 4mm; }
+  @media screen and (max-width: 560px) { .opcoes-frase { grid-template-columns: 1fr; } .frase { font-size: 18px; } }
+  /* papel */
+  .papel-lista { margin: 0; padding-left: 7mm; }
+  .papel-lista li { margin: 0 0 4.5mm; line-height: 1.55; break-inside: avoid; }
+  .papel-lista .resp { display: block; margin-top: 1mm; }
+  .caixa-palavras { border: 1px solid #B9B29F; border-radius: 3mm; padding: 2mm 4mm; margin: 0 0 4mm; font-size: 10.5pt; line-height: 1.8; }
+  .caixa-palavras span { display: inline-block; margin-right: 5mm; }
+  .linha-papel { display: inline-block; min-width: 45mm; border-bottom: 1px solid #555; }
+  @media print {
+    .cuidado { font-size: 9pt; padding: 2mm 4mm; margin-bottom: 3mm; }
+    .papel-lista li { font-size: 10.5pt; }
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../">← Crianças de 9 e 10 anos</a>
+  <p class="olho">LER, COMPLETAR E MONTAR</p>
+  <h1>Palavras e frases das plantas</h1>
+  <p>Nomes de plantas da Etnobotânica e frases do Dicionário Bororo, para completar, reconhecer, montar e escrever.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="barra">
+    <div class="abas" role="group" aria-label="Partes da atividade">
+      <button type="button" data-aba="complete" data-titulo="Complete a palavra">Complete a palavra</button>
+      <button type="button" data-aba="foto" data-titulo="Qual é a planta?">Qual é a planta?</button>
+      <button type="button" data-aba="monte" data-titulo="Monte a frase">Monte a frase</button>
+      <button type="button" data-aba="escreva" data-titulo="Escreva as suas frases">Escreva</button>
+    </div>
+    <div class="acoes-folha">
+      <button type="button" class="btn principal" data-acao="imprimir">Imprimir esta parte</button>
+      <button type="button" class="btn" data-acao="limpar">Apagar</button>
+    </div>
+  </div>
+
+  <article class="folha">
+    <div class="folha-topo"><div><h2>Plantas: <span data-titulo-aba></span></h2><p class="sub">Boe Eno Moto · Crianças de 9 e 10 anos</p></div></div>
+    <div class="identifica">
+      <div><label for="nome">Nome</label><input id="nome" class="linha" data-campo="nome"></div>
+      <div><label for="turma">Turma</label><input id="turma" class="linha" data-campo="turma"></div>
+      <div><label for="data">Data</label><input id="data" class="linha" data-campo="data"></div>
+    </div>
+    <div class="faixa"></div>
+    <div class="cuidado" role="note"><span aria-hidden="true">⚠️</span>
+      <div><b>Planta pode ser remédio, e remédio pede cuidado.</b> Não colha, não prepare e não coma plantas sozinho: só com um adulto da família ou com quem conhece as plantas.</div></div>
+
+    <!-- 1. Complete a palavra -->
+    <section data-painel="complete">
+      <p class="instrucao">Estas palavras do Dicionário juntam o nome de uma planta a outra palavra. Falta o nome da planta: escolha qual é.</p>
+      <div class="jogo nao-imprime" id="jogo-complete"></div>
+      <div class="so-papel">
+        <div class="caixa-palavras" id="papel-complete-palavras"></div>
+        <ol class="papel-lista" id="papel-complete"></ol>
+      </div>
+    </section>
+
+    <!-- 2. Qual é a planta? -->
+    <section data-painel="foto">
+      <p class="instrucao">Olhe a foto e escolha o nome da planta em Bororo.</p>
+      <div class="jogo nao-imprime" id="jogo-foto"></div>
+      <div class="so-papel">
+        <div class="caixa-palavras" id="papel-foto-palavras"></div>
+        <div class="grade-fotos" id="papel-foto"></div>
+      </div>
+    </section>
+
+    <!-- 3. Monte a frase -->
+    <section data-painel="monte">
+      <p class="instrucao">Frases e expressões do Dicionário Bororo. Leia o português e toque nas palavras em Bororo na ordem certa.</p>
+      <div class="jogo nao-imprime" id="jogo-monte"></div>
+      <div class="so-papel">
+        <p class="instrucao">As palavras estão misturadas. Escreva em Bororo na ordem certa.</p>
+        <ol class="papel-lista" id="papel-monte"></ol>
+      </div>
+    </section>
+
+    <!-- 4. Escreva -->
+    <section data-painel="escreva">
+      <div data-banco="Plantas,Natureza,Ações,Para dizer"></div>
+      <div class="bloco"><span class="rotulo">1. Uma planta que eu conheço</span>
+        <p class="ajuda">Escreva o nome dela em Bororo e em português, e uma frase sobre ela.</p>
+        <div class="duas"><div><label class="rotulo" for="e-bor">Em Bororo</label><input id="e-bor" class="linha" data-campo="e-planta-bor" lang="bor"></div>
+          <div><label class="rotulo" for="e-pt">Em português</label><input id="e-pt" class="linha" data-campo="e-planta-pt"></div></div>
+        <div class="campo" data-campo="e-frase-1" style="--l:2" data-dica="Essa planta…"></div></div>
+      <div class="bloco"><span class="rotulo">2. Copie um texto em Bororo</span>
+        <p class="ajuda">Escolha uma planta nas <a href="../plantas/">Fichas de plantas</a> e copie com cuidado o texto em Bororo. Depois, com alguém mais velho, escreva o que ele conta.</p>
+        <div class="campo" data-campo="e-copia-bor" style="--l:2" lang="bor" data-dica="Texto em Bororo"></div>
+        <div class="campo" data-campo="e-copia-pt" style="--l:2" data-dica="O texto conta que…"></div></div>
+      <div class="bloco"><span class="rotulo">3. Frase da família</span>
+        <p class="ajuda">Peça a alguém mais velho da família para dizer uma frase em Bororo sobre uma planta. Escreva a frase e o que ela quer dizer.</p>
+        <div class="duas"><div><label class="rotulo" for="e-quem">Quem disse</label><input id="e-quem" class="linha" data-campo="e-quem"></div><div></div></div>
+        <div class="campo" data-campo="e-familia-bor" style="--l:2" lang="bor" data-dica="Frase em Bororo"></div>
+        <div class="campo" data-campo="e-familia-pt" style="--l:2" data-dica="Quer dizer…"></div></div>
+      <div class="bloco"><span class="rotulo">4. Desenhe a planta da sua frase</span>
+        <div class="caixa-desenho">Desenhe aqui.</div></div>
+    </section>
+
+    <p class="creditos">Nomes das plantas conferidos na <a href="../../../pt/ethnobotany.html">Etnobotânica</a> e no <a href="../../../pt/dictionary/index.html">Dicionário</a> da Plataforma Boe Eno Moto; palavras e frases tiradas do Dicionário. Fotos do iNaturalist, com o autor e a licença de cada uma. Atividade adaptada da Plataforma Terena. Grafias a conferir com professoras e professores Boe.</p>
+  </article>
+</main>
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
+<script src="../../plantas-dados.js?v=1"></script>
+<script src="../comum/palavras.js?v=2"></script>
+<script src="../comum/folha.js?v=2"></script>
+<script>
+(function () {
+  "use strict";
+  /* Dados: ../../plantas-dados.js (plantas e palavras conferidas na Etnobotânica e no Dicionário). */
+  var D = {
+    complete: window.PLANTAS_COMPOSTOS.map(function (c) {
+      var p = window.PLANTAS.filter(function (x) { return x.p === c.falta; })[0];
+      return { frase: "___ " + c.resto, nome: c.falta, bor: c.falta, pt: p.pt, sentido: c.pt };
+    }),
+    fotos: window.PLANTAS.map(function (p) { return { bor: p.p, pt: p.pt, foto: p.img, credito: p.c }; }),
+    monte: window.PLANTAS_FRASES.map(function (f) { return { bor: f.bor, pt: f.pt }; })
+  };
+  var el = window.Folha.el;
+  function embaralhar(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function estrelas(p) { return p >= 0.9 ? "★★★" : p >= 0.6 ? "★★☆" : "★☆☆"; }
+
+  /* jogo de escolher: frase + 4 opções */
+  function jogoEscolha(caixa, itens, mostrarFrase, opcaoDe, retornoDe) {
+    var ordem, n, pontos;
+    function iniciar() { ordem = embaralhar(itens); n = 0; pontos = 0; pergunta(); }
+    function pergunta() {
+      var q = ordem[n];
+      caixa.innerHTML = "";
+      var placar = el("div", { "class": "placar" }, [el("span", { texto: "Frase " + (n + 1) + " de " + ordem.length }), el("b", { texto: "Pontos: " + pontos })]);
+      var frase = el("p", { "class": "frase" }); mostrarFrase(frase, q, false);
+      var ops = el("div", { "class": "opcoes-frase" });
+      var ret = el("p", { "class": "retorno", "aria-live": "polite" });
+      var prox = el("button", { type: "button", "class": "btn principal", disabled: "", texto: n === ordem.length - 1 ? "Ver resultado" : "Próxima →" });
+      var vistos = {}; vistos[opcaoDe(q)[0]] = 1;
+      var outras = embaralhar(itens).filter(function (x) { var k = opcaoDe(x)[0]; if (vistos[k]) return false; vistos[k] = 1; return true; }).slice(0, 3);
+      embaralhar([q].concat(outras)).forEach(function (x) {
+        var o = opcaoDe(x);
+        var b = el("button", { type: "button", "class": "opcao" }, [el("span", { lang: "bor", texto: o[0] }), el("small", { texto: o[1] })]);
+        b.addEventListener("click", function () {
+          var certo = x === q; if (certo) pontos++;
+          ops.querySelectorAll("button").forEach(function (bb) { bb.disabled = true; });
+          b.classList.add(certo ? "certa" : "errada");
+          if (!certo) ops.querySelectorAll("button").forEach(function (bb) { if (bb.firstChild.textContent === opcaoDe(q)[0]) bb.classList.add("certa"); });
+          mostrarFrase(frase, q, true);
+          ret.innerHTML = ""; ret.appendChild(document.createTextNode((certo ? "Muito bem! " : "A resposta é ") + retornoDe(q)));
+          placar.lastChild.textContent = "Pontos: " + pontos;
+          prox.disabled = false; prox.focus();
+        });
+        ops.appendChild(b);
+      });
+      prox.addEventListener("click", function () { n++; if (n < ordem.length) pergunta(); else fim(); });
+      var rei = el("button", { type: "button", "class": "btn", texto: "Recomeçar" }); rei.addEventListener("click", iniciar);
+      [placar, frase, ops, ret, el("div", { "class": "linha-acoes" }, [rei, prox])].forEach(function (e) { caixa.appendChild(e); });
+    }
+    function fim() {
+      var p = pontos / ordem.length, b = el("button", { type: "button", "class": "btn principal", texto: "Jogar de novo" });
+      b.addEventListener("click", iniciar);
+      caixa.innerHTML = "";
+      caixa.appendChild(el("div", { "class": "fim-jogo" }, [el("div", { "class": "estrelas", texto: estrelas(p) }),
+        el("p", { texto: "Você acertou " + pontos + " de " + ordem.length + " frases." }), b]));
+    }
+    iniciar();
+  }
+
+  /* 1. Complete a palavra */
+  jogoEscolha(document.getElementById("jogo-complete"), D.complete,
+    function (f, q, resp) {
+      f.innerHTML = ""; f.setAttribute("lang", "bor");
+      f.appendChild(el("span", { "class": "lacuna", texto: resp ? q.nome : "?" }));
+      f.appendChild(document.createTextNode(q.frase.replace("___", "")));
+      f.appendChild(el("span", { "class": "sentido", lang: "pt-BR", texto: " = " + q.sentido }));
+    },
+    function (x) { return [x.bor, x.pt]; },
+    function (q) { return q.bor + " " + q.frase.replace("___ ", "") + " = " + q.sentido + "."; });
+
+  /* 2. Qual é a planta? */
+  jogoEscolha(document.getElementById("jogo-foto"), D.fotos,
+    function (f, q, resp) {
+      if (f.querySelector("img")) return;
+      f.innerHTML = "";
+      f.appendChild(el("img", { "class": "foto-quiz", src: q.foto, alt: "Foto de uma planta" }));
+      f.appendChild(el("span", { "class": "credito-quiz", texto: "Foto: " + q.credito }));
+    },
+    function (x) { return [x.bor, x.pt]; },
+    function (q) { return q.bor + " (" + q.pt + ")."; });
+
+  /* 3. Monte a frase */
+  (function () {
+    var caixa = document.getElementById("jogo-monte"), ordem, n, pontos;
+    function iniciar() { ordem = embaralhar(D.monte); n = 0; pontos = 0; mostrar(); }
+    function mostrar() {
+      var q = ordem[n], palavras = q.bor.split(/\s+/), montadas = [], erros = 0;
+      caixa.innerHTML = "";
+      var placar = el("div", { "class": "placar" }, [el("span", { texto: "Frase " + (n + 1) + " de " + ordem.length }), el("b", { texto: "Pontos: " + pontos })]);
+      var trad = el("p", { "class": "traducao" }, [document.createTextNode("Em português: "), el("b", { texto: q.pt })]);
+      var alvo = el("div", { "class": "montar-alvo", "aria-live": "polite", lang: "bor" });
+      var pecas = el("div", { "class": "pecas", lang: "bor" });
+      var ret = el("p", { "class": "retorno", "aria-live": "polite" });
+      var prox = el("button", { type: "button", "class": "btn principal", disabled: "", texto: n === ordem.length - 1 ? "Ver resultado" : "Próxima →" });
+      var mist = embaralhar(palavras); if (palavras.length > 1) while (mist.join(" ") === q.bor) mist = embaralhar(palavras);
+      mist.forEach(function (p) {
+        var b = el("button", { type: "button", "class": "peca", texto: p });
+        b.addEventListener("click", function () {
+          if (p === palavras[montadas.length]) {
+            montadas.push(p); b.remove(); alvo.appendChild(el("span", { "class": "peca", texto: p }));
+            ret.textContent = "";
+            if (montadas.length === palavras.length) {
+              if (erros === 0) pontos++;
+              alvo.classList.add("certo");
+              ret.textContent = (erros === 0 ? "Perfeito! " : "Muito bem! ") + q.bor + " = " + q.pt + ".";
+              placar.lastChild.textContent = "Pontos: " + pontos; prox.disabled = false; prox.focus();
+            }
+          } else { erros++; ret.textContent = "Ainda não. Leia o português de novo e tente outra palavra."; }
+        });
+        pecas.appendChild(b);
+      });
+      prox.addEventListener("click", function () { n++; if (n < ordem.length) mostrar(); else fim(); });
+      var rei = el("button", { type: "button", "class": "btn", texto: "Recomeçar" }); rei.addEventListener("click", iniciar);
+      [placar, trad, alvo, pecas, ret, el("div", { "class": "linha-acoes" }, [rei, prox])].forEach(function (e) { caixa.appendChild(e); });
+    }
+    function fim() {
+      var b = el("button", { type: "button", "class": "btn principal", texto: "Jogar de novo" }); b.addEventListener("click", iniciar);
+      caixa.innerHTML = "";
+      caixa.appendChild(el("div", { "class": "fim-jogo" }, [el("div", { "class": "estrelas", texto: estrelas(pontos / ordem.length) }),
+        el("p", { texto: "Você montou " + pontos + " de " + ordem.length + " frases sem errar." }), b]));
+    }
+    iniciar();
+  })();
+
+  /* versões para o papel */
+  function caixaPalavras(id, nomes) {
+    var c = document.getElementById(id);
+    c.appendChild(el("b", { texto: "Palavras: " }));
+    nomes.forEach(function (n) { c.appendChild(el("span", { lang: "bor", texto: n })); });
+  }
+  caixaPalavras("papel-complete-palavras", D.complete.map(function (x) { return x.bor; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).sort());
+  D.complete.forEach(function (q) {
+    var li = el("li", { lang: "bor" });
+    li.appendChild(el("span", { "class": "linha-papel", style: "min-width:30mm" }));
+    li.appendChild(document.createTextNode(" " + q.frase.replace("___ ", "")));
+    li.appendChild(el("span", { lang: "pt-BR", texto: "  = " + q.sentido }));
+    document.getElementById("papel-complete").appendChild(li);
+  });
+  caixaPalavras("papel-foto-palavras", D.fotos.map(function (x) { return x.bor; }).sort());
+  embaralhar(D.fotos).forEach(function (q) {
+    document.getElementById("papel-foto").appendChild(el("figure", {}, [el("img", { src: q.foto, alt: "" }), el("figcaption", { texto: "Foto: " + q.credito }), el("span", { "class": "linha-papel" })]));
+  });
+  D.monte.forEach(function (q) {
+    document.getElementById("papel-monte").appendChild(el("li", {}, [
+      el("span", { lang: "bor", texto: embaralhar(q.bor.split(/\s+/)).join("  /  ") }),
+      el("span", { "class": "resp" }, [document.createTextNode("(" + q.pt + ") "), el("span", { "class": "linha-papel", style: "min-width:100mm" })])]));
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caderno de palavras · Atividades Bororo · Boe Eno Moto</title>
+<meta name="description" content="Palavras em Bororo organizadas por tema (animais, objetos, natureza, plantas, lugares, família, cores, corpo), para consultar na tela ou imprimir em A4.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../../caderno/caderno.css?v=4">
+<style>
+  .busca { font: inherit; width: 100%; max-width: 420px; padding: 10px 14px; border-radius: 999px; border: 2px solid #E2D7BC; background: #fff; }
+  .grupos { columns: 2 320px; column-gap: 24px; }
+  .grupo { break-inside: avoid; background: var(--papel); border-radius: var(--raio); padding: 14px 18px; margin: 0 0 18px; box-shadow: 0 2px 0 rgba(0,0,0,.08); }
+  .grupo h2 { margin: 0 0 6px; color: var(--urucum); font-size: 22px; }
+  .grupo .nota-g { font-size: 14px; color: var(--cinza); margin: 0 0 6px; }
+  .grupo dl { display: grid; grid-template-columns: auto 1fr; gap: 3px 14px; margin: 0; align-items: center; }
+  .grupo dt button.ouvir { font-size: 13px; padding: 0 7px; }
+  .grupo dt { font: 800 19px Georgia, serif; } .grupo dd { margin: 0; color: var(--cinza); }
+  @media print {
+    .ficha .gl { columns: 3; column-gap: 7mm; font-size: 10.5pt; }
+    .ficha .gl section { break-inside: avoid; margin-bottom: 4mm; }
+    .ficha .gl h2 { font-size: 12pt; color: var(--urucum); margin: 0 0 1mm; border-bottom: 1.5px solid var(--pena); }
+    .ficha .gl p { margin: 0; line-height: 1.35; } .ficha .gl b { font-family: "Courier New", monospace; }
+    .ficha .gl .ng { font-size: 8.5pt; color: #555; }
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../">← Crianças de 7 a 8 anos</a>
+  <p class="olho">CONSULTAR · IMPRIMIR</p>
+  <h1>Caderno de palavras</h1>
+  <p>Palavras em Bororo por tema, para consultar durante as atividades ou colar no caderno.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="barra">
+    <input class="busca" id="busca" type="search" placeholder="Procurar em Bororo ou em português…" aria-label="Procurar palavra">
+    <div class="acoes"><button class="btn principal" id="imprimir" type="button">🖨 Imprimir (A4)</button></div>
+  </div>
+  <div class="grupos" id="grupos"></div>
+  <p class="nota">Cada palavra foi conferida no Dicionário desta plataforma.
+  As grafias ainda serão conferidas por professoras e professores Boe.</p>
+</main>
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
+<script src="../../caderno/caderno-dados.js?v=6"></script>
+<script src="../../caderno/caderno.js?v=3"></script>
+<script>
+(function () {
+  const C = CADERNO, G = CADERNO_GLOSSARIO, esc = C.esc;
+  const tira = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  function mostra(q) {
+    q = tira(q || '');
+    C.$('#grupos').innerHTML = G.map(g => {
+      const ps = g.palavras.filter(p => !q || tira(p.palavra + ' ' + p.pt).includes(q));
+      if (!ps.length) return '';
+      return `<section class="grupo"><h2>${g.grupo}</h2>${g.nota ? `<p class="nota-g">${g.nota}</p>` : ''}<dl>${ps.map(p => `<dt>${esc(p.palavra)} ${C.ouvir(p)}</dt><dd>${esc(p.pt)}</dd>`).join('')}</dl></section>`;
+    }).join('') || '<p>Nenhuma palavra encontrada.</p>';
+  }
+  C.$('#busca').addEventListener('input', e => mostra(e.target.value));
+  // duas folhas: os temas divididos pela metade do número de palavras
+  C.$('#imprimir').onclick = () => {
+    const total = G.reduce((n, g) => n + g.palavras.length + 3, 0); let soma = 0, corte = G.length;
+    for (let i = 0; i < G.length; i++) { soma += G[i].palavras.length + 3; if (soma >= total / 2) { corte = i + 1; break; } }
+    const parte = gs => `<div class="gl">${gs.map(g => `<section><h2>${g.grupo}</h2>${g.nota ? `<p class="ng">${g.nota}</p>` : ''}${g.palavras.map(p => `<p><b>${esc(p.palavra)}</b> = ${esc(p.pt)}</p>`).join('')}</section>`).join('')}</div>`;
+    C.imprimir([C.folha('Caderno de palavras em Bororo', '', parte(G.slice(0, corte)), { semAvaliacao: true }),
+                C.folha('Caderno de palavras em Bororo', '', parte(G.slice(corte)), { semAvaliacao: true, semCampos: true })]);
+  };
+  mostra('');
+})();
+</script>
+</body>
+</html>

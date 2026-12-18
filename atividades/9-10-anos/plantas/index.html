@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fichas de plantas · Crianças de 9 e 10 anos · Boe Eno Moto</title>
+<meta name="description" content="Escolher uma planta, ler o nome e o texto em Bororo, conversar com alguém mais velho e preencher a ficha. Na tela ou impresso.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../comum/folha.css?v=2">
+<style>
+  .cuidado { display: flex; gap: 12px; align-items: flex-start; background: #FBEDEA; border: 2px solid var(--urucum); border-radius: 14px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 16px; break-inside: avoid; page-break-inside: avoid; }
+  .cuidado b { color: var(--urucum); }
+  @media screen { .cuidado.so-papel { display: none; } }
+  .cuidado .icone { font-size: 26px; line-height: 1; }
+  .escolha h2 { margin: 0 0 4px; font-size: 20px; }
+  .escolha p { margin: 0 0 10px; color: var(--cinza); }
+  .filtro { font: inherit; width: 100%; max-width: 420px; padding: 8px 12px; border: 2px solid #E2D7BC; border-radius: 999px; margin-bottom: 12px; background: #fff; }
+  .plantas { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; margin-bottom: 22px; }
+  .planta { font: inherit; text-align: left; border: 2px solid #E2D7BC; background: var(--papel); border-radius: 12px; padding: 10px 12px; cursor: pointer; position: relative; }
+  .planta:hover, .planta:focus-visible { border-color: var(--pena); }
+  .planta[aria-pressed="true"] { border-color: var(--urucum); box-shadow: 0 0 0 2px var(--urucum) inset; }
+  .planta b { display: block; color: var(--urucum); font-size: 16px; line-height: 1.2; }
+  .planta span { display: block; font-size: 15px; }
+  .planta small { display: block; color: var(--cinza); font-size: 12px; margin-top: 4px; }
+  .planta .feita { position: absolute; top: 6px; right: 8px; color: #2E7D32; font-weight: 900; }
+  .progresso { font-weight: 800; color: var(--pena); margin: -4px 0 12px; }
+  .leitura { display: grid; grid-template-columns: 1fr; gap: 18px; margin: 0 0 18px; }
+  .leitura section { background: #fff; border: 1.5px solid #E2D7BC; border-radius: 12px; padding: 12px 16px; }
+  .leitura h3 { margin: 0 0 6px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--cinza); }
+  .leitura .texto { white-space: pre-line; font-size: 17px; line-height: 1.55; margin: 0; }
+  .ver-pt { margin: 0 0 10px; }
+  .fonte-texto { font-size: 13px; color: var(--cinza); margin: -8px 0 16px; }
+  .palavras-tabela { display: grid; grid-template-columns: 1fr 1.4fr; gap: 6px 14px; }
+  .palavras-tabela .rotulo { color: var(--cinza); }
+  .planta img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; margin-bottom: 6px; background: #EEE; }
+  .do-livro { display: grid; grid-template-columns: 220px 1fr; gap: 16px; align-items: start; background: #fff; border: 1.5px solid #E2D7BC; border-radius: 12px; padding: 12px; margin: 0 0 16px; }
+  .do-livro figure { margin: 0; }
+  .do-livro img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; display: block; }
+  .do-livro figcaption { font-size: 11px; color: var(--cinza); margin-top: 4px; line-height: 1.3; }
+  .do-livro figcaption a { color: inherit; }
+  .do-livro h3 { margin: 0 0 4px; font-size: 22px; color: var(--urucum); }
+  .do-livro .bor { font-weight: 800; color: var(--pena); margin: 0 0 8px; }
+  .do-livro p { margin: 0 0 8px; }
+  .btn-livro { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
+  .vazio-aviso { background: var(--papel); border-radius: var(--raio); padding: 26px; text-align: center; color: var(--cinza); font-size: 18px; }
+  @media screen and (max-width: 720px) { .leitura, .do-livro { grid-template-columns: 1fr; } }
+  @media print {
+    .escolha, .ver-pt, .vazio-aviso { display: none !important; }
+    .leitura { grid-template-columns: 1fr; gap: 5mm; margin-bottom: 4mm; }
+    .leitura section { padding: 2.5mm 3.5mm; border-width: 1px; }
+    .leitura .texto { font-size: 10pt; line-height: 1.4; }
+    .leitura section[hidden] { display: block !important; }
+    .cuidado { font-size: 9.5pt; padding: 2.5mm 4mm; margin-bottom: 4mm; }
+    .cuidado .icone { font-size: 14pt; }
+    .fonte-texto { font-size: 8pt; margin: -2mm 0 3mm; }
+    .do-livro { grid-template-columns: 38mm 1fr; padding: 2mm; gap: 4mm; margin-bottom: 3mm; border-width: 1px; }
+    .do-livro h3 { font-size: 13pt; }
+    .do-livro p { font-size: 9.5pt; margin-bottom: 1mm; }
+    .do-livro figcaption { font-size: 6.5pt; }
+    .btn-livro { display: none !important; }
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../">← Crianças de 9 e 10 anos</a>
+  <p class="olho">LER, PERGUNTAR E CONHECER</p>
+  <h1>Fichas de plantas</h1>
+  <p>Escolha uma planta, leia o nome e o texto em Bororo, converse com alguém mais velho e preencha a ficha.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="cuidado nao-imprime" role="note">
+    <span class="icone" aria-hidden="true">⚠️</span>
+    <div><b>Planta pode ser remédio, e remédio pede cuidado.</b> Não colha, não prepare e não coma nenhuma planta sozinho:
+      só com um adulto da família ou com quem conhece as plantas. Esta atividade não substitui o posto de saúde.</div>
+  </div>
+
+  <section class="escolha" aria-labelledby="titulo-escolha">
+    <h2 id="titulo-escolha">1. Escolha a planta</h2>
+    <p>Plantas da página <a href="../../../pt/ethnobotany.html">Etnobotânica</a> da Plataforma, com o nome conferido também no Dicionário.</p>
+    <p class="progresso" id="progresso" aria-live="polite"></p>
+    <div class="plantas" id="plantas" aria-label="Plantas"></div>
+  </section>
+
+  <div class="vazio-aviso" id="vazio">Escolha uma planta acima para abrir a ficha.</div>
+
+  <div id="area" hidden>
+    <div class="barra">
+      <p style="margin:0;font-weight:800">2. Leia e preencha a ficha</p>
+      <div class="acoes-folha">
+        <button type="button" class="btn principal" data-acao="imprimir">Imprimir o que escrevi</button>
+        <button type="button" class="btn" data-acao="imprimir-branco">Imprimir folha em branco</button>
+        <button type="button" class="btn" data-acao="limpar">Apagar</button>
+      </div>
+    </div>
+
+    <article class="folha">
+      <div class="folha-topo"><div><h2>Ficha da planta: <span id="titulo-ficha" lang="bor"></span></h2><p class="sub">Boe Eno Moto · Crianças de 9 e 10 anos · Plantas</p></div></div>
+      <div class="identifica">
+        <div><label for="nome">Nome</label><input id="nome" class="linha" data-campo="nome"></div>
+        <div><label for="turma">Turma</label><input id="turma" class="linha" data-campo="turma"></div>
+        <div><label for="data">Data</label><input id="data" class="linha" data-campo="data"></div>
+      </div>
+      <div class="faixa"></div>
+
+      <div class="cuidado so-papel">
+        <span class="icone" aria-hidden="true">⚠️</span>
+        <div><b>Cuidado:</b> não colha, não prepare e não coma plantas sozinho. Só com um adulto da família ou com quem conhece as plantas.</div>
+      </div>
+
+      <div class="do-livro">
+        <figure><img id="foto-planta" alt=""><figcaption id="credito-foto"></figcaption></figure>
+        <div>
+          <h3 id="nome-bor" lang="bor"></h3>
+          <p class="bor" id="nome-pt"></p>
+          <a class="btn btn-livro" href="../../../pt/ethnobotany.html">🌿 Ver na Etnobotânica</a>
+        </div>
+      </div>
+
+      <div class="leitura" id="leitura">
+        <section lang="bor"><h3>Texto em Bororo (Etnobotânica)</h3><p class="texto" id="texto-bor"></p></section>
+      </div>
+      <p class="fonte-texto" id="fonte-texto"></p>
+
+      <div data-banco="Plantas,Natureza,Pessoas"></div>
+      <div id="ficha"></div>
+      <p class="creditos">Plantas, nomes e textos da página <a href="../../../pt/ethnobotany.html">Etnobotânica</a> da Plataforma Boe Eno Moto; nomes conferidos no <a href="../../../pt/dictionary/index.html">Dicionário</a>. Os textos em Bororo ainda não têm tradução: ela está em preparação com a comunidade. Fotos do iNaturalist, com o autor e a licença de cada uma. Atividade adaptada da Plataforma Terena. Grafias a conferir com professoras e professores Boe.</p>
+    </article>
+  </div>
+</main>
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
+<script src="../../plantas-dados.js?v=1"></script>
+<script src="../comum/palavras.js?v=2"></script>
+<script src="../comum/folha.js?v=2"></script>
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var F = window.Folha, el = F.el;
+  var PLANTAS = window.PLANTAS, atual = null;
+
+  /* perguntas da ficha; o id de cada campo leva o id da planta, para cada planta guardar as suas respostas */
+  var PARTES = ["folha", "casca", "raiz", "flor", "fruto", "semente", "outra"];
+  var LUGARES = ["mata (itura)", "beira do rio (pobo okwa)", "roça (boepa)", "quintal", "não sei"];
+
+  function marcas(prefixo, opcoes) {
+    return el("div", { "class": "marcas" }, opcoes.map(function (o, i) {
+      var c = el("input", { type: "checkbox", "data-campo": prefixo + i, value: o });
+      return el("label", {}, [c, document.createTextNode(" " + o)]);
+    }));
+  }
+  function campo(id, linhas, dica) { return el("div", { "class": "campo", "data-campo": id, style: "--l:" + linhas, "data-dica": dica || "" }); }
+  function linha(id, rotulo, lang) {
+    var i = el("input", { "class": "linha", "data-campo": id, id: id.replace(/[^a-z0-9-]/gi, "-") });
+    if (lang) i.setAttribute("lang", lang);
+    return el("div", {}, [el("label", { "class": "rotulo", "for": i.id, texto: rotulo }), i]);
+  }
+  function bloco(numero, rotulo, ajuda, filhos) {
+    var b = el("div", { "class": "bloco" }, [el("span", { "class": "rotulo", texto: numero + ". " + rotulo })]);
+    if (ajuda) b.appendChild(el("p", { "class": "ajuda", texto: ajuda }));
+    filhos.forEach(function (f) { b.appendChild(f); });
+    return b;
+  }
+
+  function montarFicha(p) {
+    var k = p.id + ":", n = 1;
+    var ficha = $("ficha"); ficha.innerHTML = "";
+    ficha.appendChild(bloco(n++, "O nome da planta", "Copie com cuidado.", [el("div", { "class": "duas" }, [linha(k + "nome-bor", "Em Bororo", "bor"), linha(k + "nome-pt", "Em português")])]));
+    if (p.texto) {
+      ficha.appendChild(bloco(n++, "Palavras do texto em Bororo", "Copie três palavras do texto. Escreva o que você acha que querem dizer, ou pergunte a alguém mais velho.", [
+        el("div", { "class": "palavras-tabela" }, [
+          el("span", { "class": "rotulo", texto: "Palavra" }), el("span", { "class": "rotulo", texto: "Quer dizer" }),
+          el("input", { "class": "linha", "data-campo": k + "pal-1", lang: "bor", "aria-label": "Palavra 1" }), el("input", { "class": "linha", "data-campo": k + "sig-1", "aria-label": "Significado 1" }),
+          el("input", { "class": "linha", "data-campo": k + "pal-2", lang: "bor", "aria-label": "Palavra 2" }), el("input", { "class": "linha", "data-campo": k + "sig-2", "aria-label": "Significado 2" }),
+          el("input", { "class": "linha", "data-campo": k + "pal-3", lang: "bor", "aria-label": "Palavra 3" }), el("input", { "class": "linha", "data-campo": k + "sig-3", "aria-label": "Significado 3" })
+        ])
+      ]));
+      ficha.appendChild(bloco(n++, "O que o texto conta?", "Leia o texto em voz alta com a professora, o professor ou alguém da família. Escreva com as suas palavras o que vocês descobriram.", [campo(k + "conta", 3, "O texto conta que…")]));
+    }
+    ficha.appendChild(el("div", { "class": "duas" }, [
+      bloco(n++, "Desenhe a planta", "", [el("div", { "class": "caixa-desenho", texto: "Desenhe aqui a planta (no papel ou depois de ver a planta de verdade)." })]),
+      el("div", {}, [
+        bloco(n++, "Que parte da planta você conhece?", "Marque uma ou mais.", [marcas(k + "parte-", PARTES)]),
+        bloco(n++, "Onde essa planta cresce?", "", [marcas(k + "lugar-", LUGARES)])
+      ])
+    ]));
+    ficha.appendChild(bloco(n++, "Converse em casa", "Pergunte a alguém mais velho da família: você conhece esta planta? Que nome dá a ela? Para que serve? Como aprendeu?", [
+      linha(k + "conversa-quem", "Com quem conversei"), campo(k + "conversa", 4, "Ele ou ela me contou que…")]));
+    ficha.appendChild(bloco(n++, "O que eu aprendi", "", [campo(k + "aprendi", 2, "Eu aprendi que…")]));
+    ficha.querySelectorAll("[data-campo]").forEach(F.prepararCampo);
+    F.esquecerCursor();
+  }
+
+  function abrir(id, rolar) {
+    var p = PLANTAS.filter(function (x) { return x.id === id; })[0];
+    if (!p) return;
+    atual = p;
+    F.salvar("planta", id);
+    if (location.hash.slice(1) !== id) history.replaceState(null, "", "#" + id);
+    $("vazio").hidden = true; $("area").hidden = false;
+    $("titulo-ficha").textContent = p.p;
+    $("nome-bor").textContent = p.p;
+    $("nome-pt").textContent = p.pt;
+    $("foto-planta").src = p.img; $("foto-planta").alt = "Foto: " + p.pt;
+    $("credito-foto").textContent = "Foto: " + p.c;
+    $("leitura").hidden = !p.texto;
+    $("texto-bor").textContent = p.texto;
+    $("fonte-texto").textContent = p.texto ? "Texto da página Etnobotânica, ainda sem tradução." :
+      "Esta planta não tem texto aqui. Converse com alguém mais velho e escreva o que aprendeu.";
+    montarFicha(p);
+    marcarBotoes();
+    if (rolar) $("area").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function feita(p) {
+    return ["nome-bor", "nome-pt", "conta", "conversa", "aprendi", "pal-1"].some(function (c) { return (F.ler(p.id + ":" + c) || "").trim(); });
+  }
+  function marcarBotoes() {
+    var n = 0;
+    document.querySelectorAll(".planta").forEach(function (b) {
+      var p = PLANTAS[+b.dataset.i], ok = feita(p);
+      if (ok) n++;
+      b.setAttribute("aria-pressed", atual && atual.id === p.id ? "true" : "false");
+      b.querySelector(".feita").textContent = ok ? "✓" : "";
+    });
+    $("progresso").textContent = n ? "Você já começou " + n + (n === 1 ? " ficha" : " fichas") + " de " + PLANTAS.length + "." : "";
+  }
+
+  var grade = $("plantas");
+  PLANTAS.forEach(function (p, i) {
+    var b = el("button", { type: "button", "class": "planta", "data-i": String(i), "aria-pressed": "false" }, [
+      el("img", { src: p.img, alt: "", loading: "lazy" }),
+      el("b", { lang: "bor", texto: p.p }), el("span", { texto: p.pt }), el("small", { texto: p.texto ? "com texto em Bororo" : "para conversar em casa" }), el("em", { "class": "feita" })]);
+    b.addEventListener("click", function () { abrir(p.id, true); });
+    grade.appendChild(b);
+  });
+  F.aoMudar(function () { marcarBotoes(); });
+  document.addEventListener("folha:limpa", marcarBotoes);
+  marcarBotoes();
+  var inicial = location.hash.slice(1) || F.ler("planta");
+  if (inicial) abrir(inicial, false);
+  window.addEventListener("hashchange", function () { var h = location.hash.slice(1); if (h && (!atual || h !== atual.id)) abrir(h, false); });
+})();
+</script>
+</body>
+</html>

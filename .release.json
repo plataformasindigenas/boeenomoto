@@ -1,0 +1,17 @@
+{
+  "project": "bororo",
+  "terradoc_version": "0.24.0",
+  "source_commit": "a24c01d08cd3478bd2f275f7dbb3fab162d91550",
+  "source_ref": "master",
+  "files": 14832,
+  "bytes": 157391647,
+  "modules": {
+    "dictionary": 4970,
+    "fauna": 97,
+    "ethnobotany": 302,
+    "encyclopedia": 974,
+    "bibliography": 219,
+    "videos": 10
+  },
+  "owned_by_terradoc": true
+}
