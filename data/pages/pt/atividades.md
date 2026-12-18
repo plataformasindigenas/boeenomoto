@@ -7,14 +7,15 @@ Jogos e propostas para aprender, praticar e compartilhar a **língua Bororo**, o
 
 ## Crianças de 5 e 6 anos
 
-Seis atividades para **começar a escrever** em Bororo, todas com folha A4 para imprimir:
+Sete atividades para **começar a escrever** em Bororo, todas com folha A4 para imprimir, na ordem de trabalho: primeiro a coordenação, depois as letras, os números e as formas. Os modelos para cobrir têm traço contínuo, e embaixo há uma linha livre para a criança fazer sozinha.
 
-- **Imi · Eu sou assim**: ficha com o nome da criança, a escola, a professora ou o professor, a mãe (*muga*) e o pai (*ogwa*), e um desenho de si mesma.
-- **Linhas para cobrir**: oito tipos de linha para cobrir com o dedo ou com o lápis.
-- **Alfabeto para cobrir e pintar**: as 17 letras, cada uma com uma palavra e um desenho para pintar.
-- **Desenhe e escreva**: para cada letra, desenhar uma coisa cujo nome tem a letra e escrever o nome.
+- **Linhas para cobrir**: oito caminhos, antes das letras, levando cada bicho até o que ele procura.
 - **Pinte e escreva**: livro de pintar em página dupla, com a foto de 13 bichos da Fauna, o nome em Bororo e o desenho feito a partir da foto para pintar e completar o nome.
+- **Desenhe e escreva**: para cada letra, desenhar uma coisa cujo nome tem a letra e escrever o nome.
+- **Alfabeto para cobrir e pintar**: as 17 letras, cada uma com uma palavra e um desenho para pintar.
+- **Números para cobrir e contar**: de 1 a 5, com *pobe* (dois), *pobe ma jewu metuia bokware* (três) e *puibiji* (quatro), do Dicionário; o um e o cinco ficam em português até a conferência com os professores.
 - **Formas para cobrir e desenhar**: círculo, retângulo e oval, as formas que têm objeto Bororo no Dicionário (a aldeia *ba*, o cesto *kodorabo*, a peneira *micira*, a bandeja *baku*, a esteira *beto* e o pote *pori*).
+- **Imi · Eu sou assim**: ficha com o nome da criança, a escola, a professora ou o professor, a mãe (*muga*) e o pai (*ogwa*), e um desenho de si mesma.
 
 [**Abrir a pasta Crianças de 5 e 6 anos** →](../atividades/5-6-anos/index.html)
 

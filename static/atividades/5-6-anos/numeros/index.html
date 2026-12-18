@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Números para cobrir e contar · Atividades Bororo · Boe Eno Moto</title>
+<meta name="description" content="Os números de 1 a 5 com o nome em Bororo: cobrir o número com traço contínuo, escrever sozinho na linha de baixo e contar os desenhos. Na tela e em folhas A4.">
+<link rel="icon" href="../../../images/favicon.ico">
+<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
+<link rel="stylesheet" href="../../caderno/caderno.css?v=4">
+<style>
+  .numeros { display: flex; flex-wrap: wrap; gap: 8px; }
+  .numeros button { font: 800 24px/1 Arial, Helvetica, sans-serif; min-width: 50px; height: 50px; border-radius: 10px; border: 0; cursor: pointer; color: #fff; background: var(--texto); }
+  .numeros button[aria-pressed="true"] { outline: 4px solid var(--pena); outline-offset: 2px; background: var(--urucum); }
+  .cartao-num { display: grid; grid-template-columns: 1fr 1.2fr; gap: 18px; align-items: start; }
+  .cobrir { aspect-ratio: 1; }
+  .nome-num { font: 800 44px/1.1 Georgia, serif; margin: 0 0 2px; color: var(--urucum); }
+  .contar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .contar button { width: 88px; height: 80px; padding: 4px; border-radius: 12px; border: 3px solid #E4DDCB; background: #fff; cursor: pointer; position: relative; }
+  .contar button img { width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+  .contar button.ok { border-color: #2F7D4F; background: #EAF4EC; }
+  .contar button.ok::after { content: attr(data-n); position: absolute; top: -10px; right: -10px; width: 28px; height: 28px; border-radius: 50%; background: #2F7D4F; color: #fff; font: 800 15px/28px Arial, sans-serif; text-align: center; }
+  .contou { font-size: 18px; min-height: 1.6em; margin: 10px 0 0; } .contou b { font-family: Georgia, serif; color: var(--urucum); }
+  .linha-cobrir { height: 110px; margin-top: 6px; }
+  @media (max-width: 720px) { .cartao-num { grid-template-columns: 1fr; } .contar button { width: 70px; height: 64px; } }
+  @media print {
+    .ficha .bn { display: grid; grid-template-columns: 40mm 1fr; gap: 1.5mm 6mm; align-items: center; break-inside: avoid; margin-bottom: 2mm; padding-bottom: 2mm; border-bottom: 1.5px solid #ddd; }
+    .ficha .bn svg.oca { width: 40mm; height: 34mm; }
+    .ficha .bn .nome { font: 800 22pt "Courier New", monospace; margin: 0; }
+    .ficha .bn .figs { display: flex; flex-wrap: wrap; gap: 1.5mm; margin-top: 2mm; }
+    .ficha .bn .figs img { width: 13mm; height: 11mm; object-fit: contain; }
+    .ficha .bn .quadrinho { display: inline-block; width: 11mm; height: 9mm; border: 1.5px solid #555; border-radius: 2mm; vertical-align: middle; margin-left: 2mm; }
+    .ficha .bn svg.trilho { grid-column: 1 / -1; width: 100%; height: 14mm; }
+    .ficha .bn svg.trilho.livre { height: 12mm; }
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="volta" href="../">← Crianças de 5 e 6 anos</a>
+  <p class="olho">COBRIR · CONTAR · ESCREVER</p>
+  <h1>Números para cobrir e contar</h1>
+  <p>Escolha um número. Cubra o número com o dedo, conte os desenhos tocando em cada um e escreva o número sozinho na linha de baixo.</p>
+  <div class="faixa"></div>
+</header>
+<main>
+  <div class="barra">
+    <div class="numeros" id="numeros" aria-label="Números de 1 a 5"></div>
+    <div class="acoes">
+      <button class="btn" id="imp1" type="button">🖨 Este número</button>
+      <button class="btn principal" id="impTudo" type="button">🖨 De 1 a 5 (2 folhas)</button>
+    </div>
+  </div>
+  <section class="cartao-ativ" id="cartao"></section>
+  <p class="nota">Nomes dos números conferidos no Dicionário: <i>pobe</i> (dois), <i>pobe ma jewu metuia bokware</i> (três) e <i>puibiji</i> (quatro).
+  O Dicionário traz <i>mito</i> sem tradução e não traz o cinco; por isso o um e o cinco aparecem em português até professoras e professores Boe conferirem.
+  O Dicionário também registra outras formas para o três (<i>pobe metuia bokware</i>) e para o quatro (<i>pobe puibiji</i>). Tudo ainda será conferido por professoras e professores Boe.
+  Os desenhos para contar são os desenhos da plataforma, em contorno para pintar. Os números para cobrir têm traço contínuo, e embaixo há uma linha livre para a criança escrever sozinha.</p>
+</main>
+<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
+<script src="../../caderno/caderno-dados.js?v=6"></script>
+<script src="../../caderno/caderno.js?v=3"></script>
+<script>
+(function () {
+  const C = CADERNO, N = CADERNO_NUMEROS, esc = C.esc;
+  const FONTE = 'Arial, Helvetica, sans-serif'; // algarismos retos, sem as voltas para baixo do Georgia
+  let atual = 0;
+  C.$('#numeros').innerHTML = N.map((x, i) => `<button type="button" data-i="${i}">${x.n}</button>`).join('');
+  C.$('#numeros').addEventListener('click', e => { const b = e.target.closest('button'); if (b) mostra(+b.dataset.i); });
+
+  // modelo contínuo cinza claro para cobrir; com base, a linha vermelha embaixo
+  function guia(textos, tam, y, base) {
+    return (ctx, W, H) => {
+      ctx.clearRect(0, 0, W, H);
+      ctx.font = `800 ${tam(W, H)}px ${FONTE}`; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+      ctx.lineWidth = 3; ctx.strokeStyle = '#B9B5A5'; ctx.lineJoin = 'round';
+      textos(W).forEach(([t, x]) => ctx.strokeText(t, x, y(H)));
+      if (base) { ctx.strokeStyle = '#C81F2D'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(8, y(H) + 3); ctx.lineTo(W - 8, y(H) + 3); ctx.stroke(); }
+    };
+  }
+  function mostra(i) {
+    atual = i; const x = N[i], t = String(x.n);
+    C.$$('#numeros button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i));
+    C.$('#cartao').innerHTML = `<div class="cartao-num">
+      <div><div class="quadro-desenho cobrir"><canvas id="cv1"></canvas></div><button class="btn" type="button" id="ap1" style="margin-top:8px">Apagar</button></div>
+      <div><p class="nome-num"${x.emPortugues ? ' lang="pt-BR"' : ' lang="bor"'}>${esc(x.palavra)} ${C.ouvir(x)}</p>${x.emPortugues ? '<p class="pt" style="margin:0 0 4px"><small>em português (como se diz no dia a dia; a conferir com os professores)</small></p>' : ''}<p class="pt" style="margin:0">${esc(x.pt)} · conte: ${esc(x.desenhoPt)} (<i>${esc(x.desenho)}</i>)</p>
+        <div class="contar" id="contar">${Array.from({ length: x.n }, () => `<button type="button" aria-label="${esc(x.desenhoPt)}"><img src="${C.img(x.contorno)}" alt=""></button>`).join('')}</div>
+        <p class="contou" id="contou">Toque em cada desenho para contar.</p></div></div>
+      <p class="olho" style="margin-top:12px">AGORA COBRIR O NÚMERO PEQUENO</p>
+      <div class="quadro-desenho linha-cobrir"><canvas id="cv2"></canvas></div>
+      <p class="olho" style="margin-top:12px">AGORA ESCREVA SOZINHO NA LINHA</p>
+      <div class="quadro-desenho linha-cobrir"><canvas id="cv3"></canvas></div>
+      <button class="btn" type="button" id="ap2" style="margin-top:8px">Apagar as linhas</button>`;
+    const q1 = C.quadro(C.$('#cv1'), { cor: '#C81F2D', largura: 14, fundo: guia(W => [[t, W / 2]], (W, H) => H * (t.length > 1 ? .55 : .72), H => H * .78) });
+    const passo = 58 * t.length;
+    const q2 = C.quadro(C.$('#cv2'), { cor: '#111827', largura: 6, fundo: guia(W => Array.from({ length: Math.max(3, Math.floor((W - 20) / passo)) }, (_, k) => [t, 20 + passo / 2 + k * passo]), (W, H) => H * .68, H => H * .78, true) });
+    const q3 = C.quadro(C.$('#cv3'), { cor: '#111827', largura: 6, fundo: guia(() => [], () => 10, H => H * .78, true) });
+    C.$('#ap1').onclick = () => q1.limpa();
+    C.$('#ap2').onclick = () => { q2.limpa(); q3.limpa(); };
+    // contar: cada toque marca o próximo número; no fim, o nome do número
+    let conta = 0;
+    C.$('#contar').addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b || b.classList.contains('ok')) return;
+      conta++; b.classList.add('ok'); b.dataset.n = conta;
+      const nome = N[conta - 1] ? N[conta - 1].palavra : conta;
+      C.$('#contou').innerHTML = conta === x.n ? `Muito bem! São <b>${x.n}</b>: <b>${esc(x.palavra)}</b>.` : `${conta}: <b>${esc(nome)}</b>`;
+      if (conta === x.n) C.festa();
+    });
+  }
+
+  const bloco = x => {
+    const t = String(x.n);
+    const oca = `<svg class="oca" viewBox="0 0 160 136"><text x="80" y="124" text-anchor="middle" font-family="${FONTE}" font-weight="800" font-size="${t.length > 1 ? 104 : 132}" fill="none" stroke="#333" stroke-width="2.5" stroke-linejoin="round">${t}</text></svg>`;
+    const figs = `<div class="figs">${Array.from({ length: x.n }, () => `<img src="${C.img(x.contorno)}" alt="">`).join('')}</div>`;
+    const quantos = 12 / t.length;
+    const trilho = `<svg class="trilho" viewBox="0 0 700 60" preserveAspectRatio="xMinYMid meet">${Array.from({ length: quantos }, (_, k) => `<text x="${30 + k * 56 * t.length}" y="48" text-anchor="middle" font-family="${FONTE}" font-weight="800" font-size="50" fill="none" stroke="#9A9A9A" stroke-width="1.6" stroke-linejoin="round">${t}</text>`).join('')}<line x1="0" y1="50" x2="700" y2="50" stroke="#C81F2D" stroke-width="1"/></svg>`;
+    const linhaLivre = `<svg class="trilho livre" viewBox="0 0 700 60" preserveAspectRatio="none"><line x1="0" y1="50" x2="700" y2="50" stroke="#C81F2D" stroke-width="1"/></svg>`;
+    return `<div class="bn">${oca}<div><p class="nome"${x.palavra.length > 12 ? ' style="font-size:15pt"' : ''}>${esc(x.palavra)}${x.emPortugues ? '' : ` <span style="font:400 11pt sans-serif;color:#555">(${esc(x.pt)})</span>`}</p>
+      <p style="margin:1mm 0 0;font-size:10.5pt">Pinte e conte: ${esc(x.desenhoPt)}. Quantos são? <span class="quadrinho"></span></p>${figs}</div>${trilho}${linhaLivre}</div>`;
+  };
+  const instr = 'Pinte o número grande, conte e pinte os desenhos e escreva quantos são no quadrinho. Cubra os números cinza e escreva o número sozinho na linha de baixo.';
+  C.$('#imp1').onclick = () => C.imprimir([C.folha('Números · ' + N[atual].n, instr, bloco(N[atual]))]);
+  C.$('#impTudo').onclick = () => { const f = []; for (let i = 0; i < N.length; i += 3) f.push(C.folha('Números de 1 a 5', instr, N.slice(i, i + 3).map(bloco).join(''))); C.imprimir(f); };
+  mostra(0);
+})();
+</script>
+</body>
+</html>
