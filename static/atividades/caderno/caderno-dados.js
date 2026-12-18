@@ -1502,3 +1502,55 @@ window.CADERNO_FAUNA_DOIS_NOMES = [
   "dicionario": "kadagare (ou kadogare) = variedade de pequeno martim-pescador/guarda-rios (gênero Chloroceryle)"
  }
 ];
+window.CADERNO_NUMEROS = [
+ {
+  "n": 1,
+  "palavra": "um",
+  "pt": "um",
+  "emPortugues": true,
+  "desenho": "apodo",
+  "desenhoPt": "tucano",
+  "contorno": "caderno/contornos/apodo.png",
+  "audio": ""
+ },
+ {
+  "n": 2,
+  "palavra": "pobe",
+  "pt": "dois",
+  "emPortugues": false,
+  "desenho": "bako",
+  "desenhoPt": "banana",
+  "contorno": "caderno/contornos/bako.png",
+  "audio": "caderno/audio/pobe.webm"
+ },
+ {
+  "n": 3,
+  "palavra": "pobe ma jewu metuia bokware",
+  "pt": "três",
+  "emPortugues": false,
+  "desenho": "kawaru",
+  "desenhoPt": "cavalo",
+  "contorno": "caderno/contornos/kawaru.png",
+  "audio": ""
+ },
+ {
+  "n": 4,
+  "palavra": "puibiji",
+  "pt": "quatro",
+  "emPortugues": false,
+  "desenho": "pari",
+  "desenhoPt": "ema",
+  "contorno": "caderno/contornos/pari.png",
+  "audio": ""
+ },
+ {
+  "n": 5,
+  "palavra": "cinco",
+  "pt": "cinco",
+  "emPortugues": true,
+  "desenho": "kuiada",
+  "desenhoPt": "milho",
+  "contorno": "caderno/contornos/kuiada.png",
+  "audio": ""
+ }
+];

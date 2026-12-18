@@ -32,12 +32,13 @@ LIVROS = {
         "titulo": "Caderno de atividades Bororo", "sub": "Crianças de 5 e 6 anos",
         "capa_img": "caderno/contornos/apodo.png",
         "partes": [
-            ("Imi · Eu sou assim", "5-6-anos/eu-sou/", [], "#impBranco", False),
             ("Linhas para cobrir", "5-6-anos/linhas/", [], "#imprimir", False),
-            ("Alfabeto para cobrir e pintar", "5-6-anos/alfabeto/", [], "#impTudo", False),
-            ("Desenhe e escreva", "5-6-anos/desenhe-escreva/", [], "#imprimir", False),
             ("Pinte e escreva", "5-6-anos/colorir/", [], "#impTudo", False),
+            ("Desenhe e escreva", "5-6-anos/desenhe-escreva/", [], "#imprimir", False),
+            ("Alfabeto para cobrir e pintar", "5-6-anos/alfabeto/", [], "#impTudo", False),
+            ("Números para cobrir e contar", "5-6-anos/numeros/", [], "#impTudo", False),
             ("Formas para cobrir e desenhar", "5-6-anos/formas/", [], "#impTudo", False),
+            ("Imi · Eu sou assim", "5-6-anos/eu-sou/", [], "#impBranco", False),
         ],
     },
     "7-8-anos": {

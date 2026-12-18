@@ -48,6 +48,14 @@ ALFABETO = [
 ]
 SEM_DESENHO = {"i": "árvore", "nabure": "arara-vermelha"}
 
+# ---------------------------------------------------------------- números de 1 a 5 (5 e 6 anos)
+# Só os números que estão no Dicionário com o sentido em português (data/dictionary.tsv, classe NUM):
+# pobe (dois), pobe ma jewu metuia bokware (três), puibiji (quatro). "mito" está no Dicionário sem
+# tradução e "cinco" não está: os dois ficam em português até professoras e professores Boe conferirem.
+# (número, palavra ou "", nome em português, desenho para contar: um objeto só por desenho)
+NUMEROS = [(1, "", "um", "apodo"), (2, "pobe", "dois", "bako"), (3, "pobe ma jewu metuia bokware", "três", "kawaru"),
+           (4, "puibiji", "quatro", "pari"), (5, "", "cinco", "kuiada")]
+
 # ---------------------------------------------------------------- glossário (palavra, pt, chave no dicionário)
 GLOSSARIO = [
     ("Animais", [
@@ -252,6 +260,14 @@ def main():
         alfabeto.append({"letra": letra, "palavra": p, "pt": x["pt"] if x else SEM_DESENHO[p],
                          "contorno": x["contorno"] if x else ""})
 
+    numeros = []
+    for n, p, pt, desenho in NUMEROS:
+        if p and pt not in D.get(p, []):
+            raise SystemExit(f"número {n}: {p} não é {pt} no dicionário")
+        x = por_palavra[desenho]
+        numeros.append({"n": n, "palavra": p or pt, "pt": pt, "emPortugues": not p, "desenho": x["palavra"],
+                        "desenhoPt": x["pt"].split(",")[0], "contorno": x["contorno"]})
+
     glossario = []
     for nome, itens in GLOSSARIO:
         ok = []
@@ -316,13 +332,15 @@ def main():
         pedidos += [(p, chave) for p, pt, chave in g[1]]
     pedidos += [(x[0], x[2]) for par in OPOSTOS for x in par]
     pedidos += [x for _, a, b in SINONIMOS for x in (a, b)]
-    pedidos += [("i", "árvore")]
+    pedidos += [("i", "árvore")] + [(p, pt) for _, p, pt, _ in NUMEROS if p]
     som = audios(pedidos)
     os.makedirs(os.path.join(SAIDA, "audio"), exist_ok=True)
     import shutil
     for palavra, arq in som.items():
         shutil.copyfile(os.path.join(RAIZ, "data", "audio", arq), os.path.join(SAIDA, "audio", palavra.replace(" ", "_") + ".webm"))
     caminho_som = lambda p: f"caderno/audio/{p.replace(' ', '_')}.webm" if p in som else ""
+    for x in numeros:
+        x["audio"] = caminho_som(x["palavra"]) if not x["emPortugues"] else ""
     for x in desenhos + alfabeto:
         x["audio"] = caminho_som(x["palavra"])
     for g in glossario:
@@ -342,7 +360,7 @@ def main():
         for nome, val in (("CADERNO_DESENHOS", desenhos), ("CADERNO_ALFABETO", alfabeto),
                           ("CADERNO_GLOSSARIO", glossario), ("CADERNO_OPOSTOS", opostos),
                           ("CADERNO_SINONIMOS", sinonimos), ("CADERNO_FAUNA_OPOSTOS", fauna_opostos),
-                          ("CADERNO_FAUNA_DOIS_NOMES", fauna_dois)):
+                          ("CADERNO_FAUNA_DOIS_NOMES", fauna_dois), ("CADERNO_NUMEROS", numeros)):
             f.write(f"window.{nome} = {json.dumps(val, ensure_ascii=False, indent=1)};\n")
 
     if "--sem-contornos" not in sys.argv:
