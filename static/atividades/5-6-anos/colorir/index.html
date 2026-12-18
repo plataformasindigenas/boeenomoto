@@ -3,103 +3,70 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pinte e escreva · Atividades Bororo · Boe Eno Moto</title>
-<meta name="description" content="Desenhos da plataforma Boe Eno Moto para pintar na tela ou no papel, com a primeira letra do nome em Bororo e espaços para completar.">
-<link rel="icon" href="../../../images/favicon.ico">
-<link rel="stylesheet" href="../../vogais-consoantes/atividades.css">
-<link rel="stylesheet" href="../../caderno/caderno.css?v=4">
-<style>
-  .miniaturas { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; margin: 0 0 16px; }
-  .miniaturas button { background: #fff; border: 3px solid #E4DDCB; border-radius: 12px; padding: 4px; cursor: pointer; aspect-ratio: 1; }
-  .miniaturas button[aria-pressed="true"] { border-color: var(--urucum); }
-  .miniaturas img { width: 100%; height: 100%; object-fit: contain; }
-  .pintar { display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; align-items: start; }
-  #modos button.ativo { background: var(--urucum); color: #fff; border-color: var(--urucum); }
-  #tela { width: 100%; height: auto; background: #fff; border-radius: 12px; border: 2px solid #E4DDCB; cursor: crosshair; display: block; }
-  @media (max-width: 720px) { .pintar { grid-template-columns: 1fr; } }
-  @media print {
-    .ficha .pinta img { width: 100%; height: 100mm; object-fit: contain; display: block; margin: 2mm 0 4mm; }
-    .ficha .pinta { break-inside: avoid; margin-bottom: 4mm; }
-    .ficha .pinta .lacunas { font-size: 26pt; }
-  }
-</style>
+<title>Livro de pintar</title>
+<meta name="claude:search" content="Livro de pintar em página dupla: à esquerda a foto real do animal ou da planta com o nome na língua indígena e as cores tiradas da foto; à direita o desenho em traço natural, feito a partir da foto, para pintar tocando na tela ou imprimir em A4. A criança completa o nome na língua.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Nunito:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="pinte.css?v=1">
 </head>
 <body>
 <header class="topo">
-  <a class="volta" href="../">← Crianças de 5 e 6 anos</a>
-  <p class="olho">PINTAR · ESCREVER</p>
-  <h1>Pinte e escreva</h1>
-  <p>Escolha um desenho e uma cor. Toque para encher um pedaço ou use o pincel. Quando quiser, veja a aquarela original da plataforma. Depois complete o nome em Bororo.</p>
-  <div class="faixa"></div>
+  <a class="volta" id="volta" href="../index.html">← Voltar</a>
+  <h1>Livro de pintar</h1>
+  <p id="intro">Olhe a foto, escolha uma cor e toque no desenho para pintar. Depois complete o nome.</p>
 </header>
-<main>
-  <div class="miniaturas" id="mini"></div>
-  <section class="cartao-ativ">
-    <div class="pintar">
-      <div><canvas id="tela"></canvas></div>
-      <div>
-        <div class="opcoes-linha" id="modos" style="margin-bottom:6px">
-          <button type="button" data-modo="balde" class="ativo">🪣 Encher</button>
-          <button type="button" data-modo="pincel">🖌️ Pincel</button>
-        </div>
-        <div class="paleta" id="paleta"></div>
-        <div class="acoes" style="margin-bottom:8px">
-          <button class="btn" id="limpa" type="button">Apagar a pintura</button>
-          <button class="btn" id="aquarela" type="button">👀 Ver a aquarela</button>
-          <button class="btn" id="baixar" type="button">⬇ Guardar meu desenho</button>
-        </div>
-        <img id="original" alt="" hidden style="width:100%;border-radius:12px;border:2px solid #E4DDCB;background:#fff;margin-bottom:8px">
-        <p class="olho" style="margin-top:14px">COMPLETE O NOME EM BORORO</p>
-        <div class="letras-palavra" id="nome"></div>
-        <p class="retorno" id="ret"></p>
-        <p class="pt" id="dica"></p>
-        <div class="acoes" style="margin-top:14px">
-          <button class="btn" id="imp1" type="button">🖨 Este desenho</button>
-          <button class="btn principal" id="impTudo" type="button">🖨 Todos (2 por folha)</button>
-        </div>
+
+<section class="mesa">
+  <div class="livro" id="livro">
+    <article class="pag pag-foto">
+      <figure class="foto"><img id="foto" alt=""></figure>
+      <div class="legenda">
+        <h2 id="nome" class="nome"></h2>
+        <p id="pt" class="pt"></p>
+        <p class="rot">Cores da foto</p>
+        <div id="natureza" class="natureza"></div>
+        <p id="credito" class="credito"></p>
       </div>
+      <span class="folio" id="folioE"></span>
+    </article>
+    <article class="pag pag-pintar">
+      <div class="quadro"><canvas id="tela" aria-label="desenho para pintar"></canvas></div>
+      <div class="escreve">
+        <div id="letras" class="letras"></div>
+        <p id="ret" class="ret" aria-live="polite"></p>
+      </div>
+      <span class="folio" id="folioD"></span>
+    </article>
+  </div>
+
+  <div class="ferramentas">
+    <div class="cores" id="cores" role="group" aria-label="cores"></div>
+    <div class="acoes">
+      <button type="button" id="borracha" class="ic" aria-pressed="false">Borracha</button>
+      <button type="button" id="desfaz" class="ic">Desfazer</button>
+      <button type="button" id="limpa" class="ic">Limpar</button>
+      <button type="button" id="guarda" class="ic">Guardar</button>
+      <button type="button" id="imprime" class="ic forte">Imprimir este</button>
+      <button type="button" id="impTudo" class="ic forte">Imprimir todos</button>
+      <button type="button" id="prof" class="ic" aria-pressed="false">Professor</button>
     </div>
-  </section>
-  <p class="nota">Os desenhos de contorno foram feitos a partir das aquarelas da pasta 7 a 8 anos e dos desenhos (provisórios) dos objetos.</p>
-</main>
-<footer class="rodape">Plataforma Boe Eno Moto · uso educativo, distribuição gratuita.</footer>
-<script src="../../caderno/caderno-dados.js?v=5"></script>
-<script src="../../caderno/caderno.js?v=3"></script>
-<script>
-(function () {
-  const C = CADERNO, D = CADERNO_DESENHOS, esc = C.esc;
-  let atual = 0, pint = null;
-  C.$('#mini').innerHTML = D.map((x, i) => `<button type="button" data-i="${i}" aria-label="desenho ${i + 1}"><img src="${C.img(x.contorno)}" alt="" loading="lazy"></button>`).join('');
-  C.$('#mini').addEventListener('click', e => { const b = e.target.closest('button'); if (b) mostra(+b.dataset.i); });
-  let cor = C.CORES[1];
-  C.paleta(C.$('#paleta'), c => { cor = c; if (pint) pint.cor = c; });
-  C.$('#limpa').onclick = () => pint && pint.limpa();
-  let modo = 'balde';
-  C.$('#modos').addEventListener('click', e => { const b = e.target.closest('[data-modo]'); if (!b) return; modo = b.dataset.modo; pint.modo = modo; C.$$('#modos button').forEach(x => x.classList.toggle('ativo', x === b)); });
-  C.$('#aquarela').onclick = () => { const o = C.$('#original'); o.src = C.img(D[atual].cor); o.hidden = !o.hidden; C.$('#aquarela').textContent = o.hidden ? '👀 Ver a aquarela' : '🙈 Esconder a aquarela'; };
-  C.$('#baixar').onclick = () => { const a = document.createElement('a'); a.href = pint.png(); a.download = 'meu-desenho-' + D[atual].palavra + '.png'; a.click(); };
-  function mostra(i) {
-    atual = i; const x = D[i];
-    C.$$('#mini button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i));
-    const velho = C.$('#tela'), novo = velho.cloneNode(false); velho.replaceWith(novo);
-    pint = C.pintura(novo, C.img(x.contorno)); pint.cor = cor; pint.modo = modo;
-    C.$('#original').hidden = true; C.$('#aquarela').textContent = '👀 Ver a aquarela';
-    C.$('#nome').innerHTML = [...x.palavra].map((l, k) => k === 0 ? `<span>${l}</span>` : `<input class="letra-falta" maxlength="1" data-resp="${l}" aria-label="letra ${k + 1}" autocomplete="off" autocapitalize="off">`).join('');
-    C.$('#dica').innerHTML = `Em português: ${esc(x.pt)}. A palavra tem ${x.palavra.length} letras. ${C.ouvir(x, ' ouvir')}`;
-    C.$('#ret').textContent = '';
-  }
-  C.$('#nome').addEventListener('input', e => {
-    const t = C.$$('#nome input'), k = t.indexOf(e.target); if (e.target.value && t[k + 1]) t[k + 1].focus();
-    const ok = t.every(i => C.normal(i.value) === i.dataset.resp);
-    t.forEach(i => i.classList.toggle('certo', C.normal(i.value) === i.dataset.resp));
-    C.$('#ret').textContent = ok ? `Muito bem! ${D[atual].palavra}` : ''; C.$('#ret').classList.toggle('bom', ok);
-  });
-  const bloco = x => `<div class="pinta"><img src="${C.img(x.contorno)}" alt=""><p class="lacunas" style="margin:0">${x.palavra[0]} ${'_ '.repeat(x.palavra.length - 1)}</p></div>`;
-  const instr = 'Pinte o desenho e complete o nome em Bororo. A primeira letra já está escrita.';
-  C.$('#imp1').onclick = () => C.imprimir([C.folha('Pinte e escreva', instr, bloco(D[atual]))]);
-  C.$('#impTudo').onclick = () => { const f = []; for (let i = 0; i < D.length; i += 2) f.push(C.folha('Pinte e escreva', instr, D.slice(i, i + 2).map(bloco).join(''))); C.imprimir(f); };
-  mostra(0);
-})();
-</script>
+  </div>
+</section>
+
+<section class="sumario">
+  <div class="sum-topo">
+    <h2>Desenhos do livro</h2>
+    <div class="nav"><button type="button" id="ant" aria-label="desenho anterior">‹</button><button type="button" id="prox" aria-label="próximo desenho">›</button></div>
+  </div>
+  <div class="trilho" id="trilho"></div>
+  <p class="nota">Os desenhos foram traçados a partir das fotos do acervo, uma por uma, com o contorno mais grosso por fora e o detalhe fino por dentro.
+  São a versão para tela: antes do livro impresso, cada um passa por ilustrador e pela revisão da comunidade (nomes, espécies e grafia).</p>
+</section>
+
+<section id="folha" class="folha" aria-hidden="true"></section>
+
+<footer class="rodape" id="rodape"></footer>
+<script src="dados.js?v=1"></script>
+<script src="pinte.js?v=1"></script>
 </body>
 </html>

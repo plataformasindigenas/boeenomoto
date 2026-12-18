@@ -37,6 +37,7 @@ LIVROS = {
             ("Alfabeto para cobrir e pintar", "5-6-anos/alfabeto/", [], "#impTudo", False),
             ("Desenhe e escreva", "5-6-anos/desenhe-escreva/", [], "#imprimir", False),
             ("Pinte e escreva", "5-6-anos/colorir/", [], "#impTudo", False),
+            ("Formas para cobrir e desenhar", "5-6-anos/formas/", [], "#impTudo", False),
         ],
     },
     "7-8-anos": {

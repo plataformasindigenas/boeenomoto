@@ -7,13 +7,14 @@ Games and exercises to learn, practise and share the **Bororo language**, organi
 
 ## Children aged 5 and 6
 
-Five activities to **start writing** in Bororo, each with an A4 sheet to print:
+Six activities to **start writing** in Bororo, each with an A4 sheet to print:
 
 - **Imi · This is me**: a sheet with the child's name, school, teacher, mother (*muga*) and father (*ogwa*), and a self-portrait.
 - **Lines to trace**: eight kinds of line to trace with a finger or a pencil.
 - **Alphabet to trace and colour**: the 17 letters, each with a word and a picture to colour in.
 - **Draw and write**: for each letter, draw something whose name has that letter and write the name.
-- **Colour and write**: 26 pictures from the platform to colour in, with the first letter of the Bororo name.
+- **Colour and write**: a two-page colouring book with photos of 13 animals from the Fauna, the Bororo name and a drawing made from each photo to colour in and complete the name.
+- **Shapes to trace and draw**: circle, rectangle and oval, the shapes that have a Bororo object in the Dictionary (the village *ba*, the basket *kodorabo*, the sieve *micira*, the tray *baku*, the mat *beto* and the pot *pori*).
 
 [**Open the folder Children aged 5 and 6** →](../atividades/5-6-anos/index.html)
 

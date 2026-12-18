@@ -1,0 +1,64 @@
+/* Formas para cobrir e desenhar, com objetos do povo como exemplo. */
+:root{color-scheme:light dark;
+  --fundo:light-dark(#F6F0E2,#1a1915);--tinta:light-dark(#1B1D24,#EDE7DA);--cinza:light-dark(#675D4E,#B9AF9E);
+  --urucum:#A3311F;--mesa:#2E2B25;--papel:#FFFDF8;--linha:#E4DDCB;--nome:#7E2414}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:17px/1.5 "Nunito","Trebuchet MS",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--urucum);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.topo{max-width:1240px;margin:0 auto;padding:18px 20px}
+.topo .volta{color:var(--urucum);text-decoration:none;font-weight:700;font-size:15px}
+.topo h1{font-family:"Literata",Georgia,serif;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:8px 0 6px}
+.topo p{margin:0;color:var(--cinza);max-width:62ch}
+
+.mesa{background:var(--mesa);padding:clamp(16px,3vw,32px) 16px 24px}
+.escolha{max-width:1240px;margin:0 auto 16px;display:flex;flex-wrap:wrap;gap:10px}
+.escolha button{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 18px 0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#F6F0E2;font-weight:800;font-size:18px;cursor:pointer}
+.escolha button svg{width:30px;height:30px}
+.escolha button[aria-pressed=true]{background:#F6F0E2;color:#2E2B25}
+.folha-tela,.linhas{max-width:1240px;margin:0 auto;background:var(--papel);color:#1B1D24}
+.folha-tela{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(16px,3vw,40px);padding:clamp(18px,3vw,36px);border-radius:6px 6px 0 0}
+.grande canvas{width:100%;aspect-ratio:1;display:block;background:#fff;border:1px solid var(--linha);border-radius:3px;touch-action:none;cursor:crosshair}
+.grande .ic{margin-top:10px}
+.info h2{font-family:"Literata",Georgia,serif;font-size:clamp(36px,4.6vw,52px);line-height:1.05;margin:0 0 8px;color:var(--nome)}
+.rot{margin:0 0 8px;font-size:14px;font-weight:800;color:#675D4E}
+.exemplos{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.exemplos figure{margin:0;background:#fff;border:1px solid var(--linha);border-radius:4px;overflow:hidden}
+.exemplos img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#f3efe6}
+.exemplos img.desenho{object-fit:contain;padding:6px}
+.exemplos figcaption{padding:8px 10px 10px}
+.exemplos b{display:block;font-family:"Literata",Georgia,serif;font-size:21px;line-height:1.15}
+.exemplos small{color:#675D4E;font-size:14px}
+.exemplos small[hidden]{display:none}
+.exemplos .cred{display:block;color:#8a8170;font-size:12px;margin-top:4px}
+.linhas{padding:0 clamp(18px,3vw,36px) clamp(18px,3vw,36px);border-radius:0 0 6px 6px}
+.faixa-cv{width:100%;height:130px;display:block;background:#fff;border:1px solid var(--linha);border-radius:3px;touch-action:none;cursor:crosshair;margin-bottom:14px}
+.acoes{display:flex;flex-wrap:wrap;gap:8px}
+.ic{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #cfc6b3;background:#fff;color:#2E2B25;font-weight:700;cursor:pointer}
+.ic[aria-pressed=true]{background:#2E2B25;color:#fff}
+.ic.forte{background:#C8452E;border-color:#C8452E;color:#fff}
+.sobre,.rodape{max-width:1240px;margin:0 auto;padding:16px 20px}
+.nota{color:var(--cinza);font-size:15px;max-width:80ch;margin:8px 0}
+.rodape{color:var(--cinza);font-size:14px;padding-bottom:32px}
+@media (max-width:760px){.folha-tela{grid-template-columns:minmax(0,1fr)}}
+
+.folhas{display:none}
+@media print{
+  @page{size:A4 portrait;margin:12mm}
+  body{background:#fff}
+  body>*:not(.folhas){display:none!important}
+  .folhas{display:block;color:#000}
+  .fl{break-after:page}
+  .fl .cab{display:flex;justify-content:space-between;font-size:11pt;border-bottom:1px solid #000;padding-bottom:2mm;margin-bottom:4mm}
+  .bf{display:grid;grid-template-columns:52mm 1fr;gap:2mm 6mm;align-items:center;break-inside:avoid;margin-bottom:4mm;padding-bottom:3mm;border-bottom:1px solid #ccc}
+  .bf svg.g{width:50mm;height:42mm}
+  .bf h2{font:700 22pt "Literata",Georgia,serif;margin:0}
+  .bf .ex{display:flex;flex-wrap:wrap;gap:3mm;margin-top:2mm;font-size:10pt}
+  .bf .ex span{border:1px solid #bbb;border-radius:2mm;padding:1mm 2mm;display:flex;align-items:center;gap:2mm}
+  .bf .ex img{width:18mm;height:13mm;object-fit:cover}
+  .bf svg.t{grid-column:1/-1;width:100%;height:24mm}
+  .bf .livre{grid-column:1/-1;height:24mm;border-bottom:1.2px solid #C81F2D}
+}

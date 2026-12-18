@@ -7,13 +7,14 @@ Jogos e propostas para aprender, praticar e compartilhar a **língua Bororo**, o
 
 ## Crianças de 5 e 6 anos
 
-Cinco atividades para **começar a escrever** em Bororo, todas com folha A4 para imprimir:
+Seis atividades para **começar a escrever** em Bororo, todas com folha A4 para imprimir:
 
 - **Imi · Eu sou assim**: ficha com o nome da criança, a escola, a professora ou o professor, a mãe (*muga*) e o pai (*ogwa*), e um desenho de si mesma.
 - **Linhas para cobrir**: oito tipos de linha para cobrir com o dedo ou com o lápis.
 - **Alfabeto para cobrir e pintar**: as 17 letras, cada uma com uma palavra e um desenho para pintar.
 - **Desenhe e escreva**: para cada letra, desenhar uma coisa cujo nome tem a letra e escrever o nome.
-- **Pinte e escreva**: 26 desenhos da plataforma para pintar, com a primeira letra do nome em Bororo.
+- **Pinte e escreva**: livro de pintar em página dupla, com a foto de 13 bichos da Fauna, o nome em Bororo e o desenho feito a partir da foto para pintar e completar o nome.
+- **Formas para cobrir e desenhar**: círculo, retângulo e oval, as formas que têm objeto Bororo no Dicionário (a aldeia *ba*, o cesto *kodorabo*, a peneira *micira*, a bandeja *baku*, a esteira *beto* e o pote *pori*).
 
 [**Abrir a pasta Crianças de 5 e 6 anos** →](../atividades/5-6-anos/index.html)
 
