@@ -20,7 +20,7 @@ Six activities to **start writing** in Bororo, each with an A4 sheet to print:
 
 ## Children aged 7 to 8
 
-Thirteen activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u w):
+Fourteen activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t u w):
 
 - **Bororo alphabet**: a video with music and an illustrated word for each letter.
 - **Vowels and consonants**: the word is shown with its vowels only or its consonants only.
@@ -34,6 +34,7 @@ Thirteen activities with the **Bororo alphabet** (a b c d e g i j k m n o p r t 
 - **Opposites**: 11 pairs from the Dictionary (big × small, day × night, father × mother…), with animal photos from the Fauna page and a memory game.
 - **Word book**: about 140 Bororo words by theme, to look up or print.
 - **Crossword** and **word search**: nature and animals, the human body and colours.
+- **Colouring book**: photos of 13 animals from the Fauna with the Bororo name and a drawing to colour in (the same as in the 5 and 6 folder).
 
 [**Open the folder Children aged 7 to 8** →](../atividades/7-8-anos/index.html)
 
