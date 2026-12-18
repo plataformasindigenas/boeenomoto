@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formas para cobrir e desenhar</title>
+<meta name="claude:search" content="Atividade para crianças de 5 e 6 anos: cobrir com o dedo as formas que aparecem em objetos do próprio povo indígena, como peneira, cesto, esteira e pote de barro, ver a foto ou ilustração de cada objeto com o nome na língua e desenhar a forma sozinho. Tem folha A4 para imprimir.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Nunito:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="formas.css?v=1">
+</head>
+<body>
+<header class="topo">
+  <a class="volta" id="volta" href="../index.html">← Voltar</a>
+  <h1>Formas para cobrir e desenhar</h1>
+  <p id="intro">Escolha uma forma. Cubra a forma com o dedo, começando no ponto verde. Depois desenhe sozinho no espaço de baixo.</p>
+</header>
+
+<section class="mesa">
+  <div class="escolha" id="escolha" role="group" aria-label="formas"></div>
+  <div class="folha-tela">
+    <div class="grande">
+      <canvas id="cv1" aria-label="forma grande para cobrir"></canvas>
+      <button type="button" class="ic" id="ap1">Apagar</button>
+    </div>
+    <div class="info">
+      <h2 id="forma"></h2>
+      <p class="rot" id="rotEx"></p>
+      <div class="exemplos" id="exemplos"></div>
+    </div>
+  </div>
+  <div class="linhas">
+    <p class="rot">Cubra as formas pequenas</p>
+    <canvas id="cv2" class="faixa-cv"></canvas>
+    <p class="rot">Agora desenhe sozinho</p>
+    <canvas id="cv3" class="faixa-cv"></canvas>
+    <div class="acoes">
+      <button type="button" class="ic" id="ap2">Apagar as linhas</button>
+      <button type="button" class="ic" id="prof" aria-pressed="false">Professor</button>
+      <button type="button" class="ic forte" id="imp1">Imprimir esta forma</button>
+      <button type="button" class="ic forte" id="impTudo">Imprimir todas</button>
+    </div>
+  </div>
+</section>
+
+<section class="sobre"><p class="nota" id="nota"></p></section>
+<section id="folhas" class="folhas" aria-hidden="true"></section>
+<footer class="rodape" id="rodape"></footer>
+<script src="dados.js?v=1"></script>
+<script src="formas.js?v=1"></script>
+</body>
+</html>
