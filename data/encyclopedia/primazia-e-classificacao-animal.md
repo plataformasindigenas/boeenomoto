@@ -68,7 +68,7 @@ modos que não coincidem com a distribuição clânica dos [[aroe]] nem com uma 
 única. Tratamos a primazia como uma relação de precedência que pode fundamentar prerrogativas
 diferenciadas sobre nomes, representações, ornamentos, partes animais e usos cerimoniais, sem
 implicar propriedade exclusiva do referente nem, por si só, interdição de consumo. Os casos de
-*kuje*, *kurugugwa*, *barugi* e dos *marege mori-xe* mostram que autorização de uso, procedência
+*kuje*, *kurugugwa*, *barugi* e dos *marege mori ce* mostram que autorização de uso, procedência
 clânica e circulação ritual precisam ser distinguidas analiticamente. Classificação etnobiológica
 e atribuição clânica são, portanto, relacionadas, mas não coextensivas. Como a unidade atribuída
 ao clã nem sempre coincide com uma espécie zoológica, a análise separa a denominação Bororo
@@ -87,7 +87,7 @@ animals in ways that match neither the clan distribution of aroe nor a single zo
 taxonomy. We treat primacy as a relation of precedence that may ground differentiated
 prerogatives over names, representations, ornaments, animal parts, and ceremonial uses, without
 implying exclusive ownership of the referent or, by itself, a prohibition on eating it. The cases
-of kuje, kurugugwa, barugi, and the marege mori-xe show that authorization of use, clan
+of kuje, kurugugwa, barugi, and the marege mori ce show that authorization of use, clan
 provenance, and ritual circulation must be kept analytically apart. Ethnobiological
 classification and clan attribution are therefore related but not coextensive. Since the unit
 attributed to a clan does not always coincide with a zoological species, the analysis separates
@@ -457,18 +457,18 @@ apenas conhecimento classificatório e se atualiza numa escolha material visíve
 performance ritual. A plumária participa, assim, da atualização cerimonial de uma identidade, em
 vez de apenas ilustrá-la.
 
-**Marege mori-xe e prestações de mori-xe: direitos que se alienam.** O contexto funerário
+**Marege mori ce e prestações de mori ce: direitos que se alienam.** O contexto funerário
 oferece o dado mais forte contra a ideia de que a primazia institua bens inalienáveis. Crocker
-(1985, p. 289) mostra que a morte dos [[marege]] *mori-xe*, os "animais de vingança", participa
+(1985, p. 289) mostra que a morte dos [[marege]] *mori ce*, os "animais de vingança", participa
 da vingança ritual pela morte humana e da continuidade do nome-alma do falecido, e que partes
 desses animais reaparecem em objetos cerimoniais, como apitos de cabaça ornamentados com bico de
 ave de rapina e colares de garras de onça. No mesmo contexto, o representante do morto pode
 adquirir, por toda a vida, o direito de usar ornamentos e outros bens da unidade social do
 falecido, procedimento que o autor descreve como uma modalidade de alienação da propriedade
-corporativa (CROCKER, 1985, p. 283). Em outro contexto, prestações de *mori-xe* permitem adquirir
+corporativa (CROCKER, 1985, p. 283). Em outro contexto, prestações de *mori ce* permitem adquirir
 o direito de confeccionar e usar ornamentos pertencentes a outros grupos (CROCKER, 1985, p.
 309–310). No caso do representante, o direito tem prazo (a vida dele) e grupo de origem
-identificado; no das prestações de *mori-xe*, tem uma contrapartida definida. A dádiva por feitos
+identificado; no das prestações de *mori ce*, tem uma contrapartida definida. A dádiva por feitos
 especiais mostrava uma circulação autorizada; estes dados mostram uma alienação descrita como tal
 pela própria fonte.
 
@@ -595,7 +595,7 @@ reconhecida na identificação e nomeação de uma forma de ser.
 
 Essa precedência não gera um feixe uniforme de direitos. O *kuje* mostra atribuição sem
 exclusividade alimentar; o *kurugugwa*, prerrogativas sobre penas e seu uso; o *barugi* torna a
-relação clânica visível na composição de uma insígnia; e as prestações de *mori-xe* mostram que
+relação clânica visível na composição de uma insígnia; e as prestações de *mori ce* mostram que
 certos direitos de confeccionar ou usar bens de outro grupo podem ser adquiridos em
 circunstâncias definidas. "Possuir um animal" abrange, assim, operações diferentes: atribuir uma
 forma a um grupo, reconhecer precedência, autorizar representação, controlar certos usos
@@ -660,7 +660,7 @@ isso falamos de relações entre humanos e não humanos quando o argumento pede 
 generalidade, mas preservamos as distinções Bororo entre animais, aroe, bope, pessoas e artefatos
 quando são etnograficamente pertinentes.
 
-Os *marege mori-xe*, examinados na seção 4, tornam essa articulação concreta: fauna, morte, nome
+Os *marege mori ce*, examinados na seção 4, tornam essa articulação concreta: fauna, morte, nome
 e artefato formam ali uma mesma sequência ritual, e as partes animais, ao passar para o objeto
 cerimonial, entram na reprodução ritual da memória e das formas sociais.
 
@@ -668,7 +668,7 @@ Os dados de circulação também qualificam o vocabulário da propriedade. Usamo
 "titularidade" e "propriedade" como aproximações analíticas para relações que não devem ser
 projetadas sobre o modelo jurídico ocidental de propriedade exclusiva e livremente alienável.
 Weiner (1992) chamou de posses inalienáveis os bens que um grupo retém fora da troca para afirmar
-sua identidade. Os dados Bororo de alienação funerária e de prestações de *mori-xe* (CROCKER,
+sua identidade. Os dados Bororo de alienação funerária e de prestações de *mori ce* (CROCKER,
 1985, p. 283, 309–310) mostram que objetos e direitos ligados à identidade clânica podem, ao
 contrário, ser cedidos em condições reguladas. Em vez de decidir em abstrato se esses bens são
 alienáveis ou inalienáveis, é preciso descrever quais prerrogativas circulam, mediante quais
@@ -697,7 +697,7 @@ diferenciadas, que não implica necessariamente propriedade exclusiva do referen
 *kuje* pode ser atribuído a um grupo sem exclusividade de consumo; as penas de *kurugugwa* podem
 ter uso regulado; a pena de *barugi* pode tornar visível uma procedência clânica; e direitos sobre
 ornamentos podem circular em contextos ritualmente definidos. Os registros de Crocker sobre a
-alienação da propriedade corporativa e a aquisição de direitos por prestações de *mori-xe*
+alienação da propriedade corporativa e a aquisição de direitos por prestações de *mori ce*
 impedem caracterizar o sistema, em bloco, pela inalienabilidade.
 
 O confronto zoológico reforça o argumento. A unidade atribuída ao clã não precisa coincidir com
@@ -949,5 +949,7 @@ mantido apenas como designação documental.
 
 FERRAZ GERARDI, Fabrício; BRANDÃO, Aivone. Além do totemismo: primazia e classificação animal
 entre os Bororo. In: ALBISETTI, César; VENTURELLI, Ângelo Jayme; FERRAZ GERARDI, Fabrício (org.).
-*Enciclopédia Bororo*, vol. I, edição digital revista e atualizada. DOI:
-10.5281/zenodo.25305039.
+*Enciclopédia Bororo*, vol. I, edição digital revista e atualizada. Zenodo, 2026. DOI:
+10.5281/zenodo.25396652.
+
+DOI da enciclopédia (todas as versões): 10.5281/zenodo.25305039.
